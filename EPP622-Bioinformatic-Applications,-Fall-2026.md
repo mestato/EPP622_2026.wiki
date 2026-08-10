@@ -5,6 +5,7 @@
 Option 1: ISAAC On Demand
 * Navigate in your web browser to [login1.isaac.utk.edu](login1.isaac.utk.edu)
 * Click on Clusters -> ISAAC Shell Access
+(Meg's opinion - this sucks, the shell has an incorrect history of commands and the editing is bad)
 
 Option 2: Terminal Application
 * Open a terminal
