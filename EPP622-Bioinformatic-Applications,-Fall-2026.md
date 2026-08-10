@@ -31,7 +31,7 @@ ssh username@login1.isaac.utk.edu
   * Gauthier, 2019. [A brief history of bioinformatics](https://academic.oup.com/bib/article/20/6/1981/5066445)
 
 
-### Class 2. Thursday August 2
+### Class 2. Thursday August 20th
 * Discussion of reading
 * Demonstrate visual studio (stay after for help)
 * [SWC 3](https://swcarpentry.github.io/shell-novice/03-create.html)
