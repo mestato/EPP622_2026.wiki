@@ -1,5 +1,10 @@
 [Syllabus]()
 
+## Log In
+```
+ssh username@sphinx.ag.utk.edu
+```
+
 ## Module 1: Command Line Linux and Sequence Homology 8/18-9/8
 
 ### Class 1. Tuesday August 18th
