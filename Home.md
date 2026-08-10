@@ -1,0 +1,56 @@
+Welcome to the EPP622 Bioinformatic Applications, Fall 2026
+
+[Syllabus]()
+
+## Module 1: Command Line Linux and Sequence Homology 8/18-9/8
+
+### Class 1. Tuesday August 18th
+* [Slides - Intro to Class]()
+* [SWC 1](https://swcarpentry.github.io/shell-novice/01-intro.html)
+* [SWC 2](https://swcarpentry.github.io/shell-novice/02-filedir.html)
+* Homework: Finish SWC module and reading:
+  * Brandies and Hogg, 2021 [Ten simple rules for getting started with command-line bioinformatics](https://pmc.ncbi.nlm.nih.gov/articles/PMC7891784/)
+  * Gauthier, 2019. [A brief history of bioinformatics](https://academic.oup.com/bib/article/20/6/1981/5066445)
+
+
+### Class 2. Thursday August 2
+* Discussion of reading
+* Demonstrate visual studio (stay after for help)
+* [SWC 3](https://swcarpentry.github.io/shell-novice/03-create.html)
+* Homework: Finish SWC module and send in an abstract of your research, how bioinformatics is/will be important, and what skills you most want to learn
+
+### Class 3. Tuesday August 25th
+* [Slides - Computational Basics and HPCs]()
+* [SWC 4](https://swcarpentry.github.io/shell-novice/04-pipefilter.html)
+* Homework: Finish SWC module and reading:
+  * Reading 1
+
+### Class 4. Thursday August 27th
+* Discussion of reading
+* [SWC 5](https://swcarpentry.github.io/shell-novice/05-loop.html)
+* Homework: Finish SWC module
+
+### Class 5. Tuesday September 1st
+* Slides - Sequence Alignment
+* Lab - BLAST and DIAMOND
+* Homework: Finish SWC module
+
+### Class 6. Thursday September 3rd
+* [SWC 6](https://swcarpentry.github.io/shell-novice/06-script.html)
+* [SWC 7](https://swcarpentry.github.io/shell-novice/07-find.html) 
+* Study Guide
+* Test Sign Up
+
+### Class 7. Thursday September 8th
+Test - See Sign Up Times
+
+## Module 2: Short Read Variation 9/10-10/1
+
+## Module 3: Long Read Assembly and Structural Variation 10/8-10/29
+
+## Module 4: Pangenomes 11/5-11/24
+
+## Future Readings
+
+* Noble 2009. [A Quick Guide to Organizing Computational Biology Projects](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000424)
+* Sandve et al. 2013. [Ten Simple Rules for Reproducible Computational Research](https://doi.org/10.1371/journal.pcbi.1003285)
