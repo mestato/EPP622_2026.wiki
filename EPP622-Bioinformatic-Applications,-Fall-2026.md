@@ -1,5 +1,3 @@
-Welcome to the EPP622 Bioinformatic Applications, Fall 2026
-
 [Syllabus]()
 
 ## Module 1: Command Line Linux and Sequence Homology 8/18-9/8
