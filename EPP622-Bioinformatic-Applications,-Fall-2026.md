@@ -1,8 +1,22 @@
 [Syllabus]()
 
-## Log In
+## Lab Options
+
+Option 1: ISAAC On Demand
+* Navigate in your web browser to [login1.isaac.utk.edu](login1.isaac.utk.edu)
+* Click on Clusters -> ISAAC Shell Access
+
+Option 2: Terminal Application
+* Open a terminal
+  * Mac: Terminal, usually found in Applications -> Utilities
+  * Mac or Windows: mobaxterm](https://mobaxterm.mobatek.net/)
+  * Mac or Windows: [Visual Studio Code](https://code.visualstudio.com/)
 ```
 ssh username@sphinx.ag.utk.edu
+```
+or
+```
+ssh username@login1.isaac.utk.edu
 ```
 
 ## Module 1: Command Line Linux and Sequence Homology 8/18-9/8
