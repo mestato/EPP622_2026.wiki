@@ -7,12 +7,7 @@
 * If off campus - Download the [VPN](https://utk.teamdynamix.com/TDClient/2277/OIT-Portal/KB/Article/130338/Virtual-Private-Network-VPN-User-Guide)
 * Connect
 
-**Option 1: ISAAC On Demand**
-* Navigate in your web browser to [login1.isaac.utk.edu](login1.isaac.utk.edu)
-* Click on Clusters -> ISAAC Shell Access
-* Meg's opinion - this sucks, the shell has an incorrect history of commands and the editing has none of the normal features that are good for making fewer mistakes.
-
-**Option 2: Terminal Application**
+**Option 1: Terminal Application**
 * Open a terminal with one of these:
   * Mac: Terminal (native, usually found in Applications -> Utilities) or [iTerm2](https://iterm2.com/)
   * Mac or Windows: [mobaxterm](https://mobaxterm.mobatek.net/) - Use portable edition
@@ -25,6 +20,11 @@ or
 ```
 ssh username@login1.isaac.utk.edu
 ```
+
+**Option 2 (Later): ISAAC On Demand**
+* Navigate in your web browser to [login1.isaac.utk.edu](login1.isaac.utk.edu)
+* Click on Clusters -> ISAAC Shell Access
+
 </details>
 </p>
 
