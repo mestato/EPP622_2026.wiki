@@ -80,7 +80,7 @@ ssh username@login1.isaac.utk.edu
 * Study Guide
 * Test Sign Up
 
-### Class 7. Thursday September 8th
+### Class 7. Tuesday September 8th
 Test - See Sign Up Times
 
 ## Module 2: Short Read Variation 9/10-10/1
