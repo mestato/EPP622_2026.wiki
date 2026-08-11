@@ -3,6 +3,10 @@
 <details><summary> <h2> <u>Login Options</u></h2> </font></summary>
 <p>
 
+**Before logging on**
+* If off campus - Download the [VPN](https://utk.teamdynamix.com/TDClient/2277/OIT-Portal/KB/Article/130338/Virtual-Private-Network-VPN-User-Guide)
+* Connect
+
 **Option 1: ISAAC On Demand**
 * Navigate in your web browser to [login1.isaac.utk.edu](login1.isaac.utk.edu)
 * Click on Clusters -> ISAAC Shell Access
