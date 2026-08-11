@@ -1,6 +1,8 @@
 [Syllabus]()
 
-## Lab Options
+<details><summary> Login Options </font></summary>
+<p>
+Lab Options
 
 Option 1: ISAAC On Demand
 * Navigate in your web browser to [login1.isaac.utk.edu](login1.isaac.utk.edu)
@@ -19,6 +21,8 @@ or
 ```
 ssh username@login1.isaac.utk.edu
 ```
+</details>
+</p>
 
 ## Module 1: Command Line Linux and Sequence Homology 8/18-9/8
 
