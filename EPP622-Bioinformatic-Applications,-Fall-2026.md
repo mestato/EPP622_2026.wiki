@@ -46,16 +46,15 @@ ssh username@login1.isaac.utk.edu
 ### Class 3. Tuesday August 25th
 * [Slides - Computational Basics and HPCs]()
 * [SWC 4](https://swcarpentry.github.io/shell-novice/04-pipefilter.html)
-* Homework: Finish SWC module and reading:
-  * Altschul et al, 1990. [Basic local alignment search tool] 
-    * Key concepts: word-based seeding, high-scoring segment pairs (HSPs), and the statistical framework for E-values.
-  * Altschul et al, 1997. [Gapped BLAST and PSI-BLAST] 
-    * Key concepts: gapped alignments and the position-specific scoring matrix (PSSM) framework - PSI-BLAST
-  * Buchfink, Xie & Huson, 2015. [Fast and sensitive protein alignment using DIAMOND] 
-    * Key concepts: double-indexing approach, speed gain 
-  * Buchfink, Reuter & Drost, 2021. [Sensitive protein alignments at tree-of-life scale using DIAMOND]
-    * Key concepts: --very-sensitive and --ultra-sensitive modes match BLASTP sensitivity while achieving an 80× speedup, why algorithmic efficiency matters at genomic scale
-  * Stephens et al. 2015. [Big Data: Astronomical or Genomical?](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002195)
+* Homework: 
+  # Finish SWC module
+  # Teach yourself the basics of BLAST and DIAMOND (AI use ok)
+    * Altschul et al, 1990. [Basic local alignment search tool](https://www.sciencedirect.com/science/article/pii/S0022283605803602?via%3Dihub). Key concepts: word-based seeding, high-scoring segment pairs (HSPs), and the statistical framework for E-values.
+    * Altschul et al, 1997. [Gapped BLAST and PSI-BLAST: a new generation of protein database search programs](https://academic.oup.com/nar/article/25/17/3389/1061651) Key concepts: gapped alignments and the position-specific scoring matrix (PSSM) framework - PSI-BLAST
+    * Buchfink, Xie & Huson, 2015. [Fast and sensitive protein alignment using DIAMOND](https://www.nature.com/articles/nmeth.3176) Key concepts: double-indexing approach, speed gain 
+    * Buchfink, Reuter & Drost, 2021. [Sensitive protein alignments at tree-of-life scale using DIAMOND](https://www.nature.com/articles/s41592-021-01101-x) Key concepts: --very-sensitive and --ultra-sensitive modes match BLASTP sensitivity while achieving an 80× speedup, why algorithmic efficiency matters at genomic scale
+  # Read
+    * Stephens et al. 2015. [Big Data: Astronomical or Genomical?](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002195)
 
 ### Class 4. Thursday August 27th
 * Discussion of reading
