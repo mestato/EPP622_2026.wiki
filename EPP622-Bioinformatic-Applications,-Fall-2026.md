@@ -9,8 +9,8 @@ Option 1: ISAAC On Demand
 
 Option 2: Terminal Application
 * Open a terminal
-  * Mac: Terminal, usually found in Applications -> Utilities
-  * Mac or Windows: mobaxterm](https://mobaxterm.mobatek.net/)
+  * Mac: Terminal (native, usually found in Applications -> Utilities) or [iTerm2](https://iterm2.com/)
+  * Mac or Windows: [mobaxterm](https://mobaxterm.mobatek.net/) - Use portable edition
   * Mac or Windows: [Visual Studio Code](https://code.visualstudio.com/)
 ```
 ssh username@sphinx.ag.utk.edu
