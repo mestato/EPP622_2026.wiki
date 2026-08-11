@@ -64,10 +64,14 @@ ssh username@login1.isaac.utk.edu
 * Slides - Sequence Alignment
 * Lab - BLAST and DIAMOND
 * Homework: Finish SWC module and reading:
+  * UTK Resources
+    * [https://oit.utk.edu/hpsc/](https://oit.utk.edu/hpsc/)
+    * [UTK Research Computing and Storage Infrastructure Facilities](https://liveutk.sharepoint.com/sites/HPSC563/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FHPSC563%2FShared%20Documents%2FGeneral%2FDocumentation%2FSystem%20information%2FISAAC%2FISAAC%20Documents%2FFacilities%5Fdocuments%2F2025%2FISAAC%2DFacilities%2D20250116%2Epdf&parent=%2Fsites%2FHPSC563%2FShared%20Documents%2FGeneral%2FDocumentation%2FSystem%20information%2FISAAC%2FISAAC%20Documents%2FFacilities%5Fdocuments%2F2025&p=true&ga=1)
   * ORNL Resources
     * [https://www.olcf.ornl.gov/](https://www.olcf.ornl.gov/)
     * Frontier: [https://www.ornl.gov/news/frontier-supercomputer-debuts-worlds-fastest-breaking-exascale-barrier](https://www.ornl.gov/news/frontier-supercomputer-debuts-worlds-fastest-breaking-exascale-barrier)
     * [https://top500.org/](https://top500.org/)
+  * Talk to your lab/department. Do you use infrastructure at UTK, ORNL, or elsewhere? What the current limitations for UTK's research computing infrastructure? What should a long term strategic plan include and prioritize?
 
 ### Class 6. Thursday September 3rd
 * Discussion of reading
