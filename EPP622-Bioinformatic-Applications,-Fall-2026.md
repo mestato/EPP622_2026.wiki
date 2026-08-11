@@ -31,7 +31,7 @@ ssh username@login1.isaac.utk.edu
 ## Module 1: Command Line Linux and Sequence Homology 8/18-9/8
 
 ### Class 1. Tuesday August 18th
-* [Slides - Intro to Class]()
+* [Slides - Intro to Class](https://docs.google.com/presentation/d/1rKp20kdL7XZR02DHn-cZIOBOfdROfcBxSpO8DrIJ_vM/edit?usp=sharing)
 * Get logged on (see above)
 * [SWC 1](https://swcarpentry.github.io/shell-novice/01-intro.html)
 * [SWC 2](https://swcarpentry.github.io/shell-novice/02-filedir.html)
