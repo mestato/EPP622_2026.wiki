@@ -1,6 +1,6 @@
 [Syllabus]()
 
-<details><summary> ## Login Options </font></summary>
+<details><summary>## Login Options </font></summary>
 <p>
 
 **Option 1: ISAAC On Demand**
