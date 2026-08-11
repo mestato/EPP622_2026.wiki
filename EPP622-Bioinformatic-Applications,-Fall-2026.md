@@ -24,6 +24,7 @@ ssh username@login1.isaac.utk.edu
 
 ### Class 1. Tuesday August 18th
 * [Slides - Intro to Class]()
+* Get logged on (see above)
 * [SWC 1](https://swcarpentry.github.io/shell-novice/01-intro.html)
 * [SWC 2](https://swcarpentry.github.io/shell-novice/02-filedir.html)
 * Homework: Finish SWC module and reading:
@@ -33,7 +34,6 @@ ssh username@login1.isaac.utk.edu
 
 ### Class 2. Thursday August 20th
 * Discussion of reading
-* Demonstrate visual studio (stay after for help)
 * [SWC 3](https://swcarpentry.github.io/shell-novice/03-create.html)
 * Homework: Finish SWC module and send in an abstract of your research, how bioinformatics is/will be important, and what skills you most want to learn
 
