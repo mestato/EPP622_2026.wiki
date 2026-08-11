@@ -1,4 +1,4 @@
-[Syllabus]()
+[Syllabus](https://docs.google.com/document/d/1u06zL_ArBSqrTxtFNiT8alLD2m0OXWye/edit?usp=sharing&ouid=117671002449312371819&rtpof=true&sd=true)
 
 <details><summary> <h2> <u>Login Options</u></h2> </font></summary>
 <p>
