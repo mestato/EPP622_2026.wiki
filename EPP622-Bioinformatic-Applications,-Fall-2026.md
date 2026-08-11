@@ -31,6 +31,7 @@ ssh username@login1.isaac.utk.edu
 ## Module 1: Command Line Linux and Sequence Homology 8/18-9/8
 
 ### Class 1. Tuesday August 18th
+* [Request an Isaac Account](https://portal.acf.utk.edu/user_requests/new_user/welcome/) - this only has to be done once
 * [Slides - Intro to Class](https://docs.google.com/presentation/d/1rKp20kdL7XZR02DHn-cZIOBOfdROfcBxSpO8DrIJ_vM/edit?usp=sharing)
 * Get logged on (see above)
 * [SWC 1](https://swcarpentry.github.io/shell-novice/01-intro.html)
@@ -38,6 +39,7 @@ ssh username@login1.isaac.utk.edu
 * Homework: Finish SWC module and reading:
   * Brandies and Hogg, 2021 [Ten simple rules for getting started with command-line bioinformatics](https://pmc.ncbi.nlm.nih.gov/articles/PMC7891784/)
   * Gauthier, 2019. [A brief history of bioinformatics](https://academic.oup.com/bib/article/20/6/1981/5066445)
+  * [Lustre file system](https://oit.utk.edu/hpsc/isaac-open-enclave-new-kpb/file-systems-isaac-ng/) - Limits and policies
 
 
 ### Class 2. Thursday August 20th
