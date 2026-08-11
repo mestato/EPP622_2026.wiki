@@ -1,19 +1,19 @@
 [Syllabus]()
 
-<details><summary> Login Options </font></summary>
+<details><summary> ## Login Options </font></summary>
 <p>
-Lab Options
 
-Option 1: ISAAC On Demand
+**Option 1: ISAAC On Demand**
 * Navigate in your web browser to [login1.isaac.utk.edu](login1.isaac.utk.edu)
 * Click on Clusters -> ISAAC Shell Access
 * Meg's opinion - this sucks, the shell has an incorrect history of commands and the editing has none of the normal features that are good for making fewer mistakes.
 
-Option 2: Terminal Application
-* Open a terminal
+**Option 2: Terminal Application**
+* Open a terminal with one of these:
   * Mac: Terminal (native, usually found in Applications -> Utilities) or [iTerm2](https://iterm2.com/)
   * Mac or Windows: [mobaxterm](https://mobaxterm.mobatek.net/) - Use portable edition
   * Mac or Windows: [Visual Studio Code](https://code.visualstudio.com/)
+* Log into sphinx or isaac head node:
 ```
 ssh username@sphinx.ag.utk.edu
 ```
