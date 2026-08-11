@@ -39,7 +39,9 @@ ssh username@login1.isaac.utk.edu
 ### Class 2. Thursday August 20th
 * Discussion of reading
 * [SWC 3](https://swcarpentry.github.io/shell-novice/03-create.html)
-* Homework: Finish SWC module and send in an abstract of your research, how bioinformatics is/will be important, and what skills you most want to learn
+* Homework: 
+  * Finish SWC module 
+  * Complete [Canvas Survey](https://utk.instructure.com/courses/263943/assignments/2833464)- abstract of your research, how bioinformatics is/will be important, and what skills you most want to learn
 
 ### Class 3. Tuesday August 25th
 * [Slides - Computational Basics and HPCs]()
