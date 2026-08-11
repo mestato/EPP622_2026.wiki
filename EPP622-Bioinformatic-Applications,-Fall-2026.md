@@ -57,12 +57,12 @@ ssh username@login1.isaac.utk.edu
 
 ### Class 4. Thursday August 27th
 * Discussion of reading
-* [SWC 5](https://swcarpentry.github.io/shell-novice/05-loop.html)
+* Lab - BLAST and DIAMOND
 * Homework: Finish SWC module
 
 ### Class 5. Tuesday September 1st
-* Slides - Sequence Alignment
-* Lab - BLAST and DIAMOND
+* Slides 
+* [SWC 5](https://swcarpentry.github.io/shell-novice/05-loop.html)
 * Homework: Finish SWC module and reading:
   * UTK Resources
     * [https://oit.utk.edu/hpsc/](https://oit.utk.edu/hpsc/)
@@ -78,10 +78,10 @@ ssh username@login1.isaac.utk.edu
 * [SWC 6](https://swcarpentry.github.io/shell-novice/06-script.html)
 * [SWC 7](https://swcarpentry.github.io/shell-novice/07-find.html) 
 * Study Guide
-* Test Sign Up
+* Test Sign Up Times on Canvas (-> Calendar -> September 8th)
 
 ### Class 7. Tuesday September 8th
-Test - See Sign Up Times
+Test - See Sign Up Times on Canvas (-> Calendar -> September 8th)
 
 ## Module 2: Short Read Variation 9/10-10/1
 
