@@ -24,26 +24,25 @@ Skill set for first 10 minute test:
 
 ### Level 2 – Advanced
 Still a 10-minute test but with this advanced skill set
-* Use a for loop in the bash script to run the command on a set of files
-* Search for a pattern in the contents of a file
+* Grep 
   * Search for lines with the pattern
   * Make the pattern case insensitive
   * Invert match – exclude lines with the pattern
   * Count matching lines
-  * Show line numbers
+  * Count the total number of pattern matches across a file rather than just the number of matching lines
+  * Show line numbers of matches
 * Regular expressions
   * Line anchors to start and end of line
-  * Fuzzy matching * Wild card (.), zero or more (+), one or more (+), optional (?)
-  * Character classes with brackets
+  * Fuzzy matching - zero or more (*), one or more (+), optional (?)
+  * Character classes with brackets ([A-Za-z], [0-7] etc)
   * Use all these new techniques in grep
-* Sort & Uniq & Visidata
-  * Sort alphabetically
-  * Sort numerically
+* Sort & Uniq OR Visidata
+  * Sort lines alphabetically
+  * Sort lines numerically
   * Sort by a specific column
   * Remove duplicate lines
-  * Count and rank occurrences
-  * Process a file into columns with different delimiters
-  * Print specific columns
+  * Process a file with different delimiters (such as tab vs comma vs spaces)
+  * Extract specific columns to a new file
   * Conditional filtering (more than, less than, equal to, and with regex)
 * Sed
   * Substitute first match per line
@@ -55,9 +54,7 @@ Still a 10-minute test but with this advanced skill set
   * Find by name and type
   * Execute a command on each results
 * Diff
-  * Run and understand diff output
-* Screen
-  * Start, detach, list, reattach
+  * Run and understand diff output for two files
 
 ### Level 3 – Choose Your Own Adventure
-Pick a Linux command line-based skill you want to master. Learn it, develop an approximately 35-minute lab (written github wiki instructions and video that teaches the skill to others), develop a 10 question in person test, which I will have you do during test 1. Good options include some those above - regular expressions, grep, awk, sed – but you’ll need to go more in depth than Level 2 for credit. I absolutely love vim and would highly recommend that as a project. Zane loves visidata and highly recommends that. Bioawk is also very useful. Run any suggestions past me.
+Pick a Linux command line-based skill you want to master. Learn it, develop an approximately 35-minute lab (written github wiki instructions and video that teaches the skill to others), develop a 10 question in person test, which I will have you do during test 1. Good options include some of those above - regular expressions, grep, awk, sed – but you’ll need to go more in depth than Level 2 for credit. I absolutely love vim for editing files. Zane loves visidata and highly recommends that. Bioawk is also very useful. Run any other suggestions past me.
