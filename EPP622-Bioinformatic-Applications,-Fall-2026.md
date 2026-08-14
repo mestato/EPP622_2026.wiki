@@ -33,6 +33,7 @@ ssh username@login1.isaac.utk.edu
 ### Class 1. Tuesday August 18th
 * [Request an Isaac Account](https://portal.acf.utk.edu/user_requests/new_user/welcome/) - this only has to be done once
 * [Slides - Intro to Class](https://docs.google.com/presentation/d/1rKp20kdL7XZR02DHn-cZIOBOfdROfcBxSpO8DrIJ_vM/edit?usp=sharing)
+* [[Test 1 Options]]
 * Get logged on (see above)
 * [SWC 1](https://swcarpentry.github.io/shell-novice/01-intro.html)
 * [SWC 2](https://swcarpentry.github.io/shell-novice/02-filedir.html)
