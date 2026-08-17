@@ -35,6 +35,7 @@ ssh username@login1.isaac.utk.edu
 * [Slides - Intro to Class](https://docs.google.com/presentation/d/1rKp20kdL7XZR02DHn-cZIOBOfdROfcBxSpO8DrIJ_vM/edit?usp=sharing)
 * [[Test 1 Options]]
 * Get logged on (see above)
+* Get data: [shell-lesson-data.zip](https://swcarpentry.github.io/shell-novice/data/shell-lesson-data.zip)
 * [SWC 1](https://swcarpentry.github.io/shell-novice/01-intro.html)
 * [SWC 2](https://swcarpentry.github.io/shell-novice/02-filedir.html)
 * Homework: Finish SWC module and reading:
