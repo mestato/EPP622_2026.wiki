@@ -37,6 +37,7 @@ This module will last for 7 class periods. The grading will be as follows:
 
 ### Class 1. Tuesday August 18th
 * [Request an Isaac Account](https://portal.acf.utk.edu/user_requests/new_user/welcome/) - this only has to be done once
+* [Join Slack](https://join.slack.com/t/utkstatonbioi-dyt2430/shared_invite/zt-476jqwspw-iN40YO7PnbgkGlunj178Fw)
 * [Slides - Intro to Class](https://docs.google.com/presentation/d/1rKp20kdL7XZR02DHn-cZIOBOfdROfcBxSpO8DrIJ_vM/edit?usp=sharing)
 * [[Test 1 Options]]
 * Get logged on (see above)
