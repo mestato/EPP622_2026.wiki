@@ -30,6 +30,11 @@ ssh username@login1.isaac.utk.edu
 
 ## Module 1: Command Line Linux and Sequence Homology 8/18-9/8
 
+### Module 1 Grading
+This module will last for 7 class periods. The grading will be as follows:
+* 80% In person test, 10 minutes, see [[Test 1 Options]]
+* 20% In class discussion participation
+
 ### Class 1. Tuesday August 18th
 * [Request an Isaac Account](https://portal.acf.utk.edu/user_requests/new_user/welcome/) - this only has to be done once
 * [Slides - Intro to Class](https://docs.google.com/presentation/d/1rKp20kdL7XZR02DHn-cZIOBOfdROfcBxSpO8DrIJ_vM/edit?usp=sharing)
