@@ -42,10 +42,7 @@ This module will last for 7 class periods. The grading will be as follows:
 * [Slides - Intro to Class](https://docs.google.com/presentation/d/1rKp20kdL7XZR02DHn-cZIOBOfdROfcBxSpO8DrIJ_vM/edit?usp=sharing)
 * [[Test 1 Options]]
 * Get logged on (see above)
-* Get data: [shell-lesson-data.zip](https://swcarpentry.github.io/shell-novice/data/shell-lesson-data.zip)
-* [SWC 1](https://swcarpentry.github.io/shell-novice/01-intro.html)
-* [SWC 2](https://swcarpentry.github.io/shell-novice/02-filedir.html)
-* Homework: Finish SWC module and reading:
+* Homework: Reading:
   * Brandies and Hogg, 2021 [Ten simple rules for getting started with command-line bioinformatics](https://pmc.ncbi.nlm.nih.gov/articles/PMC7891784/)
   * Gauthier, 2019. [A brief history of bioinformatics](https://academic.oup.com/bib/article/20/6/1981/5066445)
   * [Lustre file system](https://oit.utk.edu/hpsc/isaac-open-enclave-new-kpb/file-systems-isaac-ng/) - Limits and policies
@@ -53,9 +50,12 @@ This module will last for 7 class periods. The grading will be as follows:
 
 ### Class 2. Thursday August 20th
 * Discussion of reading
+* Get data: [shell-lesson-data.zip](https://swcarpentry.github.io/shell-novice/data/shell-lesson-data.zip)
+* [SWC 1](https://swcarpentry.github.io/shell-novice/01-intro.html)
+* [SWC 2](https://swcarpentry.github.io/shell-novice/02-filedir.html)
 * [SWC 3](https://swcarpentry.github.io/shell-novice/03-create.html)
 * Homework: 
-  * Finish SWC module 
+  * Finish/review SWC modules 1 and 2
   * Complete [Canvas Survey](https://utk.instructure.com/courses/263943/assignments/2833464)- abstract of your research, how bioinformatics is/will be important, and what skills you most want to learn
 
 ### Class 3. Tuesday August 25th
