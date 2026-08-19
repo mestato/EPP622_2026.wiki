@@ -36,7 +36,11 @@ This module will last for 7 class periods. The grading will be as follows:
 * 20% In class discussion participation
 
 ### Class 1. Tuesday August 18th
-* [Request an Isaac Account](https://portal.acf.utk.edu/user_requests/new_user/welcome/) - this only has to be done once
+* Request an Isaac Account
+  1. Go to the [HPSC home page](https://oit.utk.edu/hpsc/)
+  2. Click the button in the left-hand navigation that says "Request an ISAAC Account".
+  3. On the following page, click the button that says "I have a UT NetID"
+  4. Then follow the prompts to log in and claim your personal account.
 * Introductions
 * [Join Slack](https://join.slack.com/t/utkstatonbioi-dyt2430/shared_invite/zt-476jqwspw-iN40YO7PnbgkGlunj178Fw)
 * [Slides - Intro to Class](https://docs.google.com/presentation/d/1rKp20kdL7XZR02DHn-cZIOBOfdROfcBxSpO8DrIJ_vM/edit?usp=sharing)
