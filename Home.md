@@ -60,6 +60,7 @@ This module will last for 7 class periods. The grading will be as follows:
 * Homework: 
   * Finish/review SWC modules 1 and 2
   * Complete [Canvas Survey](https://utk.instructure.com/courses/263943/assignments/2833464)- abstract of your research, how bioinformatics is/will be important, and what skills you most want to learn
+* [RECORDING](https://utk.instructure.com/accounts/1/external_tools/1509?launch_type=global_navigation&toolId=studio-1509)
 
 ### Class 3. Tuesday August 25th
 * [Slides - Computational Basics and HPCs]()
