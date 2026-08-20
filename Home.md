@@ -65,6 +65,22 @@ This module will last for 7 class periods. The grading will be as follows:
 ### Class 3. Tuesday August 25th
 * [Slides - Computational Basics and HPCs]()
 * [SWC 4](https://swcarpentry.github.io/shell-novice/04-pipefilter.html)
+* Change your prompt. After logging into isaac, in ~/.bashrc, to show full path add: ```PS1='\w\$ '```
+* Log in slightly faster and no need to DUO as many times. One your terminal (before SSHing anywhere), add to .ssh/config
+```
+Host sphinx 
+	HostName sphinx.ag.utk.edu
+	User mstaton1
+	ControlMaster auto
+	ControlPath ~/.ssh/socket_%C
+	ControlPersist yes
+Host isaac
+	HostName login.isaac.tennessee.edu
+	User mstaton1
+	ControlMaster auto
+	ControlPath ~/.ssh/socket_%C
+	ControlPersist yes
+```
 * Homework: 
   1. Finish SWC module
   2. Teach yourself the basics of BLAST and DIAMOND (AI use ok)
