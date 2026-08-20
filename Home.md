@@ -65,6 +65,8 @@ This module will last for 7 class periods. The grading will be as follows:
 ### Class 3. Tuesday August 25th
 * [Slides - Computational Basics and HPCs]()
 * [SWC 4](https://swcarpentry.github.io/shell-novice/04-pipefilter.html)
+
+Optional quality of life improvements:
 * Change your prompt. After logging into isaac, in ~/.bashrc, to show full path add: ```PS1='\w\$ '```
 * Log in slightly faster and no need to DUO as many times. One your terminal (before SSHing anywhere), add to .ssh/config
 ```
