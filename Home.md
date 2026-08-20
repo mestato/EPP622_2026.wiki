@@ -57,18 +57,18 @@ This module will last for 7 class periods. The grading will be as follows:
 * Get data: [shell-lesson-data.zip](https://swcarpentry.github.io/shell-novice/data/shell-lesson-data.zip)
 * [SWC 1](https://swcarpentry.github.io/shell-novice/01-intro.html)
 * [SWC 2](https://swcarpentry.github.io/shell-novice/02-filedir.html)
-* [SWC 3](https://swcarpentry.github.io/shell-novice/03-create.html)
 * Homework: 
   * Finish/review SWC modules 1 and 2
   * Complete [Canvas Survey](https://utk.instructure.com/courses/263943/assignments/2833464)- abstract of your research, how bioinformatics is/will be important, and what skills you most want to learn
 
 ### Class 3. Tuesday August 25th
 * [Slides - Computational Basics and HPCs]()
+* [SWC 3](https://swcarpentry.github.io/shell-novice/03-create.html)
 * [SWC 4](https://swcarpentry.github.io/shell-novice/04-pipefilter.html)
 
-Optional quality of life improvements:
-* Change your prompt. After logging into isaac, in ~/.bashrc, to show full path add: ```PS1='\w\$ '```
-* Log in slightly faster and no need to DUO as many times. One your terminal (before SSHing anywhere), add to .ssh/config
+* Optional quality of life improvements:
+  * Change your prompt. After logging into isaac, in ~/.bashrc, to show full path add: ```PS1='\w\$ '```
+  * Log in slightly faster and no need to DUO as many times. One your terminal (before SSHing anywhere), add to .ssh/config
 ```
 Host sphinx 
 	HostName sphinx.ag.utk.edu
