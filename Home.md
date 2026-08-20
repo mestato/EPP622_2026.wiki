@@ -53,7 +53,7 @@ This module will last for 7 class periods. The grading will be as follows:
 
 
 ### Class 2. Thursday August 20th
-* Discussion of reading
+* Discussion of reading, [[Class 2 Discussion Seeds]]
 * Get data: [shell-lesson-data.zip](https://swcarpentry.github.io/shell-novice/data/shell-lesson-data.zip)
 * [SWC 1](https://swcarpentry.github.io/shell-novice/01-intro.html)
 * [SWC 2](https://swcarpentry.github.io/shell-novice/02-filedir.html)
