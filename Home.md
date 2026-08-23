@@ -63,7 +63,7 @@ This module will last for 7 class periods. The grading will be as follows:
 * [RECORDING](https://utk.instructure.com/accounts/1/external_tools/1509?launch_type=global_navigation&toolId=studio-1509)
 
 ### Class 3. Tuesday August 25th
-* [Slides - Computational Basics and HPCs]()
+* [Slides - Computational Basics and HPCs](https://docs.google.com/presentation/d/1HNAY1zLV7t1vti2Qor_zhZhGIxPo9qYAKgRy4R5Pgsw/edit?usp=sharing)
 * [SWC 3](https://swcarpentry.github.io/shell-novice/03-create.html)
 * [SWC 4](https://swcarpentry.github.io/shell-novice/04-pipefilter.html)
 
@@ -96,7 +96,8 @@ Host isaac
 ### Class 4. Thursday August 27th
 * Discussion of reading
 * Lab - BLAST and DIAMOND
-* Homework: Finish SWC module
+* htop and ps -ef
+* Homework: Finish lab if we aren't done by end of class
 
 ### Class 5. Tuesday September 1st
 * Slides 
