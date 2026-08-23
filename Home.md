@@ -86,7 +86,7 @@ Host isaac
 ```
 * Homework: 
   1. Finish SWC module
-  2. Teach yourself the basics of BLAST and DIAMOND (AI use ok)
+  2. Teach yourself (WARNING AI generated content ahead) [[the basics of BLAST and DIAMOND]]
     * Altschul et al, 1990. [Basic local alignment search tool](https://www.sciencedirect.com/science/article/pii/S0022283605803602?via%3Dihub). Key concepts: word-based seeding, high-scoring segment pairs (HSPs), and the statistical framework for E-values.
     * Altschul et al, 1997. [Gapped BLAST and PSI-BLAST: a new generation of protein database search programs](https://academic.oup.com/nar/article/25/17/3389/1061651) Key concepts: gapped alignments and the position-specific scoring matrix (PSSM) framework - PSI-BLAST
     * Buchfink, Xie & Huson, 2015. [Fast and sensitive protein alignment using DIAMOND](https://www.nature.com/articles/nmeth.3176) Key concepts: double-indexing approach, speed gain 
