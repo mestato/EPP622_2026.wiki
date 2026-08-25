@@ -63,6 +63,7 @@ This module will last for 7 class periods. The grading will be as follows:
 * [RECORDING](https://utk.instructure.com/accounts/1/external_tools/1509?launch_type=global_navigation&toolId=studio-1509)
 
 ### Class 3. Tuesday August 25th
+* Test 1 sign up on canvas was a fail - lets try google sheets - [New Test 1 Sign Up](https://docs.google.com/spreadsheets/d/1puU9Upg4MlitlbmTh3RWIBS_QXceVQwWPhhpu4Sruu0/edit?usp=sharing)
 * [Slides - Computational Basics and HPCs](https://docs.google.com/presentation/d/1HNAY1zLV7t1vti2Qor_zhZhGIxPo9qYAKgRy4R5Pgsw/edit?usp=sharing)
 * [SWC 3](https://swcarpentry.github.io/shell-novice/03-create.html)
 * [SWC 4](https://swcarpentry.github.io/shell-novice/04-pipefilter.html)
