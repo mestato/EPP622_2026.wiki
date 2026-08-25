@@ -95,7 +95,7 @@ Papers:
 * Buchfink, Xie & Huson, 2015. [Fast and sensitive protein alignment using DIAMOND](https://www.nature.com/articles/nmeth.3176) Key concepts: double-indexing approach, speed gain 
 * Buchfink, Reuter & Drost, 2021. [Sensitive protein alignments at tree-of-life scale using DIAMOND](https://www.nature.com/articles/s41592-021-01101-x) Key concepts: --very-sensitive and --ultra-sensitive modes match BLASTP sensitivity while achieving an 80× speedup, why algorithmic efficiency matters at genomic scale
 
-[Slides from last year](https://docs.google.com/presentation/d/1NecHweqYZ9HMICOp_YQnfKBCq_wmDiScjMQbIF_uFxE/edit?slide=id.g1500474a793_0_269#slide=id.g1500474a793_0_269) - Do my slides do a better job than AI? I'm not sure! I think they both have advantages and disadvantages.
+[Slides from last year](https://docs.google.com/presentation/d/1NecHweqYZ9HMICOp_YQnfKBCq_wmDiScjMQbIF_uFxE/edit?slide=id.g1500474a793_0_269#slide=id.g1500474a793_0_269) 
 
 
 
