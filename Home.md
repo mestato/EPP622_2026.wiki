@@ -101,8 +101,8 @@ Papers:
 
 
 ### Class 4. Thursday August 27th
-* Discussion of reading
-* Lab - BLAST and DIAMOND
+* Discussion of reading, [[Class 4 Discussion Seeds]]
+* Lab - [[BLAST and DIAMOND Lab]]
 * VS Code Demo (Zane)
 * htop and ps -ef
 * Homework: Finish lab if we aren't done by end of class
