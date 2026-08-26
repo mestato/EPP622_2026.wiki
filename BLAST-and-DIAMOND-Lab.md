@@ -1,8 +1,8 @@
 ## Set Up
 
-If you haven't already, log into sphinx. Stay in your home directory.
+If you haven't already, log into isaac. Stay in your home directory.
 ```
-ssh yourusername@sphinx.ag.utk.edu
+ssh yourusername@login.isaac.utk.edu
 ```
 
 ## Finding software on Spack
