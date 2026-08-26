@@ -60,7 +60,7 @@ This module will last for 7 class periods. The grading will be as follows:
 * Homework: 
   * Finish/review SWC modules 1 and 2
   * Complete [Canvas Survey](https://utk.instructure.com/courses/263943/assignments/2833464)- abstract of your research, how bioinformatics is/will be important, and what skills you most want to learn
-* [RECORDING](https://utk.instructure.com/accounts/1/external_tools/1509?launch_type=global_navigation&toolId=studio-1509)
+* [RECORDING](https://utk.instructure.com/courses/263943/external_tools/1509) - Updated link should work now 
 
 ### Class 3. Tuesday August 25th
 * Test 1 sign up on canvas was a fail - lets try google sheets - [New Test 1 Sign Up](https://docs.google.com/spreadsheets/d/1puU9Upg4MlitlbmTh3RWIBS_QXceVQwWPhhpu4Sruu0/edit?usp=sharing)
@@ -98,6 +98,7 @@ Papers:
 
 [Slides from last year](https://docs.google.com/presentation/d/1NecHweqYZ9HMICOp_YQnfKBCq_wmDiScjMQbIF_uFxE/edit?slide=id.g1500474a793_0_269#slide=id.g1500474a793_0_269) 
 
+* [RECORDING](https://utk.instructure.com/courses/263943/external_tools/1509)
 
 
 ### Class 4. Thursday August 27th
