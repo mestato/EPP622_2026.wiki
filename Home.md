@@ -18,11 +18,11 @@ ssh username@sphinx.ag.utk.edu
 ```
 or
 ```
-ssh username@login1.isaac.utk.edu
+ssh username@login.isaac.utk.edu
 ```
 
 **Option 2 (Later): ISAAC On Demand**
-* Navigate in your web browser to [login1.isaac.utk.edu](login1.isaac.utk.edu)
+* Navigate in your web browser to [login.isaac.utk.edu](login.isaac.utk.edu)
 * Click on Clusters -> ISAAC Shell Access
 
 </details>
