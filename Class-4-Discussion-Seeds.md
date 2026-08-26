@@ -27,7 +27,7 @@
 
 2. Your protein has a 30-residue insertion relative to its closest homolog. Sketch what BLAST 1990 reports versus BLAST 1997. Which is easier to interpret, and why does it matter for annotation?
 
-3. DIAMOND doesn't use a fundamentally better algorithm than BLAST — the asymptotic complexity is comparable. Where does the 20,000× actually come from? What does that suggest about how you should think about performance in your own analyses?
+3. DIAMOND doesn't use a fundamentally better algorithm than BLAST. Where does the 20,000× actually come from? What does that suggest about how you should think about performance in your own analyses?
 
 4. You run PSI-BLAST for 5 iterations. Between round 2 and round 3 the hit count jumps from 40 to 900. Is this a discovery or a failure? How would you tell the difference?
 
