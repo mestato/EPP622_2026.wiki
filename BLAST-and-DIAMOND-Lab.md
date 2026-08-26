@@ -198,7 +198,7 @@ blastp \
 
 Lets try a medium sized data set next
 ```	
-head -n 500 human.1.protein.faa > human.medium.faa
+head -n 200 human.1.protein.faa > human.medium.faa
 ```	
  
 What size is this db?
@@ -240,19 +240,18 @@ We will need to specify its location, because we installed it and the system doe
 Test it out
 ```
 diamond --version
-diamond --help
+./diamond --version
+/nfs/home/mstaton1/blast_examples/diamond --help
 ```
-
-
 
 Similarly to BLAST, diamond also creates a database:
 ```
-diamond makedb --in human.1.protein.faa --db human_db
+./diamond makedb --in cow.1.protein.faa --db cow_db
 ```
 
-Then, diamond runs... blastp. Note: here we are using the block flag 'b1' to denote amount of memory for diamond to use. According to diamond's documentation, a block size of 1 (b1) corresponds with 1 billion sequence letters to process at a time, and the ram usage in Gb is approximately 6X this value (e.g. using b2 would use 12Gb, and b3 would use 18gb).
+Next run diamond search. Note: here we are using the block flag 'b1' to denote amount of memory for diamond to use. According to diamond's documentation, a block size of 1 (b1) corresponds with 1 billion sequence letters to process at a time, and the ram usage in Gb is approximately 6X this value (e.g. using b2 would use 12Gb, and b3 would use 18gb).
 ```
-diamond blastp -q cow.medium.faa -d human_db.dmnd -b1 -o cow_vs_human_diamond_results.tsv
+./diamond blastp -q human.medium.faa -d cow_db.dmnd -b1 -o human_vs_cow_diamond_results.tsv
 ```
 
 Always read the manual and consider memory usage! Also, whenever using a newer software on GitHub, be sure to swing by the [issues](https://github.com/bbuchfink/diamond/issues) page to see if there are any concerns by fellow users than might influence your analysis.
@@ -260,8 +259,8 @@ Always read the manual and consider memory usage! Also, whenever using a newer s
 ## Compare the times
 We can check the time savings using the time command
 ```
-time diamond blastp -q cow.medium.faa -d human_db.dmnd -o cow_vs_human_diamond_results.tsv -b1
-time blastp -query cow.medium.faa -db human.1.protein.faa -out cow_vs_human_blast_results.tsv
+time ./diamond blastp -q human.medium.faa -d cow_db.dmnd -b1 -o human_vs_cow_diamond_results.tsv
+time blastp -query human.medium.faa -db cow.1.protein.faa -out human_vs_cow_blastp_results.txt
 ```
 Why are there three times?
 * Real-time (real). The real-life time it takes for the process to run from start to finish. This includes any time taken by other processes and the time spent waiting for them to be complete.
@@ -270,4 +269,7 @@ Why are there three times?
 
 User + Sys is typically used for figuring out the actual resource usage, but for this class and this application we can use real as a perfectly fine proxy.
 
-How much faster is diamond?
+How much faster is diamond? How about in --very-sensitive mode?
+```
+time ./diamond blastp -q human.medium.faa -d cow_db.dmnd -b1 -o human_vs_cow_diamond_results.tsv --very-sensitive
+```
