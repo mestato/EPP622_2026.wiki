@@ -2,6 +2,8 @@
 
 [Recordings on Canvas](https://utk.instructure.com/courses/263943/external_tools/13539)
 
+[[Meet Your Classmates]]
+
 <details><summary> <h2> <u>Login Options</u></h2> </font></summary>
 <p>
 
