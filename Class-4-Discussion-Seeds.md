@@ -29,9 +29,7 @@
 
 3. DIAMOND doesn't use a fundamentally better algorithm than BLAST. Where does the 20,000× actually come from? What does that suggest about how you should think about performance in your own analyses?
 
-4. You run PSI-BLAST for 5 iterations. Between round 2 and round 3 the hit count jumps from 40 to 900. Is this a discovery or a failure? How would you tell the difference?
+4. Two sequences share 95% identity over 12 residues. Two others share 28% identity over 400 residues. Which is more likely to be a genuine homolog, and which statistic tells you?
 
-5. Two sequences share 95% identity over 12 residues. Two others share 28% identity over 400 residues. Which is more likely to be a genuine homolog, and which statistic tells you?
-
-6. Explain, without using the words "p-value" or "significant," what $$E = 10^{-8}$$ means to a colleague who has never run BLAST.
+5. Explain, without using the words "p-value" or "significant," what $$E = 10^{-8}$$ means to a colleague who has never run BLAST.
 
