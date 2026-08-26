@@ -9,7 +9,7 @@ ssh yourusername@login.isaac.utk.edu
 
 Some software packages are available through the module system ([more info from OIT here](https://oit.utk.edu/hpsc/available-software-on-isaac-ng/), although they may be out of date.
 
-Lets see what cool software we can play with! This is everything spack *can* install:
+Lets see what cool software we can play with! This is everything module has available:
 
 ```
 module avail
@@ -81,13 +81,14 @@ This is only part of the human and cow protein files. check out how big they are
 ls -lh
 ```
 
-### Running BLAST - Protein vs Protein example
-Lets go back to our blast directory.  The database files are both gzipped, so lets unzip them
+The database files are both gzipped, so lets unzip them
 ```
 cd blast_examples
 gunzip *gz
-ls
+ls -lh
 ```
+How much bigger are they now?
+
 
 Take a look at the head of each file:
 ```
@@ -96,6 +97,8 @@ head human.1.protein.faa
 ```	
 
 Note that the files are in fasta format, even though they end if ".faa" instead of the usual ".fasta". This NCBI's way of denoting that this is a fasta file with amino acids instead of nucleotides.
+
+Learn more about [fasta format](https://en.wikipedia.org/wiki/FASTA_format). This is one of the most common file formats in bioinformatics.
 	
 How many sequences are in each one?
 ```
@@ -103,18 +106,25 @@ grep -c '^>' cow.1.protein.faa
 grep -c '^>' human.1.protein.faa 
 ```
 
+We can practice with wildcards:
+```
+grep -c '^>' *faa
+```
+
 This grep command uses the c flag, which reports a count of lines with a match to the pattern. In this case, the pattern is a regular expression, meaning match only lines that begin with a >. In this case, we are asking to search for lines that begin with a greater than sign using the regex convention of the '^'symbol. 
 
-This is a bit too big, let's take a smaller set for practice. Let's take the first two sequences of the cow proteins, which we can see are on the first 6 lines
+This is a bit too big, let's take a smaller set for practice. Let's take the first 5 sequences of the human proteins, which we can see are on the first 19 lines
 ```
-head -n 16 cow.1.protein.faa > cow.small.faa
+head -n 20 human.1.protein.faa
+head -n 19 human.1.protein.faa > human.small.faa
+cat human.small.faa
 ```	
 
-Now we can blast these two cow sequences against the set of human sequences. First, we need to tell blast about our database. BLAST needs to do some pre-work on the database file prior to searching. This helps to make the software work a lot faster. Use the makeblastdb  command:
+Now we can blast these five human sequences against the set of cow sequences. First, we need to tell blast about our database. BLAST needs to do some pre-work on the database file prior to searching. This helps to make the software work a lot faster. Use the makeblastdb  command:
 
 ### Making a BLAST database
 ```
-makeblastdb -in human.1.protein.faa -dbtype prot
+makeblastdb -in cow.1.protein.faa -dbtype prot
 ls
 ```	
 
@@ -125,10 +135,10 @@ Note that this makes a lot of extra files, with the same name as the database pl
 Now we can run the blast job. We will use blastp, which is appropriate for protein to protein comparisons.
 
 ```
-blastp -query cow.small.faa -db human.1.protein.faa -out cow_vs_human_blast_results.txt
+blastp -query human.small.faa -db cow.1.protein.faa -out human_vs_cow_blastp_results.txt
 ```	
 
-Take a look at the results in nano. Note that there can be more than one match between the query and the same subject. These are referred to as high-scoring segment pairs (HSPs).
+Take a look at the results in nano. 
 
 Lets also take a look at the help pages. Unfortunately, there are no man pages (those are usually reserved for shell commands, but some software authors will provide them as well), but there is a text help output
 ```
@@ -157,12 +167,7 @@ blastp \
 
 Whoa!? What are those slashes? In a practical sense, these tell the shell "I'm not done with this command yet". In a literal sense, the forward slash is an "escape" character, and it's telling the shell to interpret the newline as just a newline, not a "submit" of the command.
 
-Check out the results with nano.
-
-You MAY get an error message such as `Segmentation fault` when running nano. If so, load it from spack:
-```
-spack load nano
-```
+Check out the results with head, cat and/or nano.
 
 Tab-delimited has these default columns (-outfmt 7):
 ```
