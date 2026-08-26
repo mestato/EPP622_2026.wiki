@@ -5,41 +5,28 @@ If you haven't already, log into isaac. Stay in your home directory.
 ssh yourusername@login.isaac.utk.edu
 ```
 
-## Finding software on Spack
+## Finding software on Module
 
-Many software packages are available through [the spack system](https://spack.io/). Spack manages scientific software (usually pretty well but not always!) This is a way for a computer system to manage many software packages and make them available to users. For you to use spack, we need to add some information to a file in your home directory called `.bash_profile`. This is a hidden file that you normally don't have to worry about too much. It contains commands that run every time you log in, and it's usually for configurations.
+Some software packages are available through the module system ([more info from OIT here](https://oit.utk.edu/hpsc/available-software-on-isaac-ng/), although they may be out of date.
 
 Lets see what cool software we can play with! This is everything spack *can* install:
 
 ```
-spack list
+module avail
+```
+Return to scroll down, q to quit.
+
+Search for something specific (although this is a terrible search, it has to exactly match the first part of the package name)
+```
+module avail blast
 ```
 
-okay, but what is *actually* installed on sphinx?
-```
-spack find
-```
 
-We know we want blast, so we can ask if it is available directly
+Can we search the output of the list results in a better way? This is a great example of how passing (piping) the output of one command to another command can be fast and useful. Lets say you are looking for a package with "mpi" in the name
 
 ```
-spack find blast
-```
-
-Okay, so it seems like it isn't installed, but that is misleading. We've chosen a difficult package to work with for your first package, but only because it is common and there are many versions. Let's do some digging.
-
-
-First, lets search for "spack blast". Yes, internet searches are your best friend when it comes to Linux.
-
-Okay now lets look for blastplus:
-```
-spack find blast-plus
-```
-
-This works, so why didn't the first search for blast find anything? The 'spack list' command used above returns many results, maybe we can somehow search the output of the list results? This is a great example of how passing (piping) the output of one command to another command can be fast and useful.
-
-```
-spack list | grep "blast"
+module avail mpi
+module avail | grep "mpi"
 ```
 
 ---
@@ -47,15 +34,12 @@ spack list | grep "blast"
 > Grep is short hand for "globally search a regular expression and print". So what exactly is a regular expression? Well, it's a formal language to define search patterns. Regular expressions (also known as regex) are extremely powerful, and if you are going to be doing a lot of file manipulation and data science, worth learning more about!
 ---
 
+Is this the most recent version of blast-plus? Lets find out...
 
-Further, we can also see the installation information in spack using 'info'
-```
-spack info blast-plus
-```
 
 Finally, we actually load the existing software package:
 ```
-spack load blast-plus
+module load blast-plus
 ```
 
 Is it working? 
@@ -64,45 +48,6 @@ Is it working?
 blastn -version
 blastp -help
 ```
-
-## Alternatives to Spack
-We can use a locally installed blast version.
-
-```
-/pickett_shared/software/ncbi-blast-2.16.0+/bin/blastn -version
-/pickett_shared/software/ncbi-blast-2.16.0+/bin/blastp -help
-```
-
-You'll have to type the absolute path every time unless you add this to your path variable.
-
----
-> Bash environmental variable
->
-> Environment variables are special variables (like $HOME and $PATH) that contain information about your login session. They're stored for the system shell to use when executing commands. They are usually automatically set, but you can alter them. 
-> [Read more](https://opensource.com/article/19/8/what-are-environment-variables)
----
----
-> $PATH variable
->
-> The PATH variable contains a list of directories the system checks before running a command. Updating the PATH variable will enable you to run any executables found in the directories mentioned in PATH from any directory without typing the absolute file path.
-> [Read more](https://www.digitalocean.com/community/tutorials/how-to-view-and-update-the-linux-path-environment-variable)
----
-
-See what you already have
-```
-echo $PATH
-```
-Add to it
-```
-PATH="/pickett_shared/software/ncbi-blast-2.16.0+/bin:$PATH"
-```
-Keeping your existing paths is important, that is why the variable name is repeated at the end. Now make sure that worked
-```
-blastn -version
-blastp -help
-```
-
-You'll have to do this every time you open a new terminal. Alternatively, you can add this to your ~/.bash_profile and it will automatically be run every time you log in. 
 
 ## BLAST
 
