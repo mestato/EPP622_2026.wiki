@@ -158,10 +158,10 @@ Parameters of interest: `-evalue` ( Default is 10?!?) and `-outfmt`
 Lets get only very meaningful matches with a different output format:
 ```
 blastp \
--query cow.small.faa \
--db human.1.protein.faa \
--out cow_vs_human_blast_results.tsv \
--evalue .1 \
+-query human.small.faa \
+-db cow.1.protein.faa \
+-out human_vs_cow_blastp_results.tsv \
+-evalue .001 \
 -outfmt 7
 ```
 
@@ -189,30 +189,30 @@ I find it very useful to add the subject sequence description to the tabular out
 
 ```
 blastp \
--query cow.small.faa \
--db human.1.protein.faa \
--out cow_vs_human_blast_results.tsv \
--evalue .1 \
+-query human.small.faa \
+-db cow.1.protein.faa \
+-out human_vs_cow_blastp_results.tsv \
+-evalue .0001 \
 -outfmt "7 std stitle" 
 ```
 
 Lets try a medium sized data set next
 ```	
-head -n 500 cow.1.protein.faa > cow.medium.faa
+head -n 500 human.1.protein.faa > human.medium.faa
 ```	
  
 What size is this db?
 ```
-grep -c '^>' cow.medium.faa 
+grep -c '^>' human.medium.faa 
 ```	
 
-Lets run the blast again, but this time lets not have the comment lines, and lets return only the best hit for each query. 
+Lets run the blast again, but this time lets not have the comment lines, and lets return only the best hit for each query, and lets filter by e value of 1e-6
 ```
 blastp \
--query cow.medium.faa \
--db human.1.protein.faa \
--out cow_vs_human_blast_results.tsv \
--evalue .1 \
+-query human.medium.faa \
+-db cow.1.protein.faa \
+-out human_medium_vs_cow_blastp_results.tsv \
+-evalue 1e-10 \
 -outfmt "6 std stitle" \
 -max_target_seqs 1
 ```
@@ -224,36 +224,26 @@ How many results did we get?
 wc -l cow_vs_human_blast_results.tsv
 ```
 
-This is still very small compared to what we can do. Lets imagine needing to BLAST 50,000 sequences against a database of 500,000 proteins (a surprisingly common task!). A single command can do that.
+This is still very small compared to what we can do. Lets imagine needing to BLAST 50,000 sequences against a database of 10,000,000 proteins (a surprisingly common task!). A single command can do that.
 
 ## Diamond
 
 An alternative basic alignment tool to BLAST is diamond. Currently, diamond only works for proteins and translated nucleic acid alignments. See the [diamond documentation](https://github.com/bbuchfink/diamond/wiki). Diamond runs *much* faster than BLAST, but hasn't been around as long.
 
-Load up diamond using spack:
+Module doesnt have diamond, so we'll download it
 ```
-spack load diamond
+wget https://github.com/bbuchfink/diamond/releases/download/v2.2.5/diamond-linux64.tar.gz
+tar xzf diamond-linux64.tar.gz
 ```
-there are multiple versions, lets pick the most up to date
-```
-spack load /h7fm4ww
-```
-or you can specify the version directly
-```
-spack load diamond@2.0.15
-```
+We will need to specify its location, because we installed it and the system doesn't know where it is. (To learn more about how to fix this problem go find out about the $PATH environmental variable and how to add to it in your .bashrc)
+
 Test it out
 ```
-which diamond
 diamond --version
 diamond --help
 ```
 
-If spack does not work, use the locally installed version
-```
-PATH="/pickett_shared/software:$PATH"
-which diamond
-```
+
 
 Similarly to BLAST, diamond also creates a database:
 ```
