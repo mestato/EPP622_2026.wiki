@@ -2,7 +2,9 @@
 
 1. Is the categorization of "acquisition, storage, distribution, and analysis" a good way to think about data and data growth? In your own work or your lab's work, which of these four is the actual bottleneck? Or is it something not mentioned at all, like your own time and knowledge of what to do?
 
+
 2. Is the comparison to Twitter and YouTube fair or not fair? How about astronomy?
+
 
 3. Crystal ball gazing is difficult! Here we are and we can score the predictions. They got some things right about growth:
 
@@ -10,7 +12,6 @@
   * Now: Illumina alone reports more than 25k instruments
 * Then: "SRA currently contains more than 3.6 petabases of raw sequence data"
   * Now: 107 petabases
-
 And some things very wrong. Why?
 * Then: "We therefore estimate between 100 million and as many as 2 billion human genomes could be sequenced by 2025"
   * Now: "At least around 2 million humans, likely more, have had their whole genomes sequenced." [cite](https://berkeleygenomics.org/articles/How_many_human_genomes_have_been_sequenced_.html). 
