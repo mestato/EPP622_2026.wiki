@@ -1,11 +1,7 @@
 Noble 2009
 * How are you currently organizing your bioinformatic work? Have you had issues with finding important files or is it working well?
 * Noble's core principle is that "someone unfamiliar with your project should be able to look at your computer files and understand in detail what you did and why," and he notes that most often that someone is you, six months from now. Think of a specific analysis you ran more than six months ago. Could you reproduce it today? What specifically would block you — missing data, missing code, missing parameters, or missing intent?
-* One of my favorite parts of this is that it preserves chronological order of analyses. My lab uses a simplified version of this proposed structure, with a few extra features to preserve chronological order of analyses and the steps within those analyses:
-<img width="922" height="525" alt="image" src="https://github.com/user-attachments/assets/1c27678c-5371-4d37-a21e-a5741be0ecd1" />
-
-What does/would your preferred organization look like?
-
+* One of my favorite parts of this is that it preserves chronological order of analyses. What does/would your preferred organization look like?
 * How would this work with documentation? Like a wiki or lab notebook? Do you store your notes in the same place as your code and data?
 * What is the value of version control? Is it important only for "code" or also for analyses performed on the command line?
 * What is a README file?
