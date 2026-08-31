@@ -109,7 +109,7 @@ Papers:
 * Lab - [[BLAST and DIAMOND Lab]]
 
 ### Class 5. Tuesday September 1st
-* Slides 
+* No slides, straight to lab
 * Lab - [[BLAST and DIAMOND Lab]]
 * [SWC 5](https://swcarpentry.github.io/shell-novice/05-loop.html) - Loops
 * Homework: Finish SWC module and reading:
