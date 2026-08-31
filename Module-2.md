@@ -40,7 +40,7 @@ Readings from right after test 1:
   * Homopolymer - Length-variable indel calls
 
 
-* HW Readings
+* HW Readings - put the class into groups of similar projects and get them to work on an experimental design paper or two? Run small discussion groups with a final report out on thursday?
 
 ### Class 12. Thursday September 24th
 * Discussion
