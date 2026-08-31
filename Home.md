@@ -107,10 +107,10 @@ Papers:
 * Discussion of reading, [[Class 4 Discussion Seeds]]
 * VS Code Demo (Zane)
 * Lab - [[BLAST and DIAMOND Lab]]
-* Homework: Finish lab if we aren't done by end of class
 
 ### Class 5. Tuesday September 1st
 * Slides 
+* Lab - [[BLAST and DIAMOND Lab]]
 * [SWC 5](https://swcarpentry.github.io/shell-novice/05-loop.html) - Loops
 * Homework: Finish SWC module and reading:
   * UTK Resources
