@@ -14,7 +14,7 @@ Sandve 2013
 * "Scientific papers commonly leave out experimental details essential for reproduction" - have you run into this?
 * Have we developed the ‘‘culture of reproducibility’’ called for by this paper over 10 years ago? Why or why not?
 * What do you think minimum standards should include?
-* Which rules are going to be the most difficult to implement? Which are the most important? Are there any that are unnecessary?
+* Which rules are going to be the most difficult to implement? Which are the most important? Are there any that are unnecessary or impossible in some cases?
 
 Both
 * These papers are showing their age. What technologies are being used today to solve these problems?
