@@ -15,3 +15,8 @@ Sandve 2013
 * Have we developed the ‘‘culture of reproducibility’’ called for by this paper over 10 years ago? Why or why not?
 * What do you think minimum standards should include?
 * Which rules are going to be the most difficult to implement? Which are the most important? Are there any that are unnecessary?
+
+Both
+* These papers are showing their age. What technologies are being used today to solve these problems?
+* Sandve Rule 5 says archive all intermediate results. What is the downside to this and when is it safe not to do this? 
+* Noble's lab notebook is external files that live in parallel to the driver script; Sandve Rule 9 suggests that results and interpretation must be tied back to the computation and output. How can this be done?
