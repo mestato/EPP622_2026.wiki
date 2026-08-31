@@ -113,10 +113,12 @@ Papers:
 * Lab - [[BLAST and DIAMOND Lab]]
 * [SWC 5](https://swcarpentry.github.io/shell-novice/05-loop.html) - Loops
 * Homework: Finish SWC module and reading:
+  * Noble 2009. [A Quick Guide to Organizing Computational Biology Projects](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000424)
+  * Sandve et al. 2013. [Ten Simple Rules for Reproducible Computational Research](https://doi.org/10.1371/journal.pcbi.1003285)
   
 
 ### Class 6. Thursday September 3rd
-* Discussion of reading
+* [[Class 5 Discussion Seeds]]
 * Study Guide and Practice Test
 * [SWC 6](https://swcarpentry.github.io/shell-novice/06-script.html) - Bash Scripts
 
@@ -132,8 +134,7 @@ Test - See Sign Up Times on Canvas (-> Calendar -> September 8th)
 
 ## Future Readings
 
-* Noble 2009. [A Quick Guide to Organizing Computational Biology Projects](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000424)
-* Sandve et al. 2013. [Ten Simple Rules for Reproducible Computational Research](https://doi.org/10.1371/journal.pcbi.1003285)
+
 * UTK Resources
     * [https://oit.utk.edu/hpsc/](https://oit.utk.edu/hpsc/)
     * [UTK Research Computing and Storage Infrastructure Facilities](https://liveutk.sharepoint.com/sites/HPSC563/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FHPSC563%2FShared%20Documents%2FGeneral%2FDocumentation%2FSystem%20information%2FISAAC%2FISAAC%20Documents%2FFacilities%5Fdocuments%2F2025%2FISAAC%2DFacilities%2D20250116%2Epdf&parent=%2Fsites%2FHPSC563%2FShared%20Documents%2FGeneral%2FDocumentation%2FSystem%20information%2FISAAC%2FISAAC%20Documents%2FFacilities%5Fdocuments%2F2025&p=true&ga=1)
