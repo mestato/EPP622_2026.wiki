@@ -6,6 +6,7 @@
   * where to file a ticket (i didn’t even notice the hpsc specific system until last week :woman-facepalming:)
   * filesystems - home dir, scratch, project space. what you get, how to see how much you’ve used up, how to request more (edited) 
   * how to buy in
+  * Tennessee AI Initiative (ai-tenn)
 * SLURM
   * the header and how to find the right partition and qos
   * sshing into specific nodes to check on your jobs
