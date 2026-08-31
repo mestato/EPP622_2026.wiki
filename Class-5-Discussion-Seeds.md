@@ -17,7 +17,8 @@ Sandve 2013
 * Which rules are going to be the most difficult to implement? Which are the most important? Are there any that are unnecessary or impossible in some cases?
 
 Both
-* Reproducibility is not equal to correctness
+* Reproducibility is not equal to correctness...
+  * reproducible vs replicable vs robust vs generalizable - what is the difference?
 * These papers are showing their age. What technologies are being used today to solve these problems?
 * If some or all of your analysis code is now AI-generated, what are the new provenance obligations? Is "prompt + model version + date" necessary and/or sufficient? Does AI-assisted coding make this easier or more difficult?
 * Sandve Rule 5 says archive all intermediate results. What is the downside to this and when is it safe not to do this? 
