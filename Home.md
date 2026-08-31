@@ -132,6 +132,8 @@ Test - See Sign Up Times on Canvas (-> Calendar -> September 8th)
 
 ## Module 3: Long Read Assembly and Structural Variation 10/8-10/29
 
+[[ISAAC topic request list]]
+
 ## Module 4: Pangenomes 11/5-12/1
 
 ## Future Readings
