@@ -17,6 +17,7 @@ Sandve 2013
 * Which rules are going to be the most difficult to implement? Which are the most important? Are there any that are unnecessary or impossible in some cases?
 
 Both
+* Why do we care about reproducibility? 
 * Reproducibility is not equal to correctness...
   * reproducible vs replicable vs robust vs generalizable - what is the difference?
 * These papers are showing their age. What technologies are being used today to solve these problems?
