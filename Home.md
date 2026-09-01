@@ -112,6 +112,7 @@ Papers:
 * [New Test 1 Sign Up](https://docs.google.com/spreadsheets/d/1puU9Upg4MlitlbmTh3RWIBS_QXceVQwWPhhpu4Sruu0/edit?usp=sharing) - make sure you are signed up
 * No slides, straight to lab
 * Lab - [[BLAST and DIAMOND Lab]]
+  * [Share your results](https://docs.google.com/spreadsheets/d/1QvT8ZiKxmTZOVJ3QM4TPridFXrsMScBPfgTXycHMpYc/edit?usp=sharing)
 * [SWC 5](https://swcarpentry.github.io/shell-novice/05-loop.html) - Loops
 * Homework: Finish SWC module and reading:
   * Noble 2009. [A Quick Guide to Organizing Computational Biology Projects](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000424)
