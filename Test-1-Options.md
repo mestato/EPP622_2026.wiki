@@ -13,8 +13,8 @@ Skill set for first 10 minute test:
 * delete the file
 * make, rename, and delete a directory
 * view all jobs you are running on a server
-* Given a simple string (such as “AB” or “io”), get a list of all files with that string in their name
-* Given a simple string (such as “AB” or “io”), get a list of all files with that string in their contents
+* ~~Given a simple string (such as “AB” or “io”), get a list of all files with that string in their name~~
+* ~~Given a simple string (such as “AB” or “io”), get a list of all files with that string in their contents~~
 * create and execute a bash script that runs a command
 * redirect the output from a command to a file
 * see what groups you are in
