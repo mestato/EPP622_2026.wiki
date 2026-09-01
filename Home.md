@@ -127,6 +127,7 @@ Papers:
 ### Class 6. Thursday September 3rd
 * [[Class 5 Discussion Seeds]]
 * Study Guide and Practice Test
+  * Files: [middle_earth_test1.zip](https://drive.google.com/file/d/1UiXExpyBsh8SaH6hurLSwfr0rnxliTmU/view?usp=sharing)
 * [SWC 6](https://swcarpentry.github.io/shell-novice/06-script.html) - Bash Scripts
 
 
