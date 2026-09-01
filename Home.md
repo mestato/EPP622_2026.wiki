@@ -115,12 +115,14 @@ Papers:
 * Homework: Finish SWC module and reading:
   * Noble 2009. [A Quick Guide to Organizing Computational Biology Projects](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000424)
   * Sandve et al. 2013. [Ten Simple Rules for Reproducible Computational Research](https://doi.org/10.1371/journal.pcbi.1003285)
-* VSCode Tutorials:
-  * VSCode in 100 seconds: https://www.youtube.com/watch?v=KMxo3T_MTvY
-  * VSCode Beginner's Tutorial: https://www.youtube.com/watch?v=ORrELERGIHs
-* Windows Subsystem for Linux (WSL2) Tutorials:
-  * What Is The Windows Subsystem for Linux (WSL) For?!: https://www.youtube.com/watch?v=EAROgwvOV4s
-  * How to Install WSL2 on Windows 11: https://www.youtube.com/watch?v=JzSZhdptuTs
+
+* Helpful Links:
+  * VSCode Tutorials:
+    * VSCode in 100 seconds: https://www.youtube.com/watch?v=KMxo3T_MTvY
+    * VSCode Beginner's Tutorial: https://www.youtube.com/watch?v=ORrELERGIHs
+  * Windows Subsystem for Linux (WSL2) Tutorials:
+    * What Is The Windows Subsystem for Linux (WSL) For?!: https://www.youtube.com/watch?v=EAROgwvOV4s
+    * How to Install WSL2 on Windows 11: https://www.youtube.com/watch?v=JzSZhdptuTs
 
 ### Class 6. Thursday September 3rd
 * [[Class 5 Discussion Seeds]]
