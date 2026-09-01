@@ -115,7 +115,8 @@ Papers:
 * Homework: Finish SWC module and reading:
   * Noble 2009. [A Quick Guide to Organizing Computational Biology Projects](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000424)
   * Sandve et al. 2013. [Ten Simple Rules for Reproducible Computational Research](https://doi.org/10.1371/journal.pcbi.1003285)
-  
+* VSCode in 100 seconds: https://www.youtube.com/watch?v=KMxo3T_MTvY
+* VSCode Beginner's Tutorial: https://www.youtube.com/watch?v=ORrELERGIHs
 
 ### Class 6. Thursday September 3rd
 * [[Class 5 Discussion Seeds]]
