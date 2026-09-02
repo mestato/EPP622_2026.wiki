@@ -129,7 +129,7 @@ Papers:
 ### Class 6. Thursday September 3rd
 * [[Class 5 Discussion Seeds]]
 * Study Guide and Practice Test
-  * Files: [middle_earth_test1.zip](https://drive.google.com/file/d/1UiXExpyBsh8SaH6hurLSwfr0rnxliTmU/view?usp=sharing)
+  * Files: [middle_earth_test1.zip](https://github.com/mestato/EPP622_2026/raw/refs/heads/main/middle_earth_test1.zip)
 * [SWC 6](https://swcarpentry.github.io/shell-novice/06-script.html) - Bash Scripts
 * Readings for after test 1 (discussion next Thursday) - I will list readings below, but use them only in service to these questions (i.e. I don't expect you to spend a lot of time learning the chemistry of each platform other than Illumina because it is still dominant and what we are using).
   * Goodwin 2016 https://www.nature.com/articles/nrg.2016.49
