@@ -8,7 +8,11 @@
   * how to buy in
   * Tennessee AI Initiative (ai-tenn)
 * SLURM
-  * the header and how to find the right partition and qos
+  * sphinx - do not need SLURM, use google calendar
+  * SLURM the header - all the things
+  * how to find the right partition and qos
+  * if its a your computer issue vs a server issue
+  * how to see if your jobs are running
   * sshing into specific nodes to check on your jobs
     * side note for GPUs - monitor GPU resources with nvidia smi
   * other important slurm commands to know
