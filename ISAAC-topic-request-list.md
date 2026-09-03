@@ -3,12 +3,13 @@
   * dtn1/dtn2/login/login1/login2
   * When it's okay to use commands on the login nodes vs sbatching
   * how to find help on the oit webpages
-  * where to file a ticket (i didn’t even notice the hpsc specific system until last week :woman-facepalming:)
+  * where and how to file a ticket 
   * filesystems - home dir, scratch, project space. what you get, how to see how much you’ve used up, how to request more (edited) 
   * how to buy in
   * Tennessee AI Initiative (ai-tenn)
 * SLURM
   * sphinx - do not need SLURM, use google calendar
+  * how does scheduling work?
   * SLURM the header - all the things
   * how to find the right partition and qos
   * if its a your computer issue vs a server issue
