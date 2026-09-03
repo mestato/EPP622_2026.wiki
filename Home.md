@@ -128,7 +128,7 @@ Papers:
 
 ### Class 6. Thursday September 3rd
 * [[Class 5 Discussion Seeds]]
-* Study Guide and [Practice Test as a doc](https://docs.google.com/document/d/1_K1X9lwHRxDnr1-Hd-93lLHPC8QzQAxpfUpfumdBXBs/edit?usp=sharing), [Practice Test as pptx](https://docs.google.com/presentation/d/1OqTH1U-22zjzxWo7P7irfiY0i_zPNMSe/edit?usp=sharing&ouid=117671002449312371819&rtpof=true&sd=true)
+* [Practice Test as a doc](https://docs.google.com/document/d/1_K1X9lwHRxDnr1-Hd-93lLHPC8QzQAxpfUpfumdBXBs/edit?usp=sharing), [Practice Test as pptx](https://docs.google.com/presentation/d/1OqTH1U-22zjzxWo7P7irfiY0i_zPNMSe/edit?usp=sharing&ouid=117671002449312371819&rtpof=true&sd=true)
   * File: [middle_earth_test1.zip](https://github.com/mestato/EPP622_2026/raw/refs/heads/main/middle_earth_test1.zip)
 * [SWC 6](https://swcarpentry.github.io/shell-novice/06-script.html) - Bash Scripts
 * Readings for after test 1 (discussion next Thursday) - I will list readings below, but use them only in service to these questions (i.e. I don't expect you to spend a lot of time learning the chemistry of each platform other than Illumina because it is still dominant and what we are using).
@@ -139,7 +139,7 @@ Papers:
     * How does understanding the chemistry inform your understanding of how to process the data? Does every sequenced base originate from the target sample? (Hint: No. So what do you do about that?) What does the error profile of a read look like? What do you need to do about that? What are PCR amplification and optical artifacts and are they important?
 
 ### Class 7. Tuesday September 8th
-Test - See Sign Up Times on Canvas (-> Calendar -> September 8th)
+Test - See Sign Up Times
 
 ## Module 2: Short Read Variation 9/10-10/1
 
