@@ -4,9 +4,7 @@ Noble 2009
 * One of my favorite parts of this is that it preserves chronological order of analyses. What does/would your preferred organization look like?
 * How would this work with documentation? Like a wiki or lab notebook? Do you store your notes in the same place as your code and data?
 * What is the value of version control? Is it important only for "code" or also for analyses performed on the command line?
-* What is a README file?
 * AI will robustly annotate all of its code and incorporate numerous error-checks--often by default. Does this always make an analysis more reproducible and more "safe"? How can researchers validate AI-generated code that is more advanced than their own expertise, especially when the code runs and produces a reasonable-looking result?
-* Python and C are mentioned as the authors' preferred languages. Why not stick with a single language? Are the same languages cutting-edge choices for modern bioinformatics?
 
 Sandve 2013
 * "Scientific papers commonly leave out experimental details essential for reproduction" - have you run into this?
