@@ -28,6 +28,9 @@ Readings from right after test 1:
 * Discussion: 
 * Slides: File formats (vcf/bcf), INFO vs. FORMAT — site-level vs. sample-level.
 * Lab: [[Module 2.3 bcftools, vcf filtering]]
+* Homework:
+  * Download Jbrowse2: https://jbrowse.org/jb2/download/
+  * Download IGV: https://igv.org/doc/desktop/#DownloadPage/
 
 ### Class 11. Tuesday September 22nd
 * Slides
