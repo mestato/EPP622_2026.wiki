@@ -168,7 +168,13 @@ mkdir SAMPLENAME
 fastqc ../../raw_data/YOURFILE.fastq.gz -o SAMPLENAME/
 ```
 
-Now time for for loops. First, lets get symbolic links, which will also mean we don't need to specify an output directory.
+The output is html, which provides nice interactive features, but also needs to be copied to your laptop to see in a web browser.
+```
+scp yourusername@login.isaac.utk.edu:/lustre/isaac24/proj/UTK0505/mstaton1/analyses/01_fastqc/SAMPLENAME/\*html .
+```
+
+
+Now time to do the rest - with a for loops. First, lets get symbolic links, which will also mean we don't need to specify an output directory.
 ```
 ln -s ../../raw_data/*fastq.gz .
 ls -l
@@ -181,12 +187,17 @@ do
 done
 ```
 
-The output is html, which provides nice interactive features, but also needs to be copied to your laptop to see in a web browser.
-```
-scp yourusername@login.isaac.utk.edu:/lustre/isaac24/proj/UTK0505/mstaton1/analyses/01_fastqc/\*html .
-```
-
+We could transfer all these over and look at them one by one. But a better option is...
 
 
 ## Multiqc
+Its so easy!
+```
+multiqc .
+```
 
+Now lets take a look at the summary stats by scp'ing them to our laptops.
+
+```
+scp yourusername@login.isaac.utk.edu:/lustre/isaac24/proj/UTK0505/mstaton1/analyses/01_fastqc/multiqc_report.html .
+```
