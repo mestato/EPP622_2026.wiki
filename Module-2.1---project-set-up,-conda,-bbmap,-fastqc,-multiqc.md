@@ -81,9 +81,59 @@ bash link_data.sh
 ls -la
 ```
 
-## Conda set up
+## Miniconda set up
 
-**If you already have a working conda installation, skip the install**
+**If you already have a working anaconda, miniconda, or mamba installation, skip the install**
+
+First, make sure your SCRATCHDIR variable is set to the isaac24 scratch location in your ~/.bashrc
+
+```bash
+
+# add to your ~/.bashrc
+export SCRATCHDIR="/lustre/isaac24/scratch/<your username here>"
+source ~/.bashrc
+echo $SCRATCHDIR
+```
+Don't try to move on with this lab until `echo $SCRATCHDIR` returns `/lustre/isaac24/scratch/<your username here>`
+
+
+Now install miniconda with its files living in scratch instead of your home directory.
+
+```bash
+mkdir -p $SCRATCHDIR/miniconda3
+wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh -O $SCRATCHDIR/miniconda3/miniconda.sh
+bash $SCRATCHDIR/miniconda3/miniconda.sh -b -u -p $SCRATCHDIR/miniconda3
+rm $SCRATCHDIR/miniconda3/miniconda.sh
+source $SCRATCHDIR/miniconda3/bin/activate
+conda config --add channels defaults
+conda config --add channels bioconda
+conda config --add channels conda-forge
+$SCRATCHDIR/miniconda3/bin/conda init
+source .bashrc
+```
+
+Close and reopen a new terminal. Check that everything is working with 
+```
+conda list
+```
+
+[Getting Started with Conda](https://docs.conda.io/projects/conda/en/latest/user-guide/getting-started.html)
+
+---
+> Essential Conda Command List
+
+> Create a new environment:
+> ```bashconda create --name my_env python=3.11```
+---
+Use code with caution.(Replaces my_env with your desired name and specifies the Python version).List all environments:bashconda env list
+Use code with caution.(or conda info --envs). The active environment will have an asterisk * next to it.Activate an environment:bashconda activate my_env
+Use code with caution.Deactivate the current environment:bashconda deactivate
+Use code with caution.Delete an environment:bashconda env remove --name my_env
+Use code with caution. [[1](https://docs.olcf.ornl.gov/software/python/conda_basics.html)] (https://docs.olcf.ornl.gov/software/python/conda_basics.html), [[2](https://docs.conda.io/docs/user-guide/getting-started.html)] (https://docs.conda.io/docs/user-guide/getting-started.html)2. Managing PackagesBefore installing packages, make sure you have activated the environment you want to change. [[1](https://docs.conda.io/docs/user-guide/getting-started.html)] (https://docs.conda.io/docs/user-guide/getting-started.html)Install a package:bashconda install numpy
+Use code with caution.Install from a specific channel:bashconda install -c conda-forge requests
+Use code with caution.(The -c flag tells Conda to search a specific repository like conda-forge).List installed packages in the active environment:bashconda list
+Use code with caution.
+
 
 
 ## Bbmap for coverage
