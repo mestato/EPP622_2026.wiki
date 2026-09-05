@@ -122,28 +122,51 @@ conda list
 ## Essential Conda Command List (and installing software)
 
 Create a new environment (may need to answer "a" for accept and "y" for yes to a few things)
-```conda create --name snps python=3.11```
+```
+conda create --name snps python=3.11
+```
 
 List all environments:
-```conda env list```
+```
+conda env list
+```
 
 Activate an environment
-```conda activate snps```
+```
+conda activate snps
+```
 
-Deactivate the current environment
-```conda deactivate```
-```conda activate snps```
+Deactivate the current environment (then reactivate so we can do installs)
+```
+conda deactivate
+conda activate snps
+```
 
 Install packages (will need to answer "y" for yes to the install and this will take a few minutes)
-```conda install bioconda::bbmap bioconda::fastqc bioconda::multiqc```
+```
+conda install bioconda::bbmap bioconda::fastqc bioconda::multiqc
+```
 
 List installed packages in the active environment
-```conda list```
-
-
-
+```
+conda list
+```
 
 ## Bbmap for coverage
+
+It is nice to get some stats on our reads. Lets use BBMap for this.
+```
+cd /lustre/isaac24/proj/UTK0505/<yourusername>/analyses
+mkdir 01_read_stats
+cd 01_read_stats
+```
+
+```
+which stats.sh
+stats.sh in=../../raw_data/ONEOFYOURFILES
+stats.sh in=../../raw_data/ONEOFYOURFILES > SAMPLENAME.stats.txt
+```
+
 ## Fastqc
 ## Multiqc
 
