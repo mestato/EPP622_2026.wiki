@@ -121,8 +121,10 @@ conda list
 
 ---
 > Essential Conda Command List
+> 
 > Create a new environment:
 > ```conda create --name my_env python=3.11```
+> 
 > List all environments:
 > ```conda env list```
 ---
