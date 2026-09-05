@@ -119,7 +119,7 @@ conda list
 
 [Getting Started with Conda](https://docs.conda.io/projects/conda/en/latest/user-guide/getting-started.html)
 
-### Essential Conda Command List (and installing bbmap)
+## Essential Conda Command List (and installing software)
 
 Create a new environment (may need to answer "a" for accept and "y" for yes to a few things)
 ```conda create --name snps python=3.11```
