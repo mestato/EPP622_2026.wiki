@@ -123,16 +123,19 @@ conda list
 > Essential Conda Command List
 
 > Create a new environment:
-> ```bashconda create --name my_env python=3.11```
+>
+> ```conda create --name my_env python=3.11```
+>
+> List all environments:
+> ```conda env list```
 ---
-Use code with caution.(Replaces my_env with your desired name and specifies the Python version).List all environments:bashconda env list
 Use code with caution.(or conda info --envs). The active environment will have an asterisk * next to it.Activate an environment:bashconda activate my_env
 Use code with caution.Deactivate the current environment:bashconda deactivate
 Use code with caution.Delete an environment:bashconda env remove --name my_env
 Use code with caution. [[1](https://docs.olcf.ornl.gov/software/python/conda_basics.html)] (https://docs.olcf.ornl.gov/software/python/conda_basics.html), [[2](https://docs.conda.io/docs/user-guide/getting-started.html)] (https://docs.conda.io/docs/user-guide/getting-started.html)2. Managing PackagesBefore installing packages, make sure you have activated the environment you want to change. [[1](https://docs.conda.io/docs/user-guide/getting-started.html)] (https://docs.conda.io/docs/user-guide/getting-started.html)Install a package:bashconda install numpy
 Use code with caution.Install from a specific channel:bashconda install -c conda-forge requests
 Use code with caution.(The -c flag tells Conda to search a specific repository like conda-forge).List installed packages in the active environment:bashconda list
-Use code with caution.
+
 
 
 
