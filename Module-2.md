@@ -6,6 +6,11 @@ Readings from right after test 1:
     * For the 2016 "up and coming" platforms, are they still around? Why is Illumina still dominant? Do you think the new platforms mentioned in the 2025 paper are going to dethrone Illumina? Have you heard of any of them?
     * How does understanding the chemistry inform your understanding of how to process the data? Does every sequenced base originate from the target sample? (Hint: No. So what do you do about that?) What does the error profile of a read look like? What do you need to do about that? What are PCR amplification and optical artifacts and are they important?
 
+### Module 2 Grading
+This module will last for 7 class periods. The grading will be as follows:
+* 80% Project-based test
+* 20% In class discussion participation
+
 ### Class 8. Thursday September 10th
 * Discussion
 * A few Slides: File formats (fasta/fastq), read error profiles, intro to data we are using
@@ -34,7 +39,7 @@ Readings from right after test 1:
 
 ### Class 11. Tuesday September 22nd
 * Slides
-* Lab: [[Module 2.4 IGV, snpeff]]
+* Lab: [[Module 2.4 IGV, JBrowse, snpeff]]
 * Try to find
   * Clean SNP - Consistent alt allele, balanced strands, good MAPQ
   * Indel-adjacent misalignment - Ragged pileup of "SNPs" beside an indel
@@ -48,9 +53,10 @@ Readings from right after test 1:
 ### Class 12. Thursday September 24th
 * Discussion
 * Lab: [[Module 2.5 combine across vcfs, visualization]]
+* Assign test
 
 ### Class 13. Tuesday September 29th
-Module 2 test help in class
+Finish any labs we didn't make it through, start Module 2 test help in class
 
 ### Class 14. Thursday October 1st
 Module 2 test help in class
