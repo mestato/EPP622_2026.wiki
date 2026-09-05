@@ -48,7 +48,7 @@ done
 
 Make your raw data read only
 
-[Learn about permissions]()
+[Learn about permissions](https://www.linuxfoundation.org/blog/blog/classic-sysadmin-understanding-linux-file-permissions)
 
 ```
 chmod u-w *gz
