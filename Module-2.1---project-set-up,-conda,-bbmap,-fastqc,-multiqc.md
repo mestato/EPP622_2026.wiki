@@ -38,14 +38,54 @@ mkdir analyses
 cd raw_data
 ```
 Copy the ten files you have been assigned into your raw_data folder.
-
+```copy_files.sh
+for file in /lustre/isaac24/proj/UTK0505/module2_data/lab_data/*fastq.gz
+do
+	echo $file
+	cp $file .
+done
+```
 
 Make your raw data read only
 
 [Learn about permissions]()
 
+```
+chmod u-w *gz
+cd ..
+chmod u-w raw_data
+```
+Now try to delete. It should fail. 
+
+OR better yet, [symbolically link]() the files. Important points about symbolic links:
+* Use the -s flag every time or bad things can happen
+* Use ls to determine both which "files" are actually symbolic links and where they are pointing
+
+Open up permissions, delete the copies, make symbolic links. 
+```
+cd raw_data
+cp copy_data.sh link_data.sh
+```
+Modify link_data.sh
+```
+for file in /lustre/isaac24/proj/UTK0505/module2_data/lab_data/*fastq.gz
+do
+	echo $file
+	ln -s $file .
+done
+```
+
+Now run it
+```
+bash link_data.sh
+ls -la
+```
 
 ## Conda set up
+
+**If you already have a working conda installation, skip the install**
+
+
 ## Bbmap for coverage
 ## Fastqc
 ## Multiqc
