@@ -23,15 +23,26 @@ Dusty Prater | Bryan Nsoh | Ella Pollock | Alyssa Counce | Alexandra Duckworth |
 Each group has 10 files and a fun easter egg courtesy of Zane.
 
 ## Project set up
+Log in and navitage to our class project directory. Project directories have much more space than home directories.
 
+```
 ssh <yourusername>@sphinx.ag.utk.edu
 cd /lustre/isaac24/proj/UTK0505/
+```
+Create a folder to hold your lab work and lets start building some organizational structure.
+```
 mkdir <yourusername>
-cd mstaton1
+cd <yourusername>
 mkdir raw_data
 mkdir analyses
 cd raw_data
+```
+Copy the ten files you have been assigned into your raw_data folder.
 
+
+Make your raw data read only
+
+[Learn about permissions]()
 
 
 ## Conda set up
