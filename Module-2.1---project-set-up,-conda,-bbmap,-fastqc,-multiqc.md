@@ -119,21 +119,26 @@ conda list
 
 [Getting Started with Conda](https://docs.conda.io/projects/conda/en/latest/user-guide/getting-started.html)
 
----
-> Essential Conda Command List
-> 
-> Create a new environment:
-> ```conda create --name my_env python=3.11```
-> 
-> List all environments:
-> ```conda env list```
----
-Use code with caution.(or conda info --envs). The active environment will have an asterisk * next to it.Activate an environment:bashconda activate my_env
-Use code with caution.Deactivate the current environment:bashconda deactivate
-Use code with caution.Delete an environment:bashconda env remove --name my_env
-Use code with caution. [[1](https://docs.olcf.ornl.gov/software/python/conda_basics.html)] (https://docs.olcf.ornl.gov/software/python/conda_basics.html), [[2](https://docs.conda.io/docs/user-guide/getting-started.html)] (https://docs.conda.io/docs/user-guide/getting-started.html)2. Managing PackagesBefore installing packages, make sure you have activated the environment you want to change. [[1](https://docs.conda.io/docs/user-guide/getting-started.html)] (https://docs.conda.io/docs/user-guide/getting-started.html)Install a package:bashconda install numpy
-Use code with caution.Install from a specific channel:bashconda install -c conda-forge requests
-Use code with caution.(The -c flag tells Conda to search a specific repository like conda-forge).List installed packages in the active environment:bashconda list
+### Essential Conda Command List (and installing bbmap)
+
+Create a new environment (may need to answer "a" for accept and "y" for yes to a few things)
+```conda create --name snps python=3.11```
+
+List all environments:
+```conda env list```
+
+Activate an environment
+```conda activate snps```
+
+Deactivate the current environment
+```conda deactivate```
+```conda activate snps```
+
+Install packages (will need to answer "y" for yes to the install and this will take a few minutes)
+```conda install bioconda::bbmap bioconda::fastqc bioconda::multiqc```
+
+List installed packages in the active environment
+```conda list```
 
 
 
