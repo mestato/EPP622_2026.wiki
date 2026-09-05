@@ -144,7 +144,7 @@ conda activate snps
 
 Install packages (will need to answer "y" for yes to the install and this will take a few minutes)
 ```
-conda install bioconda::bbmap bioconda::fastqc bioconda::multiqc
+conda install bioconda::fastqc bioconda::multiqc
 ```
 
 List installed packages in the active environment
@@ -152,21 +152,20 @@ List installed packages in the active environment
 conda list
 ```
 
-## Bbmap for coverage
+## Fastqc
 
-It is nice to get some stats on our reads. Lets use BBMap for this.
+It is important to look at the quality of our reads. Lets use Fastqc for this.
 ```
 cd /lustre/isaac24/proj/UTK0505/<yourusername>/analyses
-mkdir 01_read_stats
-cd 01_read_stats
+mkdir 01_fastqc
+cd 01_fastqc
 ```
 
 ```
-which stats.sh
-stats.sh in=../../raw_data/ONEOFYOURFILES
-stats.sh in=../../raw_data/ONEOFYOURFILES > SAMPLENAME.stats.txt
+which fastqc
+fastqc ../../raw_data/YOURFILE.fastq.gz -o SAMPLENAME/
 ```
 
-## Fastqc
+
 ## Multiqc
 
