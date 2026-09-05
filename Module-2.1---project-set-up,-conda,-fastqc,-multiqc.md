@@ -161,10 +161,31 @@ mkdir 01_fastqc
 cd 01_fastqc
 ```
 
+Lets pick one file name to run this on
 ```
 which fastqc
+mkdir SAMPLENAME
 fastqc ../../raw_data/YOURFILE.fastq.gz -o SAMPLENAME/
 ```
+
+Now time for for loops. First, lets get symbolic links, which will also mean we don't need to specify an output directory.
+```
+ln -s ../../raw_data/*fastq.gz .
+ls -l
+```
+And our bash script. We'll ask fastqc to use two threads to make it slightly faster.
+```fastqc.sh
+for file in *fastq.gz
+do
+    fastqc -t 2 $file
+done
+```
+
+The output is html, which provides nice interactive features, but also needs to be copied to your laptop to see in a web browser.
+```
+scp yourusername@login.isaac.utk.edu:/lustre/isaac24/proj/UTK0505/mstaton1/analyses/01_fastqc/\*html .
+```
+
 
 
 ## Multiqc
