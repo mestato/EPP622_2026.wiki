@@ -1,6 +1,5 @@
 Groups of Students 
 
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 Group 1 | Group 2 | Group 3 | Group 4 | Group 5
 -- | -- | -- | -- | --
 Somnath Aryal | Rachel Salani | Sydney Reeves | Areli Gonzalez-Sandoval | Nandiny Ghosh
