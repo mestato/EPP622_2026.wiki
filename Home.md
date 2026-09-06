@@ -132,12 +132,6 @@ Papers:
   * File: [middle_earth_test1.zip](https://github.com/mestato/EPP622_2026/raw/refs/heads/main/middle_earth_test1.zip)
 * [[Test 1 Option 2 Practice Test]] - TBD, stay after class
 * [SWC 6](https://swcarpentry.github.io/shell-novice/06-script.html) - Bash Scripts
-* Readings for after test 1 (discussion next Thursday) - I will list readings below, but use them only in service to these questions (i.e. I don't expect you to spend a lot of time learning the chemistry of each platform other than Illumina because it is still dominant and what we are using).
-  * Goodwin 2016 https://www.nature.com/articles/nrg.2016.49
-  * Polonis 2025. https://academic.oup.com/clinchem/article/71/1/97/7933574
-  * Questions:
-    * For the 2016 "up and coming" platforms, are they still around? Why is Illumina still dominant? Do you think the new platforms mentioned in the 2025 paper are going to dethrone Illumina? Have you heard of any of them?
-    * How does understanding the chemistry inform your understanding of how to process the data? Does every sequenced base originate from the target sample? (Hint: No. So what do you do about that?) What does the error profile of a read look like? What do you need to do about that? What are PCR amplification and optical artifacts and are they important?
 
 ### Class 7. Tuesday September 8th
 Test - See Sign Up Times
