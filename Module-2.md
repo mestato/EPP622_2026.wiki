@@ -1,20 +1,11 @@
 ### Module 2 Grading
 This module will last for 7 class periods. The grading will be as follows:
 * 80% Project-based test
-* 20% In class discussion participation
-
-## Readings from right before test 1:
-* I will list readings below, but use them only in service to these questions (i.e. I don't expect you to spend a lot of time learning the chemistry of each platform other than Illumina because it is still dominant and what we are using).
-  * Goodwin 2016 https://www.nature.com/articles/nrg.2016.49
-  * Polonis 2025. https://academic.oup.com/clinchem/article/71/1/97/7933574
-  * Questions:
-    * For the 2016 "up and coming" platforms, are they still around? Why is Illumina still dominant? Do you think the new platforms mentioned in the 2025 paper are going to dethrone Illumina? Have you heard of any of them?
-    * How does understanding the chemistry inform your understanding of how to process the data? Does every sequenced base originate from the target sample? (Hint: No. So what do you do about that?) What does the error profile of a read look like? What do you need to do about that? What are PCR amplification and optical artifacts and are they important?
+* 20% In class discussion participation (2)
 
 
 ### Class 8. Thursday September 10th
-* Discussion
-* A few Slides: File formats (fasta/fastq), read error profiles, intro to data we are using
+* Slides: [Illumina](https://docs.google.com/presentation/d/1S5GJzaaS65G5RWMzNNvhSuGlTpnvqSnMkpBdJDqSKm4/edit?slide=id.g3fa3b18abef_0_697#slide=id.g3fa3b18abef_0_697) - Short Read Platforms, Fastq Format, Error Profiles, Intro to lab data
 * Lab: [[Module 2.1 - project set up, conda, fastqc, multiqc]]
 * Homework: Ask an AI assistant of your choice to write you a complete short-read SNP calling pipeline for a haploid fungal genome, starting from paired FASTQ and ending at a filtered VCF. Do not edit it. Do not run it. Submit the raw output verbatim, plus a note recording which model you used, the exact prompt, and the date.
 
