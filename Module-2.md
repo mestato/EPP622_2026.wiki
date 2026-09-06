@@ -5,7 +5,7 @@ This module will last for 7 class periods. The grading will be as follows:
 
 
 ### Class 8. Thursday September 10th
-* Slides: [Illumina](https://docs.google.com/presentation/d/1S5GJzaaS65G5RWMzNNvhSuGlTpnvqSnMkpBdJDqSKm4/edit?slide=id.g3fa3b18abef_0_697#slide=id.g3fa3b18abef_0_697) - Short Read Platforms, Fastq Format, Error Profiles, Intro to lab data
+* [Illumina Slides](https://docs.google.com/presentation/d/1S5GJzaaS65G5RWMzNNvhSuGlTpnvqSnMkpBdJDqSKm4/) - Short Read Platforms, Fastq Format, Error Profiles, Intro to lab data
 * Lab: [[Module 2.1 - project set up, conda, fastqc, multiqc]]
 * Homework: Ask an AI assistant of your choice to write you a complete short-read SNP calling pipeline for a haploid fungal genome, starting from paired FASTQ and ending at a filtered VCF. Do not edit it. Do not run it. Submit the raw output verbatim, plus a note recording which model you used, the exact prompt, and the date.
 
