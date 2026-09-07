@@ -6,18 +6,20 @@ Somnath Aryal | Rachel Salani | Sydney Reeves | Areli Gonzalez-Sandoval | Nandin
 Mai Abdelmotaleb | Laura Dixson | Jacob Padilla Zamora | Anugya Bhattarai | Lark Trott | 
 Eshita Shahanaz | Skylar Calkins | Lily Cooper | Ainun Nadhifah | Amanda Penicks | 
 Marne Quigg | Jigyasa Somani | Ryan Kucera | Kalyssa McNutt | Emily Walker | 
-Dusty Prater | Bryan Nsoh | Ella Pollock | Alyssa Counce | Alexandra Duckworth | 
- | | | | | | 21_FP_OH_FSB_F_1
- | | | | | | 21_FP_OH_FSB_F_10
- | | | | | | 21_FP_OH_FSB_F_11
- | | | | | | 21_FP_OH_FSB_F_12
- | | | | | | 21_FP_OH_FSB_F_13
- | | | | | | 21_FP_OH_FSB_F_14
- | | | | | | 21_FP_OH_FSB_F_15
- | | | | | | 21_FP_OH_FSB_F_16
- | | | | | | 21_FP_OH_FSB_F_17
- | | | | | | 21_FP_OH_FSB_F_18
- | | | | | | 21_FP_OH_FSB_F_19
+Dusty Prater | Bryan Nsoh | Ella Pollock | Alyssa Counce | Alexandra Duckworth |
+
+Group 1 | Group 2 | Group 3 | Group 4 | Group 5 | LabDemo
+-- | -- | -- | -- | -- | --
+21_FA_NC_MHC_F_4 | 21_FP_TN_ARB_F_6 | 21_FP_OH_FSB_M_9 | 21_FA_OH_FSB_F_9 | 21_FP_OH_FSB_F_39 | 21_FP_OH_FSB_F_1
+21_FA_NC_MHC_M_5 | 21_FP_TN_3C_M_4 | 21_FP_TN_SIA_M_4 | 21_FA_OH_FSB_F_5 | 21_FP_NE_COM_M_1 | 21_FP_OH_FSB_F_10
+21_FA_OH_FSB_F_7 | 21_FP_TN_SQH_M_2 | 21_FP_TN_3C_F_5 | 21_FA_OH_FSB_F_6 | 21_FP_NE_SAR_F_2 | 21_FP_OH_FSB_F_11
+21_FA_OH_FSB_M_1 | 21_FP_TN_BGC_M_1 | 21_FP_TN_SIA_F_5 | 21_FP_OH_FSB_M_15 | 21_FP_TN_ETC_M_3 | 21_FP_OH_FSB_F_12
+21_FA_OH_FSB_M_4 | 21_FP_TN_FEN_F_1 | 21_FP_MS_OKT_M_10 | 21_FP_OH_FSB_F_26 | 21_FP_OH_FSB_F_29 | 21_FP_OH_FSB_F_13
+21_FA_OH_FSB_M_8 | 21_FP_OH_FSB_M_20 | 21_FP_TN_TCW_F_10 | 21_FA_OH_FSB_F_4 | 21_FP_OH_FSB_F_8 | 21_FP_OH_FSB_F_14
+21_FA_TN_11E_F_2 | 21_FP_NE_BUR_F_5 | 21_FP_TN_ARB_M_5 | 21_FP_OH_FSB_M_18 | 21_FP_OH_FSB_F_21 | 21_FP_OH_FSB_F_15
+21_FB_OH_FSB_M_3 | 21_FP_NE_BUR_F_6 | 21_FP_TN_TCW_M_21 | 21_FP_OH_FSB_F_19 | 21_FP_OH_FSB_M_8 | 21_FP_OH_FSB_F_16
+21_FP_TN_UT_F_5 | 21_FP_OH_FSB_F_34 | 21_FP_TN_TCW_M_121 | 21_FP_NE_COM_M_2 | 21_FP_MS_OKT_M_6 | 21_FP_OH_FSB_F_17
+21_FP_TN_UT_M_4 | 21_FP_OH_FSB_M_22 | 21_FP_TN_TCW_M_221 | 21_FP_OH_FSB_M_2 | 21_FP_TN_TCW_M_2 | 21_FP_OH_FSB_F_18
 
 
 Each group has 10 files and a fun easter egg courtesy of Zane.
