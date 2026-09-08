@@ -4,6 +4,8 @@
 
 [[Meet Your Classmates]]
 
+Test 1 Data Set: [hitchhikers.zip](https://github.com/mestato/EPP622_2026/raw/refs/heads/main/hitchhikers.zip)
+
 <details><summary> <h2> <u>Login Options</u></h2> </font></summary>
 <p>
 
