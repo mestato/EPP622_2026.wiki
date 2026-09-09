@@ -4,8 +4,6 @@
 
 [[Meet Your Classmates]]
 
-# Test 1 Data Set: [hitchhikers.zip](https://github.com/mestato/EPP622_2026/raw/refs/heads/main/hitchhikers.zip)
-
 <details><summary> <h2> <u>Login Options</u></h2> </font></summary>
 <p>
 
@@ -137,6 +135,9 @@ Papers:
 
 ### Class 7. Tuesday September 8th
 Test - See Sign Up Times
+
+Test 1 Data Set: [hitchhikers.zip](https://github.com/mestato/EPP622_2026/raw/refs/heads/main/hitchhikers.zip)
+
 
 ## Module 2: Short Read Variation 9/10-10/1
 
