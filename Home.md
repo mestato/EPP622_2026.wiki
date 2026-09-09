@@ -32,8 +32,8 @@ ssh username@login.isaac.utk.edu
 </details>
 </p>
 
-[[Module 1]] - 8/18-9/8
-
+## Module 1: Command Line Mastery 8/18-9/8
+Complete. Great job, everyone! See course information here:  [[Module 1]] 
 
 ## Module 2: Short Read Variation 9/10-10/1
 
