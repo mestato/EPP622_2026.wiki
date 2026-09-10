@@ -114,7 +114,7 @@ conda config --add channels defaults
 conda config --add channels bioconda
 conda config --add channels conda-forge
 $SCRATCHDIR/miniconda3/bin/conda init
-source .bashrc
+source ~/.bashrc
 ```
 
 Close and reopen a new terminal. Check that everything is working with 
