@@ -266,7 +266,7 @@ solver: libmamba
 auto_activate: true
 ```
 
-* `channels: \ - conda-forge \ - bioconda`: Adds the download channels: conda-forge (for most default dependencies) and bioconda (most biology dependencies/specialized software). You can add - defaults below the other two channels if your conda cannot find certain dependencies, but this is unlikely.
+* `channels: \ - conda-forge \ - bioconda`: Adds the download channels: conda-forge (for most default dependencies) and bioconda (most biology dependencies/specialized software). You can add `- defaults` below the other two channels if your conda cannot find certain dependencies, but this is unlikely.
 * `channel_priority`: strict : Speeds up solve time by pulling base dependencies from conda-forge first, then bioconda.
 * `allow_non-channel_urls`: true : Allows installation from custom sources.
 * `solver: libmamba` : Drastically reduces environment solve (installation) time.
