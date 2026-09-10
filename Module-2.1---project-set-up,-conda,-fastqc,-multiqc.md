@@ -25,7 +25,7 @@ Group 1 | Group 2 | Group 3 | Group 4 | Group 5 | LabDemo
 Each group has 10 files and a fun easter egg courtesy of Zane.
 
 ## Project set up
-Log in and navitage to our class project directory. Project directories have much more space than home directories.
+Log in to sphinx and navigate to our class project directory. Project directories have much more space than home directories.
 
 ```
 ssh <yourusername>@sphinx.ag.utk.edu
