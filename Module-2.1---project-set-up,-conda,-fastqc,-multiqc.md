@@ -203,3 +203,79 @@ Now lets take a look at the summary stats by scp'ing them to our laptops.
 ```
 scp yourusername@login.isaac.utk.edu:/lustre/isaac24/proj/UTK0505/mstaton1/analyses/01_fastqc/multiqc_report.html .
 ```
+
+## Optional steps for streamlining and speeding up conda
+
+1. First, conda is written in python, which is comparatively slow to lower-level languages like C++. Luckily, someone wrote a nice C++ module to help speed up conda called: `mamba`.
+
+To install mamba:
+```
+conda install mamba
+mamba init
+```
+
+2. Loading conda on login can drastically slow down server login speed. To avoid this, you can insert the following at the bottom of your `.bashrc` file and simply run `conda activate` or `conda activate <environment_name>` to load conda when you need it.
+
+```
+# Lazy Conda/Mamba: init only when first invoked, keeps logins fast
+export MAMBA_ROOT_PREFIX="/lustre/isaac24/scratch/$USER/miniconda3"
+export CONDA_CHANGEPS1=false
+
+__lazy_conda_init() {
+    __conda_setup="$('/lustre/isaac24/scratch/$USER/miniconda3/bin/conda' 'shell.bash' 'hook' 2>/dev/null)"
+    if [ $? -eq 0 ]; then
+        eval "$__conda_setup"
+    else
+        if [ -f "/lustre/isaac24/scratch/$USER/miniconda3/etc/profile.d/conda.sh" ]; then
+            . "/lustre/isaac24/scratch/$USER/miniconda3/etc/profile.d/conda.sh"
+        fi
+    fi
+    unset __conda_setup
+
+    if [ -f "/lustre/isaac24/scratch/$USER/miniconda3/etc/profile.d/mamba.sh" ]; then
+        . "/lustre/isaac24/scratch/$USER/miniconda3/etc/profile.d/mamba.sh"
+    fi
+}
+
+conda() {
+    __lazy_conda_init
+    conda "$@"
+}
+
+mamba() {
+    __lazy_conda_init
+    mamba "$@"
+}
+```
+
+3. Next you can configure your .condarc file, which you can think of as your "settings" for conda. (Note: .condarc lives in your home directory, even if you install miniconda in your scratch directory!) Your conda settings automatically extend to mamba.
+
+To access your .condarc file:
+```
+nano ~/.condarc
+```
+
+4. Now, paste the following in your .condarc, then save and exit.
+```
+channels:
+  - conda-forge
+  - bioconda
+channel_priority: strict
+allow_non_channel_urls: true
+solver: libmamba
+auto_activate: true
+```
+
+* channels: \ - conda-forge \ - bioconda : Adds the download channels: conda-forge (for most default dependencies) and bioconda (most biology dependencies/specialized software). You can add - defaults below the other two channels if your conda cannot find certain dependencies, but this is unlikely.
+* `channel_priority`: strict : Speeds up solve time by pulling base dependencies from conda-forge first, then bioconda.
+* `allow_non-channel_urls`: true : Allows installation from custom sources.
+* `solver: libmamba` : Drastically reduces environment solve (installation) time.
+* `auto_activate`: true : Setting this to true will enable conda automatically when logging into ISAAC, BUT it will drastically slow your log-in time once you have downloaded a lot of software. I suggest setting this to false--and running conda activate only when you need to use conda--if your login time becomes sluggish.
+
+
+5. As a sanity check, reload your conda and check that the changes to your channels were applied:
+```
+conda deactivate
+conda activate
+conda config --show | grep -A4 -e "\bchannels"
+```
