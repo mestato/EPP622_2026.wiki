@@ -125,7 +125,7 @@ conda list
 
 Create a new environment (may need to answer "a" for accept and "y" for yes to a few things)
 ```
-conda create --name snps python=3.11
+conda create --name snps 
 ```
 
 List all environments:
