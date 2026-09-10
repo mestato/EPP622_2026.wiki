@@ -30,6 +30,9 @@ Log in to sphinx and navigate to our class project directory. Project directorie
 ```
 ssh <yourusername>@sphinx.ag.utk.edu
 cd /lustre/isaac24/proj/UTK0505/
+
+# If you do not have access to the course directory, but have access to sphinx, you can access the data here:
+cd /pickett_sphinx/teaching/EPP622_2026
 ```
 Create a folder to hold your lab work and lets start building some organizational structure.
 ```
