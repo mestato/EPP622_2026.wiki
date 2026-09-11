@@ -79,13 +79,13 @@ This module will last for 7 class periods. The grading will be as follows:
   * Homopolymer - Length-variable indel calls
 
 
-* HW Readings - 
+* HW Readings: Select the article most relevant to your area of study and be ready to discuss on Thursday with peers who selected the same paper. 
   * Marees et al., 2018: [A tutorial on conducting genome-wide association studies: Quality control and statistical analysis
 ](https://onlinelibrary-wiley-com.utk.idm.oclc.org/doi/full/10.1002/mpr.1608)
-  * 
-  * 
+  * Hoban et al., 2016: [Finding the Genomic Basis of Local Adaptation:  Pitfalls, Practical Solutions, and  Future Directions](https://www-journals-uchicago-edu.utk.idm.oclc.org/doi/full/10.1086/688018)
+  * Leache and Oakes, 2017: [The Utility of Single Nucleotide Polymorphism (SNP) Data in Phylogenetics
+](https://www.annualreviews.org/content/journals/10.1146/annurev-ecolsys-110316-022645)
 
-put the class into groups of similar projects and get them to work on an experimental design paper or two? Run small discussion groups with a final report out on thursday?
 
 ### Class 12. Thursday September 24th
 * Discussion
