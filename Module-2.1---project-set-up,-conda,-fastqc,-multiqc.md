@@ -270,10 +270,10 @@ auto_activate: true
 ```
 
 * `channels: \ - conda-forge \ - bioconda`: Adds the download channels: conda-forge (for most default dependencies) and bioconda (most biology dependencies/specialized software). You can add `- defaults` below the other two channels if your conda cannot find certain dependencies, but this is unlikely.
-* `channel_priority`: strict : Speeds up solve time by pulling base dependencies from conda-forge first, then bioconda.
-* `allow_non-channel_urls`: true : Allows installation from custom sources.
+* `channel_priority: strict` : Speeds up solve time by pulling base dependencies from conda-forge first, then bioconda.
+* `allow_non-channel_urls: true` : Allows installation from custom sources.
 * `solver: libmamba` : Drastically reduces environment solve (installation) time.
-* `auto_activate`: true : Setting this to true will enable conda automatically when logging into ISAAC, BUT it will drastically slow your log-in time once you have downloaded a lot of software. I suggest setting this to false--and running conda activate only when you need to use conda--if your login time becomes sluggish.
+* `auto_activate: true` : Setting this to true will enable conda automatically when logging into ISAAC, BUT it will drastically slow your log-in time once you have downloaded a lot of software. I suggest setting this to false--and running conda activate only when you need to use conda--if your login time becomes sluggish.
 
 
 5. As a sanity check, reload your conda and check that the changes to your channels were applied:
