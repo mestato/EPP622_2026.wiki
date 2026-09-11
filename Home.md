@@ -79,7 +79,13 @@ This module will last for 7 class periods. The grading will be as follows:
   * Homopolymer - Length-variable indel calls
 
 
-* HW Readings - put the class into groups of similar projects and get them to work on an experimental design paper or two? Run small discussion groups with a final report out on thursday?
+* HW Readings - 
+  * Marees et al., 2018: [A tutorial on conducting genome-wide association studies: Quality control and statistical analysis
+](https://onlinelibrary-wiley-com.utk.idm.oclc.org/doi/full/10.1002/mpr.1608)
+  * 
+  * 
+
+put the class into groups of similar projects and get them to work on an experimental design paper or two? Run small discussion groups with a final report out on thursday?
 
 ### Class 12. Thursday September 24th
 * Discussion
