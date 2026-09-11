@@ -83,7 +83,7 @@ This module will last for 7 class periods. The grading will be as follows:
 
 ### Class 12. Thursday September 24th
 * Discussion
-* Lab: [[Module 2.5 combine across vcfs, visualization]]
+* Lab: [[Module 2.5 Combine across VCFs, SNP Visualization]]
 * Assign test
 
 ### Class 13. Tuesday September 29th
