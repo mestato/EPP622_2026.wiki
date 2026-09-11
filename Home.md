@@ -83,7 +83,7 @@ This module will last for 7 class periods. The grading will be as follows:
 
 ### Class 12. Thursday September 24th
 * Discussion
-* Lab: [[Module 2.5 Combine across VCFs, SNP Visualization]]
+* Lab: [Module 2.5 Combine across VCFs, SNP Visualization](https://github.com/mestato/EPP622_2026/wiki/Module-2.5-Combining-across-VCFs,-SNP-Visualization)
 * Assign test
 
 ### Class 13. Tuesday September 29th
