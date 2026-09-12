@@ -135,7 +135,7 @@ bwa-mem2 mem \
 Fraxinus_pennsylvanica_PE-57.fasta \
  21_FP_OH_FSB_F_10_R1.trimmed.fastq.gz \
  21_FP_OH_FSB_F_10_R2.trimmed.fastq.gz \
- > 21_FP_OH_FSB_F_10_R2.sam
+ > 21_FP_OH_FSB_F_10.sam
 
 ```
 We are doing this so we can look at the sam (do a head and a tail) but it is actually a very bad idea - we want to go straight to a sorted bam.
