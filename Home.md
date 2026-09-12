@@ -50,11 +50,7 @@ This module will last for 7 class periods. The grading will be as follows:
 
 
 ### Class 9. Tuesday September 15th
-* Slides: Read trimming and mapping
-* Slides: File formats (sam/bam/cram, fasta/fastq), read error profiles, data
-  * FLAG — decode a few by hand (samtools flags)
-  * MAPQ 0 — what it means, why multi-mapping reads matter for SNP calling
-  * Read groups (@RG) — sample identity travels in the BAM header, not the filename
+* Slides: [Read mapping and SAM/BAM/CRAM](https://docs.google.com/presentation/d/1GMLGV-HGuYbOM11w1z5iSN_g5NJv0cF_/edit?usp=sharing&ouid=117671002449312371819&rtpof=true&sd=true)
 * Lab: [[Module 2.2 - fastp, bwa mem, samtools]]
 * Reading
   * Danecek 2021 [Twelve years of SAMtools and BCFtools](https://academic.oup.com/gigascience/article/10/2/giab008/6137722)
