@@ -60,14 +60,14 @@ do
         continue    # "continue" jumps to the next sample in the loop
     fi
 
-    # This is your original fastp command, with the filenames replaced by variables.
+    # This is the fastp command, with the filenames replaced by variables.
     fastp \
         --in1 "$R1" \
         --out1 trimmed/"$SAMPLE"_R1.trimmed.fastq.gz \
         --in2 "$R2" \
         --out2 trimmed/"$SAMPLE"_R2.trimmed.fastq.gz \
         --detect_adapter_for_pe \
-        --thread 40 \
+        --thread 2 \
         --json fastp_reports/"$SAMPLE".fastp.json \
         --html fastp_reports/"$SAMPLE".fastp.html
 
@@ -75,6 +75,7 @@ do
 done
 
 echo "All done! Reports are in the fastp_reports/ folder."
+
 ```
 Run the script.
 
