@@ -36,6 +36,7 @@ set -e
 
 # Make a folder to hold the fastp reports (the -p means "don't complain if it already exists").
 mkdir -p fastp_reports
+mkdir -p trimmed
 
 # Loop over every R1 file in the current directory.
 # The * is a wildcard: it matches ANY text, so this matches all 10 R1 files.
@@ -62,21 +63,18 @@ do
     # This is your original fastp command, with the filenames replaced by variables.
     fastp \
         --in1 "$R1" \
+        --out1 trimmed/"$SAMPLE"_R1.trimmed.fastq.gz \
         --in2 "$R2" \
+        --out2 trimmed/"$SAMPLE"_R2.trimmed.fastq.gz \
         --detect_adapter_for_pe \
-        --thread 2 \
+        --thread 40 \
         --json fastp_reports/"$SAMPLE".fastp.json \
         --html fastp_reports/"$SAMPLE".fastp.html
 
-    # To also SAVE the trimmed reads, delete the two --json/--html lines' trailing
-    # backslash issue by adding these two lines above (and mkdir -p trimmed first):
-    #     --out1 trimmed/"$SAMPLE"_R1.trimmed.fastq.gz \
-    #     --out2 trimmed/"$SAMPLE"_R2.trimmed.fastq.gz \
 
 done
 
 echo "All done! Reports are in the fastp_reports/ folder."
-
 ```
 Run the script.
 
