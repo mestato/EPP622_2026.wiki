@@ -214,7 +214,6 @@ scp yourusername@login.isaac.utk.edu:/lustre/isaac24/proj/UTK0505/mstaton1/analy
 To install mamba:
 ```
 conda install mamba
-mamba init
 ```
 
 2. Loading conda on login can drastically slow down server login speed. To avoid this, you should comment out the text from your initial conda installation in your `.bashrc` file by adding # in front of each line. This is what I commented out:
