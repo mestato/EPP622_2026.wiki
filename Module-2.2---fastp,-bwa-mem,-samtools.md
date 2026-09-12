@@ -138,3 +138,19 @@ Fraxinus_pennsylvanica_PE-57.fasta \
 
 ```
 We are doing this so we can look at the sam but it is actually a very bad idea - we want to go straight to a sorted bam.
+```
+    bwa-mem2 mem \
+        -t 2 \
+        -R "@RG\tID:21_FP_OH_FSB_F_10\tSM:21_FP_OH_FSB_F_10\tPL:ILLUMINA"
+        Fraxinus_pennsylvanica_PE-57.fasta \
+        21_FP_OH_FSB_F_10_R1.trimmed.fastq.gz \
+        21_FP_OH_FSB_F_10_R2.trimmed.fastq.gz \
+      | samtools sort \
+        -@ 2 \
+        -o 21_FP_OH_FSB_F_10_R1.sorted.bam \
+        -
+
+    # Build an index (.bai) so genome browsers like IGV can jump to a region
+    # without reading the whole file.
+    samtools index 21_FP_OH_FSB_F_10_R1.sorted.bam
+```
