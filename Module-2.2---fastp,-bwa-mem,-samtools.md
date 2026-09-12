@@ -113,7 +113,7 @@ mkdir 03_bwamem2
 cd 03_bwamem2
 ```
 
-If you were starting from scratch, you would index the reference genome. I have already done this for you, so you don't have to do it and wait on it. Here is what i did:
+If you were starting from scratch, you would index the reference genome. I have already done this for you, so you don't have to do it and wait on it (it took about 5 minutes). Here is what i did:
 
 YOU DO NOT HAVE TO DO THIS
 ```
