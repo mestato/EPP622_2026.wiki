@@ -217,7 +217,7 @@ conda install mamba
 mamba init
 ```
 
-2. Loading conda on login can drastically slow down server login speed. To avoid this, you can insert the following at the bottom of your `.bashrc` file and simply run `conda activate` or `conda activate <environment_name>` to load conda when you need it.
+2. Loading conda on login can drastically slow down server login speed. To avoid this, you should comment out the text from your initial conda installation in your `.bashrc` file and simply run `conda activate` or `conda activate <environment_name>` to load conda when you need it.
 
 ```
 # Lazy Conda/Mamba: init only when first invoked, keeps logins fast
