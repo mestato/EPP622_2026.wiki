@@ -238,8 +238,7 @@ do
         -o ${SAMPLE}.sorted.bam" \
         -
 
-    # Build an index (.bai) so genome browsers like IGV can jump to a region
-    # without reading the whole file.
+    # Build an index 
     samtools index "${SAMPLE}.sorted.bam"
 
 done
@@ -349,7 +348,7 @@ do
         "$R1" \
         "$R2" \
       | samtools sort \
-        -@ 2 \
+        -@ $THREADS \
         -o "$OUTDIR/${SAMPLE}.sorted.bam" \
         -
 
