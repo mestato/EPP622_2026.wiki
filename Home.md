@@ -56,8 +56,9 @@ This module will last for 7 class periods. The grading will be as follows:
 * Lab: [[Module 2.2 - fastp]]
   * [[Module 2.3 - bwa-mem2]]
 * Reading
+  * [[AI generated overview of SNP Calling]]
   * Danecek 2021 [Twelve years of SAMtools and BCFtools](https://academic.oup.com/gigascience/article/10/2/giab008/6137722)
-  * Li H 2014. [Toward better understanding of artifacts in variant calling from high-coverage sequencing data.](https://doi.org/10.1093/bioinformatics/btu356)  
+
 
 ### Class 10. Thursday September 17th
 * Discussion: 
@@ -77,7 +78,7 @@ This module will last for 7 class periods. The grading will be as follows:
   * Strand bias - Alt allele on one strand only
   * Homopolymer - Length-variable indel calls
 
-
+* Reading for all: Li H 2014. [Toward better understanding of artifacts in variant calling from high-coverage sequencing data.](https://doi.org/10.1093/bioinformatics/btu356)  
 * HW Readings: Select the article most relevant to your area of study and be ready to discuss on Thursday with peers who selected the same paper. 
   * Marees et al., 2018: [A tutorial on conducting genome-wide association studies: Quality control and statistical analysis
 ](https://onlinelibrary-wiley-com.utk.idm.oclc.org/doi/full/10.1002/mpr.1608)
