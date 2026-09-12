@@ -102,7 +102,8 @@ screen -r fastp
 ```
        
 ### For Homework:
-Rerun fastqc and multiqc on the trimmed files. Did fastp fix the reports? Doing this is best practice to make sure fastq fixed anything that needed fixing.
+1. Run multiqc on the output json files from fastp and see what it says.
+2. Rerun fastqc and multiqc on the trimmed files. Did fastp fix the reports? Doing this is best practice to make sure fastq fixed anything that needed fixing.
 
 ## BWA-MEM2
 
