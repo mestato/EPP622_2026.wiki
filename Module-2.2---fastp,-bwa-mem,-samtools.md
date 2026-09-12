@@ -24,7 +24,7 @@ fastp   --in1 21_FP_OH_FSB_F_10_R1.fastq.gz \
 ```
 It autodetected our adapter which is convenient. Secure copy the html to your laptop to check out the results.
 
-Now lets run all the samples. Create a run_fastp.sh file. (AI can help)
+Now lets run all the samples. Create a run_fastp.sh file. (AI can help). This will take quite some time.
 ```
 #!/bin/bash
 # run_fastp.sh
@@ -78,6 +78,29 @@ done
 echo "All done! Reports are in the fastp_reports/ folder."
 
 ```
+Run the script.
+
+## Screen
+What if you want this to run and you want to walk away and return later? We can use screen for that. GNU Screen is a terminal multiplexer that lets you run a bash shell or other commands and keep them active in the background even if you disconnect. 
+
+Basic Screen Commands
+* Start a new session: Type `screen`.
+* Start a named session: Type `screen -S myname`
+* List active sessions: Type `screen -ls`
+* Reattach to a session: Type `screen -r` or `screen -r myname`
+* Detach from inside a session: Press Ctrl + A then D. 
+
+Example for our bash script above.
+
+```
+screen -S fastp
+bash run_fastq.sh
+Ctrl + A D
+```
+Now you can exit. Come back later to see if the job finished or had any errors.
+```
+screen -r fastp
+```
        
 ### For Homework:
 Rerun fastqc and multiqc on the trimmed files. Did fastp fix the reports? Doing this is best practice to make sure fastq fixed anything that needed fixing.
@@ -97,6 +120,9 @@ YOU DO NOT HAVE TO DO THIS
 ln -s /lustre/isaac24/proj/UTK0505/module2_data/reference_genome/Fraxinus_pennsylvanica_PE-57.fasta .
 bwa-mem2 index Fraxinus_pennsylvanica_PE-57.fasta
 ```
-
+INSTEAD YOU CAN LINK TO THE FILES HERE
+```
+ln -s /lustre/isaac24/proj/UTK0505/module2_data/reference_genome/Fraxinus_pennsylvanica_PE-57.fasta* .
+```
 
 
