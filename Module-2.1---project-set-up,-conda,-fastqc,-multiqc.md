@@ -217,7 +217,25 @@ conda install mamba
 mamba init
 ```
 
-2. Loading conda on login can drastically slow down server login speed. To avoid this, you should comment out the text from your initial conda installation in your `.bashrc` file and simply run `conda activate` or `conda activate <environment_name>` to load conda when you need it.
+2. Loading conda on login can drastically slow down server login speed. To avoid this, you should comment out the text from your initial conda installation in your `.bashrc` file by adding # in front of each line. This is what I commented out:
+```
+## >>> conda initialize >>>
+## !! Contents within this block are managed by 'conda init' !!
+#__conda_setup="$('/lustre/isaac24/scratch/mstaton1/miniconda3/bin/conda' 'shell.bash' 'hook' 2> /dev/null)"
+#if [ $? -eq 0 ]; then
+#    eval "$__conda_setup"
+#else
+#    if [ -f "/lustre/isaac24/scratch/mstaton1/miniconda3/etc/profile.d/conda.sh" ]; then
+#        . "/lustre/isaac24/scratch/mstaton1/miniconda3/etc/profile.d/conda.sh"
+#    else
+#        export PATH="/lustre/isaac24/scratch/mstaton1/miniconda3/bin:$PATH"
+#    fi
+#fi
+#unset __conda_setup
+## <<< conda initialize <<<
+```
+
+Then add these lines: 
 
 ```
 # Lazy Conda/Mamba: init only when first invoked, keeps logins fast
@@ -250,6 +268,7 @@ mamba() {
     mamba "$@"
 }
 ```
+Now, you will no longer see "(base)" when you log on, and you will run `conda activate` or `conda activate <environment_name>` to load conda when you need it.
 
 3. Next you can configure your .condarc file, which you can think of as your "settings" for conda. (Note: .condarc lives in your home directory, even if you install miniconda in your scratch directory!) Your conda settings automatically extend to mamba.
 
