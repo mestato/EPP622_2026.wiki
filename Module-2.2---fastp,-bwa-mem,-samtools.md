@@ -24,7 +24,62 @@ fastp   --in1 21_FP_OH_FSB_F_10_R1.fastq.gz \
 ```
 It autodetected our adapter which is convenient. Secure copy the html to your laptop to check out the results.
 
-Now lets run all the samples. Create a run_fastp.sh file. (AI can help). This will take quite some time.
+Now lets run all the samples. Create a run_fastp.sh file. this took about a minute per file for me.
+
+Here is a script that I wrote. I start simple:
+```
+## Run all files through fastp
+for R1 in ../../raw_data/*_R1.fastq.gz
+do
+    basename=$(echo "$R1" | sed 's/_R1.fastq.gz//')
+    echo $R1
+    echo $basename
+done
+```
+Now start add the fastp part and check out those variable names
+```
+## Run all files through fastp
+for R1 in ../../raw_data/*_R1.fastq.gz
+do
+    basename=$(echo "$R1" | sed 's/_R1.fastq.gz//')
+    echo $R1
+    echo $basename
+
+
+    echo "fastp   --in1 ${basename}_R1.fastq.gz \
+        --out1 ${basename}_R1.trimmed.fastq.gz \
+        --in2 ${basename}_R2.fastq.gz \
+        --out2 ${basename}_R2.trimmed.fastq.gz \
+        --detect_adapter_for_pe \
+        --thread 2 \
+        --json ${basename}_R1.fastp.json \
+        --html ${basename}_R1.fastp.html
+    "
+done
+```
+Now remove the echo and see if it works
+```
+## Run all files through fastp
+for R1 in ../../raw_data/*_R1.fastq.gz
+do
+    basename=$(echo "$R1" | sed 's/_R1.fastq.gz//')
+    echo $R1
+    echo $basename
+
+
+    fastp   --in1 ${basename}_R1.fastq.gz \
+        --out1 ${basename}_R1.trimmed.fastq.gz \
+        --in2 ${basename}_R2.fastq.gz \
+        --out2 ${basename}_R2.trimmed.fastq.gz \
+        --detect_adapter_for_pe \
+        --thread 2 \
+        --json ${basename}_R1.fastp.json \
+        --html ${basename}_R1.fastp.html
+    
+done
+```
+
+But if we let AI loose we get a lot more complexity... 
 ```
 #!/bin/bash
 # run_fastp.sh
@@ -77,7 +132,8 @@ done
 echo "All done! Reports are in the fastp_reports/ folder."
 
 ```
-Run the script.
+What are the positives and negatives of using AI? How could you make sure you understand what it is doing and if it is doing what you expect?
+
 
 ## Screen
 What if you want this to run and you want to walk away and return later? We can use screen for that. GNU Screen is a terminal multiplexer that lets you run a bash shell or other commands and keep them active in the background even if you disconnect. 
@@ -161,6 +217,35 @@ Now, lets see how to go straight to a sorted bam.
 How much smaller is the bam than the sam?
 
 Now we can get a very similar script going as we did with fastp, to utilize a for loop. You'll also want to run this in screen.
+
+Here is a script I wrote (other than the sample name extraction, which I stole from AI. I normally use sed, this seems easier).
+```
+# Loop over every trimmed R1 file. 
+for R1 in ../02_fastp/trimmed/*_R1.trimmed.fastq.gz
+do
+    # Find the short sample name.
+    SAMPLE="${R1##*/}"
+    SAMPLE="${SAMPLE%_R1.trimmed.fastq.gz}"
+
+    echo "$SAMPLE"
+
+    bwa-mem2 mem \
+        Fraxinus_pennsylvanica_PE-57.fasta -t 2 \
+        "$R1" \
+        ${SAMPLE}_R2.trimmed.fastq.gz \
+      | samtools sort \
+        -@ 2 \
+        -o ${SAMPLE}.sorted.bam" \
+        -
+
+    # Build an index (.bai) so genome browsers like IGV can jump to a region
+    # without reading the whole file.
+    samtools index "${SAMPLE}.sorted.bam"
+
+done
+```
+
+Here is the much longer AI version. What is being added?
 ```
 #!/bin/bash
 # run_bwa.sh
