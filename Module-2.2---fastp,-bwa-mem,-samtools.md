@@ -1,4 +1,4 @@
-Starting on sphinx from this directory: `/lustre/isaac24/proj/UTK0505/yourusesrid`
+Starting on sphinx from this directory: `/lustre/isaac24/proj/UTK0505/yourusesrid` with conda using the snps environment.
 
 ## Fastp
 
@@ -11,7 +11,7 @@ ln -s ../../raw_data/*gz .
 mkdir fastp_trimmed
 ```
 
-Lets run one sample first
+Lets run one sample first. We can generate two types of output - html and json. If we want to use MultiQC later, we need to name the json output files matching the pattern *.fastp.json 
 ```
 fastp   --in1 21_FP_OH_FSB_F_10_R1.fastq.gz \
         --out1 21_FP_OH_FSB_F_10_R1.trimmed.fastq.gz \
@@ -19,8 +19,8 @@ fastp   --in1 21_FP_OH_FSB_F_10_R1.fastq.gz \
         --out2 21_FP_OH_FSB_F_10_R2.trimmed.fastq.gz \
         --detect_adapter_for_pe \
         --thread 2 \
-        --json 21_FP_OH_FSB_F_10_R1.json \
-        --html 21_FP_OH_FSB_F_10_R1.html 
+        --json 21_FP_OH_FSB_F_10_R1.fastp.json \
+        --html 21_FP_OH_FSB_F_10_R1.fastp.html 
 ```
 It autodetected our adapter which is convenient. Secure copy the html to your laptop to check out the results.
 
@@ -65,8 +65,8 @@ do
         --in2 "$R2" \
         --detect_adapter_for_pe \
         --thread 2 \
-        --json fastp_reports/"$SAMPLE".json \
-        --html fastp_reports/"$SAMPLE".html
+        --json fastp_reports/"$SAMPLE".fastp.json \
+        --html fastp_reports/"$SAMPLE".fastp.html
 
     # To also SAVE the trimmed reads, delete the two --json/--html lines' trailing
     # backslash issue by adding these two lines above (and mkdir -p trimmed first):
@@ -79,3 +79,24 @@ echo "All done! Reports are in the fastp_reports/ folder."
 
 ```
        
+### For Homework:
+Rerun fastqc and multiqc on the trimmed files. Did fastp fix the reports? Doing this is best practice to make sure fastq fixed anything that needed fixing.
+
+## BWA-MEM2
+
+Next we will run bwa-mem2 to map the trimmed files to the reference genome. From analyses dir
+```
+mkdir 03_bwamem2
+cd 03_bwamem2
+```
+
+If you were starting from scratch, you would index the reference genome. I have already done this for you, so you don't have to do it and wait on it. Here is what i did:
+
+YOU DO NOT HAVE TO DO THIS
+```
+ln -s /lustre/isaac24/proj/UTK0505/module2_data/reference_genome/Fraxinus_pennsylvanica_PE-57.fasta .
+bwa-mem2 index Fraxinus_pennsylvanica_PE-57.fasta
+```
+
+
+
