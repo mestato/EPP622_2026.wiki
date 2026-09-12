@@ -50,8 +50,10 @@ This module will last for 7 class periods. The grading will be as follows:
 
 
 ### Class 9. Tuesday September 15th
+* Lab: Start on software download so it can run while we talk about read mapping
+  * [[Module 2.1 - project set up, conda, fastqc, multiqc]]
 * Slides: [Read mapping and SAM/BAM/CRAM](https://docs.google.com/presentation/d/1GMLGV-HGuYbOM11w1z5iSN_g5NJv0cF_/edit?usp=sharing&ouid=117671002449312371819&rtpof=true&sd=true)
-* Lab: [[Module 2.2 - fastqc, multiqc, fastp, bwa mem, samtools]]
+* Lab: [[Module 2.2 - fastp, bwa mem, samtools]]
 * Reading
   * Danecek 2021 [Twelve years of SAMtools and BCFtools](https://academic.oup.com/gigascience/article/10/2/giab008/6137722)
   * Li H 2014. [Toward better understanding of artifacts in variant calling from high-coverage sequencing data.](https://doi.org/10.1093/bioinformatics/btu356)  
