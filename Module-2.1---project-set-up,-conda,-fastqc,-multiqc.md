@@ -149,7 +149,7 @@ conda activate snps
 
 Install packages (will need to answer "y" for yes to the install and this will take a few minutes)
 ```
-conda install bioconda::fastqc bioconda::multiqc bioconda::bwamem2 bioconda::fastp bioconda::samtools 
+conda install bioconda::fastqc bioconda::multiqc bioconda::bwa-mem2 bioconda::fastp bioconda::samtools 
 ```
 
 List installed packages in the active environment
