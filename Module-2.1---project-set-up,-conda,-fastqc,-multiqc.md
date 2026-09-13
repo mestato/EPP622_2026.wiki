@@ -95,7 +95,7 @@ First, make sure your SCRATCHDIR variable is set to the isaac24 scratch location
 ```bash
 
 # add to your ~/.bashrc
-export SCRATCHDIR="/lustre/isaac24/scratch/$USER"
+export SCRATCHDIR="/lustre/isaac24/scratch/<your_netid>"
 ```
 
 Then:
