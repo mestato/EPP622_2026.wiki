@@ -90,7 +90,7 @@ ls -la
 
 **If you already have a working anaconda, miniconda, or mamba installation, skip the install**
 
-First, make sure your SCRATCHDIR variable is set to the isaac24 scratch location in your ~/.bashrc
+First, make sure your SCRATCHDIR variable is set to the isaac24 scratch location in your ~/.bashrc. Using nano or the text editor of your choice, add these lines to your ~/.bashrc file (at the end or anywhere is fine):
 
 ```bash
 
@@ -103,7 +103,7 @@ Then run this on the command line (do NOT put in your .bashrc):
 source ~/.bashrc
 echo $SCRATCHDIR
 ```
-Don't try to move on with this lab until `echo $SCRATCHDIR` returns `/lustre/isaac24/scratch/<your username here>`
+Don't try to move on with this lab until that last command -  `echo $SCRATCHDIR` - returns `/lustre/isaac24/scratch/<your username here>`
 
 
 Now install miniconda with its files living in scratch instead of your home directory.
