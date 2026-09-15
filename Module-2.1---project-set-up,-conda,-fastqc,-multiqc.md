@@ -243,7 +243,6 @@ Then add these lines:
 ```
 # Lazy Conda/Mamba: init only when first invoked, keeps logins fast
 export MAMBA_ROOT_PREFIX="/lustre/isaac24/scratch/$USER/miniconda3"
-export CONDA_CHANGEPS1=false
 
 __lazy_conda_init() {
     __conda_setup="$('/lustre/isaac24/scratch/$USER/miniconda3/bin/conda' 'shell.bash' 'hook' 2>/dev/null)"
