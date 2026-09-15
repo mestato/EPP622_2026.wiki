@@ -56,7 +56,7 @@ This module will last for 7 class periods. The grading will be as follows:
 * Lab: [[Module 2.2 - fastp]]
   * [[Module 2.3 - bwa-mem2]]
 * Reading
-  * [[AI generated overview of SNP Calling]]
+  * Nielson 2013 [Genotype and SNP calling from next-generation sequencing data](https://pmc.ncbi.nlm.nih.gov/articles/PMC3593722/)
   * Danecek 2021 [Twelve years of SAMtools and BCFtools](https://academic.oup.com/gigascience/article/10/2/giab008/6137722)
 
 
