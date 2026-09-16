@@ -54,6 +54,7 @@ bcftools call \
   -o 21_FP_OH_FSB_F_10.raw.bcf \
   21_FP_OH_FSB_F_10.pileup.bcf
 ```
+
 Lets take a look at some genotypes
 ```
 bcftools index 21_FP_OH_FSB_F_10.raw.bcf
