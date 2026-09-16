@@ -11,11 +11,12 @@ From your analyses directory.
 mkdir 04_bcftools
 cd 04_bcftools
 ```
+
 Link to a single bam file and its index file. (You may need to change name below to get one of your files). Link to the reference.
 ```
 ln -s ../03_bwamem2/mapped/21_FP_OH_FSB_F_10.sorted.bam .
 ln -s ../03_bwamem2/mapped/21_FP_OH_FSB_F_10.sorted.bam.bai .
-``
+```
 
 We start with mpileup. It walks across every position in the reference, collects the bases stacked there from read alignments, and computes the likelihood of each possible genotype.
 
