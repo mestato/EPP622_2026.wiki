@@ -11,6 +11,11 @@ ln -s ../../raw_data/*gz .
 mkdir fastp_trimmed
 ```
 
+We never took a peak at any of our fastq.gz files to make sure they are correctly formatted. Lets try that now (pick a sample name from your list). zcat is a command-line utility in Unix and Linux used to view the uncompressed contents of a compressed file (such as .gz files) without having to manually extract or uncompress it to disk first. Very useful.
+```
+zcat 21_FP_OH_FSB_F_10_R1.fastq.gz | head -n 16
+```
+
 Lets run one sample first. We can generate two types of output - html and json. If we want to use MultiQC later, we need to name the json output files matching the pattern *.fastp.json 
 ```
 fastp   --in1 21_FP_OH_FSB_F_10_R1.fastq.gz \
