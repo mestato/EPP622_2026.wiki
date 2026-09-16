@@ -91,5 +91,21 @@ MQ | Mapping Quality = The confidence that the reads belong to that specific gen
 INFO/DP | Site level depth. Total raw or combined read depth across all samples combined at this specific genomic coordinate.
 FORMAT/DP | Individual dpeth. Read depth for an individual sample at this specific coordinate.
 
+Bcftools filter is a bit of a nightmare so pay close attention to what you are doing.
+* -i includes, -e excludes
+* Inside FORMAT expressions, | and & are per-sample operators, while || and && collapse across all samples. 
+* you actually use bcftools view (not filter) to get biallelic snps
+
+```
+bcftools view --types snps -m2 -M2 -Oz -o b21_FP_OH_FSB_F_10.filteredMQ40DP10Biallelic.vcf.gz 21_FP_OH_FSB_F_10.filteredMQ40DP10.bcf
+bcftools stats b21_FP_OH_FSB_F_10.filteredMQ40DP10Biallelic.vcf.gz > b21_FP_OH_FSB_F_10.filteredMQ40DP10Biallelic.stats.txt
+```
+Flag | Meaning
+-- | --
+--types snps | Keeps only Single Nucleotide Polymorphisms, removing indels and other variant types.
+-m2 (or --min-alleles 2) | Sets the minimum number of alleles to 2 (removes monomorphic/reference sites).
+-M2 (or --max-alleles 2) | Sets the maximum number of alleles to 2 (removes multiallelic sites with >3 alleles)
+-Oz | Outputs compressed VCF format (instead of bcf)
+
 ## Call variants on multiple samples with a loop
 
