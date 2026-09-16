@@ -3,7 +3,7 @@ We're going to start with a slow, step by step example of one file so that we ca
 
 Get bcftools installed.
 ```
-conda install bioconda::bcftools matplotlib
+conda install bioconda::bcftools
 ```
 
 From your analyses directory.
@@ -82,10 +82,6 @@ bcftools stats 21_FP_OH_FSB_F_10.filteredMQ40DP10.bcf > 21_FP_OH_FSB_F_10.filter
 ```
 Remember INFO is SNP level, FORMAT is genotype level. so this is SNPs only, with a SNP quality of 40 or more and sample read depth of 10 or more. 
 
-We can generate plots too
-```
-plot-vcfstats -p plots_21_FP_OH_FSB_F_10/ 21_FP_OH_FSB_F_10.filteredMQ40DP10.stats.txt
-```
 
 ## Call variants on multiple samples with a loop
 
