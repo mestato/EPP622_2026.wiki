@@ -24,4 +24,4 @@
   * lack of sequencing depth in sequenced sample
   * duplicate reads (i.e. - too little DNA going in, leading to major PCR artifacts)
 
-
+* Compare your fastqc results from Tuesday. Do they match? Are you concerned about any samples?
