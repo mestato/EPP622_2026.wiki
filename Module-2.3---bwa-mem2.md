@@ -203,3 +203,24 @@ echo "Quick check - how well did the reads map?"
 echo "Run this on any one sample:"
 echo "    samtools flagstat $OUTDIR/21_FP_OH_FSB_F_10.sorted.bam"
 ```
+
+## Stats
+
+We need to know if our mapping worked. We are going to use two different samtools commands then aggregate with multiqc.
+
+```
+for bamfile in *bam
+do
+	# The ${VAR%pattern} syntax removes "pattern" from the END of the value.
+	SAMPLE=${bamfile%.sorted.bam}
+	echo $SAMPLE
+
+	samtools stats -@ 2 $bamfile > $SAMPLE.stats.txt
+	samtools flagstat -@ 2 $bamfile > $SAMPLE.flagstat.txt
+done
+```
+
+Take a look at the two types of output files. We can aggregate them with multiqc.
+```
+multiqc .
+```
