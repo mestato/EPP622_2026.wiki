@@ -15,13 +15,13 @@
 * Thinking about scenario 4 vs 5, what is the benefit of doing snp calling prior to genotype calling? (Assuming you have more than one sample and/or a database of known SNPs.)
 
 * These are the main causes of errors in SNP calling. Why and how can you fix/avoid? 
-- incorrect base call in read
-- incorrect alignment of read to reference - read in wrong location
-- incorrect alignment of read to reference - local alignment problem (we'll read more about this soon)
-- incorrect base in reference genome (assembly error)
-- incorrect structure in assembly (collapsed repeats)
-- structural variation in sequenced sample
-- lack of sequencing depth in sequenced sample
-- duplicate reads (i.e. - too little DNA going in, leading to major PCR artifacts)
+  * incorrect base call in read
+  * incorrect alignment of read to reference - read in wrong location
+  * incorrect alignment of read to reference - local alignment problem (we'll read more about this soon)
+  * incorrect base in reference genome (assembly error)
+  * incorrect structure in assembly (collapsed repeats)
+  * structural variation in sequenced sample
+  * lack of sequencing depth in sequenced sample
+  * duplicate reads (i.e. - too little DNA going in, leading to major PCR artifacts)
 
 
