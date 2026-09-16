@@ -83,5 +83,11 @@ bcftools stats 21_FP_OH_FSB_F_10.filteredMQ40DP10.bcf > 21_FP_OH_FSB_F_10.filter
 Remember INFO is SNP level, FORMAT is genotype level. so this is SNPs only, with a SNP quality of 40 or more and sample read depth of 10 or more. 
 
 
+-- | --
+QUAL | Variant Quality Score = The probability that a variant exists at that site. Low value means the evidence for a mutation is weak (often due to low sequencing depth or sequencing errors).
+MQ | Mapping Quality = The confidence that the reads belong to that specific genomic location. Low value means the reads are mapping to multiple places in the genome (e.g., repeats, duplications).
+INFO/DP | Site level depth. Total raw or combined read depth across all samples combined at this specific genomic coordinate.
+FORMAT/DP | Individual dpeth. Read depth for an individual sample at this specific coordinate.
+
 ## Call variants on multiple samples with a loop
 
