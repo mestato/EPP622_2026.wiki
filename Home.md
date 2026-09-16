@@ -65,7 +65,7 @@ This module will last for 7 class periods. The grading will be as follows:
 
 
 ### Class 11. Tuesday September 22nd
-* Slides: File formats (vcf/bcf), INFO vs. FORMAT — site-level vs. sample-level.
+* Slides: [File formats (vcf/bcf)](https://docs.google.com/presentation/d/18EJ736tVYaLPCuvPcEHAZCiqQepDas50xiOPcn1FCq0/edit?usp=sharing)
 * Lab: [[Module 2.3 bcftools, vcf filtering]]
 * Homework:
   * Download Jbrowse2: https://jbrowse.org/jb2/download/
