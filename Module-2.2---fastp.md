@@ -24,8 +24,8 @@ fastp   --in1 21_FP_OH_FSB_F_10_R1.fastq.gz \
         --out2 21_FP_OH_FSB_F_10_R2.trimmed.fastq.gz \
         --detect_adapter_for_pe \
         --thread 2 \
-        --json 21_FP_OH_FSB_F_10_R1.fastp.json \
-        --html 21_FP_OH_FSB_F_10_R1.fastp.html 
+        --json 21_FP_OH_FSB_F_10.fastp.json \
+        --html 21_FP_OH_FSB_F_10.fastp.html 
 ```
 It autodetected our adapter which is convenient. Secure copy the html to your laptop to check out the results.
 
@@ -57,8 +57,8 @@ do
         --out2 ${basename}_R2.trimmed.fastq.gz \
         --detect_adapter_for_pe \
         --thread 2 \
-        --json ${basename}_R1.fastp.json \
-        --html ${basename}_R1.fastp.html
+        --json ${basename}.fastp.json \
+        --html ${basename}.fastp.html
     "
 done
 ```
@@ -78,8 +78,8 @@ do
         --out2 ${basename}_R2.trimmed.fastq.gz \
         --detect_adapter_for_pe \
         --thread 2 \
-        --json ${basename}_R1.fastp.json \
-        --html ${basename}_R1.fastp.html
+        --json ${basename}.fastp.json \
+        --html ${basename}.fastp.html
     
 done
 ```
