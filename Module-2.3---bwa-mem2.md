@@ -20,15 +20,15 @@ ln -s /lustre/isaac24/proj/UTK0505/module2_data/reference_genome/Fraxinus_pennsy
 
 We also need our trimmed files.
 ```
-ln -s ../02_fastq/trimmed/*trimmed.fastq.gz .
+ln -s ../02_fastq/*trimmed.fastq.gz .
 ```
 
 Now lets map one read set to see how it works.
 ```
 bwa-mem2 mem \
 Fraxinus_pennsylvanica_PE-57.fasta \
- ../02_fastp/trimmed/21_FP_OH_FSB_F_10_R1.trimmed.fastq.gz \
- ../02_fastp/trimmed/21_FP_OH_FSB_F_10_R2.trimmed.fastq.gz \
+ 21_FP_OH_FSB_F_10_R1.trimmed.fastq.gz \
+ 21_FP_OH_FSB_F_10_R2.trimmed.fastq.gz \
  > 21_FP_OH_FSB_F_10.sam
 
 ```
@@ -40,8 +40,8 @@ Now, lets see how to go straight to a sorted bam.
         -t 2 \
         -R "@RG\tID:21_FP_OH_FSB_F_10\tSM:21_FP_OH_FSB_F_10\tPL:ILLUMINA"
         Fraxinus_pennsylvanica_PE-57.fasta \
-        ../02_fastp/trimmed/21_FP_OH_FSB_F_10_R1.trimmed.fastq.gz \
-        ../02_fastp/trimmed/21_FP_OH_FSB_F_10_R2.trimmed.fastq.gz \
+        21_FP_OH_FSB_F_10_R1.trimmed.fastq.gz \
+        21_FP_OH_FSB_F_10_R2.trimmed.fastq.gz \
       | samtools sort \
         -@ 2 \
         -o 21_FP_OH_FSB_F_10_R1.sorted.bam \
