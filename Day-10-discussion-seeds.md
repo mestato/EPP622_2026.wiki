@@ -3,7 +3,7 @@
 * You are a SNP and genotype caller. Is there a SNP and what is your genotype call?
   * Easy:
   * Scenario 1. The reference genome has an A. 10 sample reads all have a T.
-  * Scenario 2. The reference genome has an A. 19 sample reads have a T, 1 sample read has an A. The quality of the A base is phred 10.
+  * Scenario 2. The reference genome has an A. 19 sample reads have a T, 1 sample read has an G. The quality of the G base is phred 10.
   * Scenario 3. The reference genome has an A.  7 sample reads have a T, 3 sample reads have an A. The quality of the A and T bases are phred 30+.
   * More Difficult:
   * Scenario 3. The reference genome has an A.  15 sample reads have a A, 2 sample reads have an T. The phred of Ts is 10 and 20.
