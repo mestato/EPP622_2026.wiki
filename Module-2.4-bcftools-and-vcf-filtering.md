@@ -67,15 +67,10 @@ How many variants did we get?
 ```
 bcftools stats  21_FP_OH_FSB_F_10.raw.bcf > 21_FP_OH_FSB_F_10.raw.stats.txt
 ```
+
 OPTIONAL - at this point you could use bcftools norm. Indels get left-aligned and multiallelic records get split so one line = one ALT allele. If you aren't throwing away indels and multiallelic records, this is probably a good idea. 
 
-OPTIONAL - +fill-tags: you may wish to add the INFO fields you'll filter on later on. The caller does not write AF, MAF, or Hardy-Weinberg stats. This plugin computes them from the genotypes. Note the bare -- separating bcftools' own options from the plugin's options. With one sample AF/MAF/HWE are meaningless — they become useful when you have multiple samples.
-
-```
-bcftools +fill-tags 21_FP_OH_FSB_F_10.raw.bcf -Ob -o 21_FP_OH_FSB_F_10.rawtagged.bcf -- -t AN,AC,AF,MAF,NS,ExcHet,HWE,F_MISSING
-bcftools index 21_FP_OH_FSB_F_10.rawtagged.bcf
-bcftools view -r Chr01:10000-2000000 21_FP_OH_FSB_F_10.rawtagged.bcf | tail
-```
+OPTIONAL - at this point you could use bcftools +fill-tags. You may wish to add the INFO fields you'll filter on later on. For example the caller does not write AF, MAF, or Hardy-Weinberg stats. 
 
 Its typical to do filtering at this point. The filtering you do will be based on your project and your experimental design. 
 ```
@@ -107,5 +102,33 @@ Flag | Meaning
 -M2 (or --max-alleles 2) | Sets the maximum number of alleles to 2 (removes multiallelic sites with >3 alleles)
 -Oz | Outputs compressed VCF format (instead of bcf)
 
-## Call variants on multiple samples with a loop
+
+Next, we are going to call variants on multiple samples. We aren't going to use a loop (surprise!). We are going to give all our bam files to bcftools as a list (why would bcftools want to look at all our bamfiles together???)
+
+We will also pipe straight from mpileup to call, because writing mpileup files is unecessary and they take up a lot of room.
+
+Make file of bams
+```
+ls *.bam > bam_list.txt
+```
+Run snp calling
+```
+bcftools mpileup \
+  -Ou \
+  -b bam_list.txt \
+  -f /lustre/isaac24/proj/UTK0505/module2_data/reference_genome/Fraxinus_pennsylvanica_PE-57.fasta \
+  -a AD,ADF,ADR,DP,SP | \
+bcftools call \
+  -m \
+  -v \
+  -Oz \
+  -o module2_data.raw.vcf.gz 
+
+bcftools stats  module2_data.raw.vcf.gz > module2_data.raw.stats.txt
+bcftools filter -i 'TYPE="snp" & INFO/MQ>=40 & FORMAT/DP>=10' -o module2_data.filteredMQ40DP10.vcf.gz module2_data.raw.vcf.gz
+bcftools stats module2_data.filteredMQ40DP10.vcf.gz > module2_data.filteredMQ40DP10.stats.txt
+
+
+done
+```
 
