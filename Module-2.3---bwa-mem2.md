@@ -58,21 +58,26 @@ Now we can get a very similar script going as we did with fastp, to utilize a fo
 Here is a script I wrote (other than the sample name extraction, which I stole from AI. I normally use sed, this seems easier).
 ```
 # Loop over every trimmed R1 file. 
-for R1 in ../02_fastp/trimmed/*_R1.trimmed.fastq.gz
+for R1 in ../02_fastp/*_R1.trimmed.fastq.gz
 do
-    # Find the short sample name.
+    # Get R2 name, retaining path
+    R2="${R1/_R1/_R2}"
+
+    # Find the short sample name - no path
     SAMPLE="${R1##*/}"
     SAMPLE="${SAMPLE%_R1.trimmed.fastq.gz}"
 
+    echo "$R1"
+    echo "$R2"
     echo "$SAMPLE"
 
     bwa-mem2 mem \
-        Fraxinus_pennsylvanica_PE-57.fasta -t 2 \
-        "$R1" \
-        ${SAMPLE}_R2.trimmed.fastq.gz \
+        reference.fa -t 2 \
+        $R1 \
+        $R2 \
       | samtools sort \
         -@ 2 \
-        -o ${SAMPLE}.sorted.bam" \
+        -o $SAMPLE.sorted.bam \
         -
 
     # Build an index 
