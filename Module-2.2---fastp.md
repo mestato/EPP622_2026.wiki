@@ -46,7 +46,7 @@ Now start add the fastp part and check out those variable names
 ## Run all files through fastp
 for R1 in ../../raw_data/*_R1.fastq.gz
 do
-    basename=$(echo "$R1" | sed 's/_R1.fastq.gz//')
+    basename=$(echo "$R1" | xargs basename | sed 's/_R1.fastq.gz//')
     echo $R1
     echo $basename
 
