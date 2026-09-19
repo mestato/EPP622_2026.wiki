@@ -55,16 +55,21 @@ How much smaller is the bam than the sam?
 
 Now we can get a very similar script going as we did with fastp, to utilize a for loop. You'll also want to run this in screen.
 
-Here is a script I wrote (other than the sample name extraction, which I stole from AI. I normally use sed, this seems easier).
+Here is a script I wrote (other than the sample name extraction, which I got from AI. I normally use sed, this seems easier).
 ```
-# Loop over every trimmed R1 file. 
+# Loop over every trimmed R1 file.
 for R1 in ../02_fastp/*_R1.trimmed.fastq.gz
 do
-    # Get R2 name, retaining path
+    # Get R2 name by switching R1 with R2, retaining the full path
     R2="${R1/_R1/_R2}"
 
     # Find the short sample name - no path
+    # first, extract the filename from a full file path.
+    # The ## tells Bash to find the longest possible match from
+    # the beginning of the string and delete it.
+    # The */ matches any text ending with a forward slash.
     SAMPLE="${R1##*/}"
+    # second, remove _R1.trimmed.fastq.gz from the file name
     SAMPLE="${SAMPLE%_R1.trimmed.fastq.gz}"
 
     echo "$R1"
@@ -72,7 +77,8 @@ do
     echo "$SAMPLE"
 
     bwa-mem2 mem \
-        reference.fa -t 2 \
+        Fraxinus_pennsylvanica_PE-57.fasta \
+        -t 2 \
         $R1 \
         $R2 \
       | samtools sort \
@@ -80,7 +86,7 @@ do
         -o $SAMPLE.sorted.bam \
         -
 
-    # Build an index 
+    ## Build an index
     samtools index "${SAMPLE}.sorted.bam"
 
 done
@@ -105,10 +111,10 @@ Here is the much longer AI version. What is being added?
 REF="Fraxinus_pennsylvanica_PE-57.fasta"
 
 # Where the trimmed reads from the fastp step live.
-INDIR="../02_fastp/trimmed"
+INDIR="../02_fastp"
 
 # Where the finished BAM files should go.
-OUTDIR="mapped"
+OUTDIR="."
 
 # How many CPU threads to use. Ask for no more than your computer/node has.
 THREADS=2
@@ -129,7 +135,6 @@ fi
 if [ ! -f "${REF}.bwt.2bit.64" ]; then
     echo "ERROR: cannot find the bwa-mem2 index for $REF"
     echo "       Expected a file named ${REF}.bwt.2bit.64"
-    echo "       Do NOT re-index - ask your instructor for the correct path."
     exit 1
 fi
 
@@ -222,10 +227,12 @@ do
 
 	samtools stats -@ 2 $bamfile > $SAMPLE.stats.txt
 	samtools flagstat -@ 2 $bamfile > $SAMPLE.flagstat.txt
+	samtools coverage $bamfile > $SAMPLE.coverage.txt
+
 done
 ```
 
-Take a look at the two types of output files. We can aggregate them with multiqc.
+Take a look at the three types of output files. We can aggregate them with multiqc.
 ```
 multiqc .
 ```
