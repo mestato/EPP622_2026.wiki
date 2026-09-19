@@ -217,7 +217,7 @@ echo "    samtools flagstat $OUTDIR/21_FP_OH_FSB_F_10.sorted.bam"
 
 ## Stats
 
-We need to know if our mapping worked. We are going to use two different samtools commands then aggregate with multiqc.
+We need to know if our mapping worked. We are going to use two different samtools commands then aggregate with multiqc. Put this in a script and run it
 
 ```
 for bamfile in *bam
