@@ -109,12 +109,13 @@ We will also pipe straight from mpileup to call, because writing mpileup files i
 
 Make file of bams
 ```
-ls *.bam > bam_list.txt
+ls ../03_bwamem2/*bam > bam_list.txt
 ```
 Run snp calling
 ```
 bcftools mpileup \
   -Ou \
+  -q 5 \
   -b bam_list.txt \
   -f /lustre/isaac24/proj/UTK0505/module2_data/reference_genome/Fraxinus_pennsylvanica_PE-57.fasta \
   -a AD,ADF,ADR,DP,SP | \
