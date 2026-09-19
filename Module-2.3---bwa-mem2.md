@@ -50,7 +50,7 @@ samtools sort \
 
 Build an index (.bai) 
 ```
-    samtools index 21_FP_OH_FSB_F_10_R1.sorted.bam
+samtools index 21_FP_OH_FSB_F_10_R1.sorted.bam
 ```
 How much smaller is the bam than the sam?
 
