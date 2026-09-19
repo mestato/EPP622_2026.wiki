@@ -47,8 +47,7 @@ Now, lets see how to go straight to a sorted bam.
         -o 21_FP_OH_FSB_F_10_R1.sorted.bam \
         -
 
-    # Build an index (.bai) so genome browsers like IGV can jump to a region
-    # without reading the whole file.
+    # Build an index (.bai) 
     samtools index 21_FP_OH_FSB_F_10_R1.sorted.bam
 ```
 How much smaller is the bam than the sam?
