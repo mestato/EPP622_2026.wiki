@@ -34,7 +34,7 @@ Fraxinus_pennsylvanica_PE-57.fasta \
 ```
 We are doing this so we can look at the sam (do a head and a tail) but it is actually a very bad idea. 
 
-Now, lets see how to go straight to a sorted bam.
+Now, lets see how to go straight to a sorted bam. (this takes about 7 minutes)
 ```
 bwa-mem2 mem \
 -t 2 \
