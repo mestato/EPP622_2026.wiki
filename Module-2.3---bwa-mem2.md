@@ -44,13 +44,13 @@ Fraxinus_pennsylvanica_PE-57.fasta \
 | \
 samtools sort \
 -@ 2 \
--o 21_FP_OH_FSB_F_10_R1.sorted.bam \
+-o 21_FP_OH_FSB_F_10.sorted.bam \
 -
 ```
 
 Build an index (.bai) 
 ```
-samtools index 21_FP_OH_FSB_F_10_R1.sorted.bam
+samtools index 21_FP_OH_FSB_F_10.sorted.bam
 ```
 How much smaller is the bam than the sam?
 
@@ -88,7 +88,7 @@ do
         -
 
     ## Build an index
-    samtools index "${SAMPLE}.sorted.bam"
+    samtools index "$SAMPLE.sorted.bam"
 
 done
 ```
