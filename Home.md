@@ -73,10 +73,11 @@ This module will last for 7 class periods. The grading will be as follows:
 * Reading for all: Li H 2014. [Toward better understanding of artifacts in variant calling from high-coverage sequencing data.](https://doi.org/10.1093/bioinformatics/btu356)  
 * HW Readings: Select the article most relevant to your area of study and be ready to discuss on Thursday with peers who selected the same paper. 
   * Marees et al., 2018: [A tutorial on conducting genome-wide association studies: Quality control and statistical analysis
-](https://onlinelibrary-wiley-com.utk.idm.oclc.org/doi/full/10.1002/mpr.1608)
-  * Hoban et al., 2016: [Finding the Genomic Basis of Local Adaptation:  Pitfalls, Practical Solutions, and  Future Directions](https://www-journals-uchicago-edu.utk.idm.oclc.org/doi/full/10.1086/688018)
+](https://pmc.ncbi.nlm.nih.gov/articles/PMC6001694/)
+  * Hoban et al., 2016: [Finding the Genomic Basis of Local Adaptation:  Pitfalls, Practical Solutions, and  Future Directions](https://pmc.ncbi.nlm.nih.gov/articles/PMC5457800/)
   * Leache and Oakes, 2017: [The Utility of Single Nucleotide Polymorphism (SNP) Data in Phylogenetics
 ](https://www.annualreviews.org/content/journals/10.1146/annurev-ecolsys-110316-022645)
+  * Sun & Li 2026: [Advances in haplotype phasing and genotype imputation](https://www.nature.com/articles/s41576-025-00895-2)
 
 ### Class 12. Thursday September 24th
 * Discussion
