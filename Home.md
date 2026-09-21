@@ -70,8 +70,8 @@ This module will last for 7 class periods. The grading will be as follows:
 * Homework:
   * Download Jbrowse2: https://jbrowse.org/jb2/download/
   * Download IGV: https://igv.org/doc/desktop/#DownloadPage/
-* Reading for all: Li H 2014. [Toward better understanding of artifacts in variant calling from high-coverage sequencing data.](https://doi.org/10.1093/bioinformatics/btu356)  
-* HW Readings: Select the article most relevant to your area of study and be ready to discuss on Thursday with peers who selected the same paper. 
+* Reading for all: Li H 2014. [Toward better understanding of artifacts in variant calling from high-coverage sequencing data.](https://doi.org/10.1093/bioinformatics/btu356)  - not going to be discussed, but interesting for understanding when and why snp calling fails
+* HW Readings: Select the article most relevant to your area of study and be ready to discuss on Thursday with peers who selected the same paper. Each group will report on the most important points to the rest of the class.
   * Marees et al., 2018: [A tutorial on conducting genome-wide association studies: Quality control and statistical analysis
 ](https://pmc.ncbi.nlm.nih.gov/articles/PMC6001694/)
   * Hoban et al., 2016: [Finding the Genomic Basis of Local Adaptation:  Pitfalls, Practical Solutions, and  Future Directions](https://pmc.ncbi.nlm.nih.gov/articles/PMC5457800/)
