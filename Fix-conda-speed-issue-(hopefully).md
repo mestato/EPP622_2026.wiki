@@ -18,3 +18,9 @@ Now either log out and log back in OR run `source ~/.bashrc`
 ```
 conda create --name snps bioconda::fastqc bioconda::multiqc bioconda::bwa-mem2 bioconda::fastp bioconda::samtools bioconda::bcftools
 ```
+Check that it worked
+```
+conda activate snps
+which samtools
+```
+samtools should be in your $SCRATCHDIR, something like `/lustre/isaac24/scratch/yourusername/.conda/envs/snps/bin/samtools`
