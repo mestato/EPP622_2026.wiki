@@ -13,9 +13,9 @@ YOU DO NOT HAVE TO DO THIS
 ln -s /lustre/isaac24/proj/UTK0505/module2_data/reference_genome/Fraxinus_pennsylvanica_PE-57.fasta .
 bwa-mem2 index Fraxinus_pennsylvanica_PE-57.fasta
 ```
-INSTEAD YOU CAN LINK TO THE FILES HERE
+INSTEAD YOU CAN COPY THE FILES FROM HERE:
 ```
-ln -s /lustre/isaac24/proj/UTK0505/module2_data/reference_genome/Fraxinus_pennsylvanica_PE-57.fasta* .
+cp /lustre/isaac24/proj/UTK0505/module2_data/reference_genome/Fraxinus_pennsylvanica_PE-57.fasta* .
 ```
 
 We also need our trimmed files.
