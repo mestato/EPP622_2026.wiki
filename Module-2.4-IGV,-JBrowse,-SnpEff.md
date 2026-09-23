@@ -23,14 +23,21 @@ mv plot_VCF_stats.txt plot_VCF_stats.py
 python3 plot_VCF_stats.py
 ```
 
-4. Your plots should look similar to the following:
-Site-level Metrics:
+4. Your plots should look similar to the following (click the dropdowns to view the huge images).
+<details><summary> Site-level Metrics: </summary>
+<p>
+
 <img width="1200" height="4200" alt="site_metric_distributions" src="https://github.com/user-attachments/assets/8df95b62-ef7b-4a93-9ba7-1356fb791138" />
 
+</details>
+</p>
 
-Sample-level Metrics:
+<details><summary> Sample-level Metrics: </summary>
+<p>
 <img width="1200" height="1800" alt="sample_metric_distributions" src="https://github.com/user-attachments/assets/b8150e44-7597-4503-ab16-a5e24fb7916e" />
 
+</details>
+</p>
 
 ***
 
