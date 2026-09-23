@@ -7,14 +7,30 @@
 conda create -n variant_qc -c bioconda bcftools matplotlib scipy pandas polars
 ```
 
-2. Second, let's plot the statistics of our VCF files, so we can see the variant statistics distributions from our VCF files.
-[plot_VCF_stats.py](https://github.com/user-attachments/files/32576483/plot_VCF_stats.py)
+2. Second, let's plot the variant statistics distributions from our VCF files to assess quality. Claude and I prepared a python script that should plot the distributions of your data for you.
 
+  * [plot_VCF_stats.txt](https://github.com/user-attachments/files/32576483/plot_VCF_stats.txt)
 
-3.
+To run it, you must do the following: 1) download it and 2) rename it with a `.py` suffix.
+```
+wget https://github.com/user-attachments/files/32576483/plot_VCF_stats.txt
+mv plot_VCF_stats.txt plot_VCF_stats.py
 ```
 
+3. The script should auto-detect and produce PNG plots and statistics in TSV format for each VCF in your current directory. I have only validated this on gzipped VCFs. You simply run the script as follows:
+
 ```
+python3 plot_VCF_stats.py
+```
+
+4. Your plots should look similar to the following:
+Site-level Metrics:
+<img width="1200" height="4400" alt="site_metric_distributions" src="https://github.com/user-attachments/assets/8df95b62-ef7b-4a93-9ba7-1356fb791138" />
+
+
+Sample-level Metrics:
+<img width="1200" height="2000" alt="sample_metric_distributions" src="https://github.com/user-attachments/assets/b8150e44-7597-4503-ab16-a5e24fb7916e" />
+
 
 ***
 
