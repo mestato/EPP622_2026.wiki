@@ -19,6 +19,9 @@
 
 3. Homopolymer - Length-variable indel calls
 
+4. Soft-clipping
+<img width="1200" height="1000" alt="image" src="https://github.com/user-attachments/assets/50e1877d-d1c8-41fc-871b-ee57cd6a7d94" />
+
 
 ***
 
