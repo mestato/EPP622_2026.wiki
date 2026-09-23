@@ -8,9 +8,8 @@ conda create -n variant_qc -c bioconda bcftools matplotlib scipy pandas polars
 ```
 
 2. Second, let's plot the statistics of our VCF files, so we can see the variant statistics distributions from our VCF files.
-```
+[plot_VCF_stats.txt](https://github.com/user-attachments/files/32576483/plot_VCF_stats.txt)
 
-```
 
 3.
 ```
