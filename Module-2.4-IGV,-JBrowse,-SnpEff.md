@@ -9,9 +9,9 @@ conda create -n variant_qc -c bioconda bcftools matplotlib scipy pandas polars
 
 2. Second, let's plot the variant statistics distributions from our VCF files to assess quality. Claude and I prepared a python script that should plot the distributions of your data for you.
 
-  * [plot_VCF_stats.txt](https://github.com/user-attachments/files/32576483/plot_VCF_stats.txt)
+  * Script: [plot_VCF_stats.txt](https://github.com/user-attachments/files/32576483/plot_VCF_stats.txt)
 
-To run it, you must do the following: 1) download it and 2) rename it with a `.py` suffix.
+### _**To run it, you must do the following: 1) download it and 2) rename it with a `.py` suffix.**_
 ```
 wget https://github.com/user-attachments/files/32576483/plot_VCF_stats.txt
 mv plot_VCF_stats.txt plot_VCF_stats.py
