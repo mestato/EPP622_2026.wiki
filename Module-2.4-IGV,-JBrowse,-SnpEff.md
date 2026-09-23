@@ -1,17 +1,18 @@
 ## Module 2.4: Understanding variation
 
-### IGV: Integrative Genomics Viewer
-***
-1. Clean SNP - Consistent alt allele, balanced strands, good MAPQ
-
-
-2. Indel-adjacent misalignment - Ragged pileup of "SNPs" beside an indel
-
-***
+### How do we filter SNPs?
 
 ### JBrowse2: Another Genomics Viewer
 
+1. Clean SNPs and Indels
+<img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/c75c365d-23ae-4d81-88f2-0b60db0ce4c0" />
+
+
+2. Spurious SNPs from misalignments.
+
+
 1. Repeat region - MAPQ 0 reads, spurious calls?
+<img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/0bd4c13d-63ae-4d10-bd46-6220d2d890da" />
 
 
 2. Strand bias - Alt allele on one strand only
