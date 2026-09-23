@@ -2,8 +2,20 @@
 
 ### How do we filter SNPs?
 
-1. First, let's plot the statistics of our VCF files, so we can see the distributions of our file statistics.
+1. First, let's build a new conda environment:
+```
+conda create -n variant_qc -c bioconda bcftools matplotlib scipy pandas
+```
 
+2. Second, let's plot the statistics of our VCF files, so we can see the variant statistics distributions from our VCF files.
+```
+
+```
+
+3.
+```
+
+```
 
 ***
 
