@@ -2,6 +2,13 @@
 
 ### How do we filter SNPs?
 
+1. First, let's plot the statistics of our VCF files, so we can see the distributions of our file statistics.
+
+
+***
+
+### Visualizing alignments and variant calls
+
 ### JBrowse2: Another Genomics Viewer
 
 1. Clean SNPs and Indels
