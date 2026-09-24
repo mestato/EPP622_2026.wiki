@@ -55,23 +55,23 @@ python3 plot_VCF_stats.py
 
 ### JBrowse2: Another Genomics Viewer
 
-1. Clean SNPs and Indels
+### 1. Clean SNPs and Indels
 <img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/c75c365d-23ae-4d81-88f2-0b60db0ce4c0" />
 
 
-2. Spurious SNPs from misalignments.
+### 2. Spurious SNPs from misalignments.
+<img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/7649e892-c822-4c1f-8e3a-8166cba8f75b" />
 
 
-1. Repeat region - MAPQ 0 reads, spurious calls?
+### 3. Repeat region - MAPQ 0 reads, spurious calls?
 <img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/0bd4c13d-63ae-4d10-bd46-6220d2d890da" />
 
 
-2. Strand bias - Alt allele on one strand only
+### 4. Strand bias - Alt allele on one strand only
 
+### 5. Homopolymer - Length-variable indel calls
 
-3. Homopolymer - Length-variable indel calls
-
-4. Soft-clipping
+### 6. Soft-clipping
 <img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/50e1877d-d1c8-41fc-871b-ee57cd6a7d94" />
 
 
