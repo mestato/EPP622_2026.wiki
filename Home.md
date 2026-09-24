@@ -82,7 +82,8 @@ This module will last for 7 class periods. The grading will be as follows:
 
 ### Class 12. Thursday September 24th
 * Discussion
-* Lab: [[Module 2.5: JBrowse2 and Variant Statistic Plots]]
+* Lab: [[Module 2.5 JBrowse2 and Variant Statistic Plots]]
+
 * Try to find
   * Clean SNP - Consistent alt allele, balanced strands, good MAPQ
   * Indel-adjacent misalignment - Ragged pileup of "SNPs" beside an indel
