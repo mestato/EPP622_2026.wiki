@@ -81,6 +81,7 @@ This module will last for 7 class periods. The grading will be as follows:
   * Sun & Li 2026: [Advances in haplotype phasing and genotype imputation](https://www.nature.com/articles/s41576-025-00895-2)
 
 ### Class 12. Thursday September 24th
+* [[Test 2 Description]]
 * Discussion
 * Slides: [VCF Filtering (Continued)](https://docs.google.com/presentation/d/1eWSGH9koLfNONq6bh5np5Q322CWyVtGEs_swAPzErtc/edit?slide=id.p#slide=id.p)
 * Lab: [[Module 2.5 JBrowse2 and Variant Statistic Plots]]
