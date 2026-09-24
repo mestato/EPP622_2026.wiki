@@ -54,26 +54,26 @@ python3 plot_VCF_stats.py
 ### JBrowse2: Visualizing alignments and variant calls
 
 ### 1. Clean SNPs and Indels
-<img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/c75c365d-23ae-4d81-88f2-0b60db0ce4c0" />
+<img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/c75c365d-23ae-4d81-88f2-0b60db0ce4c0" />
 
 
 ### 2. Spurious SNPs from misalignments.
-<img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/7649e892-c822-4c1f-8e3a-8166cba8f75b" />
+<img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/7649e892-c822-4c1f-8e3a-8166cba8f75b" />
 
 
 ### 3. Repeat region - MAPQ 0 reads, spurious calls?
-<img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/0bd4c13d-63ae-4d10-bd46-6220d2d890da" />
+<img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/0bd4c13d-63ae-4d10-bd46-6220d2d890da" />
 
 
 ### 4. Strand bias - Alt allele on one strand only
 
 
 ### 5. Homopolymer - Length-variable indel calls
-<img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/38a841a2-6426-43de-ae0e-5fba6b8ab853" />
+<img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/38a841a2-6426-43de-ae0e-5fba6b8ab853" />
 
 
 ### 6. Soft-clipping
-<img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/50e1877d-d1c8-41fc-871b-ee57cd6a7d94" />
+<img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/50e1877d-d1c8-41fc-871b-ee57cd6a7d94" />
 
 
 ***
