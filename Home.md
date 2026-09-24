@@ -83,7 +83,7 @@ This module will last for 7 class periods. The grading will be as follows:
   1. What is the key insight you took away from this paper? 
   2. Are there any areas you wish the authors had expanded further that left you with additional questions?
   3. Was there anything you didn't understand about this paper that we can clarify as a class?
-  4. Did you learn anything that you can apply to your own work, either technically or conceptually?
+  4. Share a bit about your own project with your group. Did you learn anything that you can apply to your own work, either technically or conceptually?
 
 ### Class 12. Thursday September 24th
 * [[Test 2 Description]]
