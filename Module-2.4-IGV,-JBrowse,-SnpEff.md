@@ -11,7 +11,7 @@ conda create -n variant_qc -c bioconda bcftools matplotlib scipy pandas polars
 
   * Script: [plot_VCF_stats.txt](https://github.com/user-attachments/files/32576483/plot_VCF_stats.txt)
 
-### _**To run it, you must do the following: 1) download it and 2) rename it with a `.py` suffix.**_
+  * _**To run it, you must do the following: 1) download it and 2) rename it with a `.py` suffix.**_
 ```
 wget https://github.com/user-attachments/files/32576483/plot_VCF_stats.txt
 mv plot_VCF_stats.txt plot_VCF_stats.py
@@ -38,6 +38,12 @@ python3 plot_VCF_stats.py
 
 </details>
 </p>
+
+5. Okay, now that we can see our variants, choosing filtering cut-offs becomes simple and obvious. Just kidding.
+<img width="842" height="227" alt="image" src="https://github.com/user-attachments/assets/c82e3459-4473-4448-be5d-d1c02e10d263" />
+
+
+
 
 ***
 
