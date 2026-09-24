@@ -51,9 +51,7 @@ python3 plot_VCF_stats.py
 
 ***
 
-### Visualizing alignments and variant calls
-
-### JBrowse2: Another Genomics Viewer
+### JBrowse2: Visualizing alignments and variant calls
 
 ### 1. Clean SNPs and Indels
 <img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/c75c365d-23ae-4d81-88f2-0b60db0ce4c0" />
