@@ -40,8 +40,14 @@ python3 plot_VCF_stats.py
 </p>
 
 5. Okay, now that we can see our variants, choosing filtering cut-offs becomes simple and obvious. Just kidding.
-<img width="842" height="227" alt="image" src="https://github.com/user-attachments/assets/c82e3459-4473-4448-be5d-d1c02e10d263" />
+* Here's an example of the raw depth of a few WGS samples.
+<img width="962" height="270" alt="image" src="https://github.com/user-attachments/assets/25940abb-2f00-4837-8041-7fb87acdb175" />
 
+* Here, the blue curve represents low-coverage variants, which could also be sequencing errors (because the sequencing of this dataset is very deep). 
+<img width="962" height="270" alt="image" src="https://github.com/user-attachments/assets/30989024-2536-409a-8539-f180ee441957" />
+
+* If we filter out variants with less than ~10 depth at the sample level, we would expect our distribution to look a bit more like this:
+<img width="962" height="270" alt="image" src="https://github.com/user-attachments/assets/17b5766c-d958-4df3-9a88-a73f0bf8e927" />
 
 
 
