@@ -53,6 +53,11 @@ python3 plot_VCF_stats.py
 
 ### JBrowse2: Visualizing alignments and variant calls
 
+1. Make sure you've installed JBrowse2: https://jbrowse.org/jb2/download/
+
+2. If you want to follow along with the in-class demonstration, feel free to download the following zip file.
+[[Demo Files](https://drive.google.com/file/d/17pScn8hZBk-zAQpanqqZQlkevDVi-hkq/view?usp=sharing)]
+
 ### 1. Clean SNPs and Indels
 <img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/c75c365d-23ae-4d81-88f2-0b60db0ce4c0" />
 
