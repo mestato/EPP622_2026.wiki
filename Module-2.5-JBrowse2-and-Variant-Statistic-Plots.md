@@ -94,6 +94,7 @@ Important note: These files should *all* be indexed. However, if you forget, JBr
 <img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/50e1877d-d1c8-41fc-871b-ee57cd6a7d94" />
 
 6. Strand Bias - Alt allele on one strand only
+<img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/881b0a74-5baf-4522-b6d5-c457a9fe726d" />
 
 
 
