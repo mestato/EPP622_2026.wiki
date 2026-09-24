@@ -71,30 +71,29 @@ Important note: These files should *all* be indexed. However, if you forget, JBr
 <img width="237" height="311" alt="image" src="https://github.com/user-attachments/assets/841bd645-072d-4332-898e-064e77b921fc" />
 
 5. For example, under 'Open Assembly...' There will be a dropdown to upload the main file, as well as a place to upload the index. You want to upload local files (the 'File' option), not files from a URL (the 'URL' option).
-<img width="740" height="661" alt="image" src="https://github.com/user-attachments/assets/ad35804e-9a3a-4d4d-ac07-0e359bbecdbd" />
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/ad35804e-9a3a-4d4d-ac07-0e359bbecdbd" />
 
 6. All other files are loaded with 'Open Tracks...'.  You want to upload local files (the 'File' option), not files from a URL (the 'URL' option).
-<img width="435" height="740" alt="image" src="https://github.com/user-attachments/assets/68373697-4ea7-48af-8963-5c5a3cdccf14" />
+<img width="300" height="500" alt="image" src="https://github.com/user-attachments/assets/68373697-4ea7-48af-8963-5c5a3cdccf14" />
 
-### 1. Clean SNPs and Indels
+### Examples of Variant Features in JBrowse2.
+
+1. Clean SNPs and Indels
 <img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/c75c365d-23ae-4d81-88f2-0b60db0ce4c0" />
 
-### 2. Spurious SNPs from misalignments.
+2. Spurious SNPs from misalignments.
 <img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/7649e892-c822-4c1f-8e3a-8166cba8f75b" />
 
-
-### 3. Repeat region - MAPQ 0 reads, spurious calls?
+3. Repeat region - MAPQ 0 reads, spurious calls?
 <img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/0bd4c13d-63ae-4d10-bd46-6220d2d890da" />
 
-
-### 4. Homopolymer - Length-variable indel calls
+4. Homopolymer - Length-variable indel calls
 <img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/38a841a2-6426-43de-ae0e-5fba6b8ab853" />
 
-
-### 5. Soft-clipping
+5. Soft-clipping
 <img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/50e1877d-d1c8-41fc-871b-ee57cd6a7d94" />
 
-### 6. Strand Bias - Alt allele on one strand only
+6. Strand Bias - Alt allele on one strand only
 
 
 
