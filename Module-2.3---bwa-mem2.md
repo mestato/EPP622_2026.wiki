@@ -20,7 +20,7 @@ ln -s /lustre/isaac24/proj/UTK0505/module2_data/reference_genome/Fraxinus_pennsy
 
 We also need our trimmed files.
 ```
-ln -s ../02_fastq/*trimmed.fastq.gz .
+ln -s ../02_fastp/*trimmed.fastq.gz .
 ```
 
 Now lets map one read set to see how it works.
