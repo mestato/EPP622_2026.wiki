@@ -79,6 +79,11 @@ This module will last for 7 class periods. The grading will be as follows:
   * Leache and Oakes, 2017: [The Utility of Single Nucleotide Polymorphism (SNP) Data in Phylogenetics
 ](https://www.annualreviews.org/content/journals/10.1146/annurev-ecolsys-110316-022645)
   * Sun & Li 2026: [Advances in haplotype phasing and genotype imputation](https://www.nature.com/articles/s41576-025-00895-2)
+* Discussion Seeds:
+  1. What is the key insight you took away from this paper? 
+  2. Are there any areas you wish the authors had expanded further that left you with additional questions?
+  3. Was there anything you didn't understand about this paper that we can clarify as a class?
+  4. Did you learn anything that you can apply to your own work, either technically or conceptually?
 
 ### Class 12. Thursday September 24th
 * [[Test 2 Description]]
