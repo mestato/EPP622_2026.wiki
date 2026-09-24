@@ -67,7 +67,10 @@ python3 plot_VCF_stats.py
 
 ### 4. Strand bias - Alt allele on one strand only
 
+
 ### 5. Homopolymer - Length-variable indel calls
+<img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/38a841a2-6426-43de-ae0e-5fba6b8ab853" />
+
 
 ### 6. Soft-clipping
 <img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/50e1877d-d1c8-41fc-871b-ee57cd6a7d94" />
