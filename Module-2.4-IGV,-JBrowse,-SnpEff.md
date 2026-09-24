@@ -7,23 +7,21 @@
 conda create -n variant_qc -c bioconda bcftools matplotlib scipy pandas polars
 ```
 
-2. Second, let's plot the variant statistics distributions from our VCF files to assess quality. Claude and I prepared a python script that should plot the distributions of your data for you.
+2. Second, let's plot the variant statistics distributions from our VCF files to assess quality. Claude and I prepared a python script that should plot the distributions of your data for you. The script should auto-detect and produce PNG plots and statistics in TSV format for each VCF in your current directory. I have only validated this on gzipped VCFs.
 
-  * Script: [plot_VCF_stats.txt](https://github.com/user-attachments/files/32576483/plot_VCF_stats.txt)
-
-  * _**To run it, you must do the following: 1) download it and 2) rename it with a `.py` suffix.**_
+You do NOT need to run this, but if you wanted to, you would do the following.
 ```
-wget https://github.com/user-attachments/files/32576483/plot_VCF_stats.txt
-mv plot_VCF_stats.txt plot_VCF_stats.py
-```
-
-3. The script should auto-detect and produce PNG plots and statistics in TSV format for each VCF in your current directory. I have only validated this on gzipped VCFs. You simply run the script as follows:
-
-```
+cd /lustre/isaac/proj/UTK0505/module2_data/<YOUR_GROUP>_results>
+cp /lustre/isaac24/proj/UTK0505/module2_data/scripts/plot_VCF_stats.py .
 python3 plot_VCF_stats.py
 ```
 
-4. Your plots should look similar to the following (click the dropdowns to view the huge images).
+3. Your plots should look similar to the following (click the dropdowns to view the huge images) or look at the outputs for your specific group (raw and filtered) at the following filepath.
+```
+# Your plots are here:
+/lustre/isaac24/proj/UTK0505/module2_data/variant_qc
+```
+
 <details><summary> Site-level Metrics: </summary>
 <p>
 
