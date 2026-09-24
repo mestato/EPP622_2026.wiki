@@ -58,9 +58,26 @@ python3 plot_VCF_stats.py
 2. If you want to follow along with the in-class demonstration, feel free to download the following zip file.
 [[Demo Files](https://drive.google.com/file/d/17pScn8hZBk-zAQpanqqZQlkevDVi-hkq/view?usp=sharing)]
 
+3. We are going to load the following files into JBrowse2:
+* The reference genome
+* The reference genome gene annotation
+* The reference genome transposable element (TE) annotation
+* A BAM file for Chromosome 17
+* A VCF of variant calls
+
+Important note: These files should *all* be indexed. However, if you forget, JBrowse2 can index most files for you. 
+
+4. In the *File* dropdown in the top left corner, we can see the menu to add our files. The default options for most of your files are fine and don't require tweaking.
+<img width="237" height="311" alt="image" src="https://github.com/user-attachments/assets/841bd645-072d-4332-898e-064e77b921fc" />
+
+5. For example, under 'Open Assembly...' There will be a dropdown to upload the main file, as well as a place to upload the index. You want to upload local files (the 'File' option), not files from a URL (the 'URL' option).
+<img width="740" height="661" alt="image" src="https://github.com/user-attachments/assets/ad35804e-9a3a-4d4d-ac07-0e359bbecdbd" />
+
+6. All other files are loaded with 'Open Tracks...'.  You want to upload local files (the 'File' option), not files from a URL (the 'URL' option).
+<img width="435" height="740" alt="image" src="https://github.com/user-attachments/assets/68373697-4ea7-48af-8963-5c5a3cdccf14" />
+
 ### 1. Clean SNPs and Indels
 <img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/c75c365d-23ae-4d81-88f2-0b60db0ce4c0" />
-
 
 ### 2. Spurious SNPs from misalignments.
 <img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/7649e892-c822-4c1f-8e3a-8166cba8f75b" />
@@ -70,15 +87,15 @@ python3 plot_VCF_stats.py
 <img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/0bd4c13d-63ae-4d10-bd46-6220d2d890da" />
 
 
-### 4. Strand bias - Alt allele on one strand only
-
-
-### 5. Homopolymer - Length-variable indel calls
+### 4. Homopolymer - Length-variable indel calls
 <img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/38a841a2-6426-43de-ae0e-5fba6b8ab853" />
 
 
-### 6. Soft-clipping
+### 5. Soft-clipping
 <img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/50e1877d-d1c8-41fc-871b-ee57cd6a7d94" />
+
+### 6. Strand Bias - Alt allele on one strand only
+
 
 
 ***
