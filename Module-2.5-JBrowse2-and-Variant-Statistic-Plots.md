@@ -78,22 +78,22 @@ Important note: These files should *all* be indexed. However, if you forget, JBr
 
 ### Examples of Variant Features in JBrowse2.
 
-1. Clean SNPs and Indels
+1. Clean SNPs and Indels: **Chr17:17,554,137-17554783**
 <img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/c75c365d-23ae-4d81-88f2-0b60db0ce4c0" />
 
-2. Spurious SNPs from misalignments.
+2. Spurious SNPs from misalignments. **Chr17:17,132,511-17,132,778**
 <img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/7649e892-c822-4c1f-8e3a-8166cba8f75b" />
 
-3. Repeat region - MAPQ 0 reads, spurious calls?
+3. Repeat region - MAPQ 0 reads, spurious calls? **Chr17:18,387,728-18,393,197**
 <img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/0bd4c13d-63ae-4d10-bd46-6220d2d890da" />
 
-4. Homopolymer - Length-variable indel calls
+4. Homopolymer - Length-variable indel calls. **Chr17:16,083,542-16,083,608**
 <img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/38a841a2-6426-43de-ae0e-5fba6b8ab853" />
 
-5. Soft-clipping
+5. Soft-clipping. **Chr17:17,554,270-17,554,536**
 <img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/50e1877d-d1c8-41fc-871b-ee57cd6a7d94" />
 
-6. Strand Bias - Alt allele on one strand only
+6. Strand Bias - Alt allele on one strand only. **Chr17:13,419,374-13,419,651**
 <img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/881b0a74-5baf-4522-b6d5-c457a9fe726d" />
 
 
