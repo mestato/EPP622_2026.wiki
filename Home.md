@@ -92,6 +92,7 @@ This module will last for 7 class periods. The grading will be as follows:
   * Homopolymer - Length-variable indel calls
 
 ### Class 13. Tuesday September 29th
+* Slides: [VCF Filtering (Continued)](https://docs.google.com/presentation/d/1eWSGH9koLfNONq6bh5np5Q322CWyVtGEs_swAPzErtc/edit?slide=id.p#slide=id.p)
 * Lab: [[Module 2.6 SnpEff, SNP Ordination, and Combining VCFs]]
 * Assign test
 
