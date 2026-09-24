@@ -59,11 +59,11 @@ python3 plot_VCF_stats.py
 [[Demo Files](https://drive.google.com/file/d/17pScn8hZBk-zAQpanqqZQlkevDVi-hkq/view?usp=sharing)]
 
 3. We are going to load the following files into JBrowse2:
-* The reference genome
-* The reference genome gene annotation
-* The reference genome transposable element (TE) annotation
-* A BAM file for Chromosome 17
-* A VCF of variant calls
+* The reference genome (FASTA)
+* The reference genome gene annotation (GFF3)
+* The reference genome transposable element (TE) annotation (This GFF has HiTE in the name).
+* A BAM file for Chromosome 17 (BAM)
+* A VCF of variant calls (VCF)
 
 Important note: These files should *all* be indexed. However, if you forget, JBrowse2 can index most files for you. 
 
