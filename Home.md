@@ -42,7 +42,7 @@ This module will last for 7 class periods. The grading will be as follows:
 * 80% Project-based test
 * 20% In class discussion participation (2)
 
-<img width="2000" height="1125" alt="SNPCallingPipelineOverview" src="https://github.com/user-attachments/assets/6e359f2b-0114-49b7-bd6e-d48c6ffb41f6" />
+<img width="1000" height="562" alt="SNPCallingPipelineOverview" src="https://github.com/user-attachments/assets/6e359f2b-0114-49b7-bd6e-d48c6ffb41f6" />
 
 
 ### Class 8. Thursday September 10th
