@@ -59,7 +59,7 @@ Now we can get a very similar script going as we did with fastp, to utilize a fo
 Here is a script I wrote (other than the sample name extraction, which I got from AI. I normally use sed, this seems easier).
 ```
 # Loop over every trimmed R1 file.
-for R1 in ../02_fastp/*_R1.fastq.gz
+for R1 in ../02_fastp/*_R1.trimmed.fastq.gz
 do
     # Get R2 name by switching R1 with R2, retaining the full path
     R2="${R1/_R1/_R2}"
