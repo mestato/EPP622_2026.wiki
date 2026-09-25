@@ -42,6 +42,8 @@ This module will last for 7 class periods. The grading will be as follows:
 * 80% Project-based test
 * 20% In class discussion participation (2)
 
+<img width="4000" height="2250" alt="SNPCallingPipelineOverview" src="https://github.com/user-attachments/assets/6e359f2b-0114-49b7-bd6e-d48c6ffb41f6" />
+
 
 ### Class 8. Thursday September 10th
 * [Illumina Slides](https://docs.google.com/presentation/d/1S5GJzaaS65G5RWMzNNvhSuGlTpnvqSnMkpBdJDqSKm4/) - Short Read Platforms, Fastq Format, Error Profiles, Intro to lab data
