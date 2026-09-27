@@ -7,7 +7,7 @@
 
 2. Let's install SnpEff (short for: "SNP Effect") to annotate where our variants occur. 
 ```
-conda create -n snpeff -c bioconda snpeff
+conda create -n snpeff -c snpeff
 ```
 
 3.
