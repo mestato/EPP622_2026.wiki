@@ -103,25 +103,29 @@ This module will last for 7 class periods. The grading will be as follows:
 ### Class 13. Tuesday September 29th
 * Slides: 
 * Lab: [Module 2.6 SnpEff, SNP Ordination, and Combining VCFs](https://github.com/mestato/EPP622_2026/wiki/Module-2.6-SnpEff,-Combining-VCFs,-and-SNP-Ordination)
-* Assign test
+* Assign test - see below
+
+### Class 14. Thursday October 1st
+Test 2 help in class
+
+### Class 15. Thursday October 8th
+* ISAAC intro - scaling up!
+* Guest speaker Dr. Ryan Kuster.
+
+### Class 16. Tuesday October 13th
+Test 2 help in class
+
+### Test 2
   * [[Test 2: A celebration of your new SNP calling expertise]]
   * [[Test 2 Wiki template rendered]]
   * [Test 2 Wiki template raw](https://github.com/mestato/EPP622_2026/blob/main/wiki_template.txt)
 
-### Class 14. Thursday October 1st
-Module 2 test help in class
-
-
-## Module 3: Long Read Assembly and Structural Variation 10/8-10/29
+## Module 3: Long Read Assembly and Structural Variation 10/15-11/5
 
 [[ISAAC topic request list]]
 
-## Module 4: Pangenomes 11/5-12/1
+## Module 4: Choose your own adventure 11/5-12/1
 
-## Future Readings
+Pangenomes or RNASeq or other???
 
 
-* UTK Resources
-    * [https://oit.utk.edu/hpsc/](https://oit.utk.edu/hpsc/)
-    * [UTK Research Computing and Storage Infrastructure Facilities](https://liveutk.sharepoint.com/sites/HPSC563/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FHPSC563%2FShared%20Documents%2FGeneral%2FDocumentation%2FSystem%20information%2FISAAC%2FISAAC%20Documents%2FFacilities%5Fdocuments%2F2025%2FISAAC%2DFacilities%2D20250116%2Epdf&parent=%2Fsites%2FHPSC563%2FShared%20Documents%2FGeneral%2FDocumentation%2FSystem%20information%2FISAAC%2FISAAC%20Documents%2FFacilities%5Fdocuments%2F2025&p=true&ga=1)
-  * Talk to your lab/department. Do you use infrastructure at UTK, ORNL, or elsewhere? What the current limitations for UTK's research computing infrastructure? What should a long term strategic plan include and prioritize?
