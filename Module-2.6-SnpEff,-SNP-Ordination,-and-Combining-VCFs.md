@@ -60,6 +60,38 @@ Syntax explanation:
 
 ## 02. Combine VCFs
 
+Sometimes, you will sequence additional samples for a project. In that case, you may find you want to only call SNPs on the new individuals and merge those calls with the previous VCF.
+
+1. First, make sure you're in your conda environment!
+```
+conda activate snps
+```
+
+2. Let's grab the *raw* VCFs from all 5 groups. Merging VCFs after filtering is typically a very bad idea because you can introduce additional filtering batch effects. For some genotyping methods--particularly GATK which performs a Bayesian joint-genotyping procedure across all samples--it is advisable to recall SNPs on your entire cohort as you add new samples, not merge VCFs.
+```
+ln -s /lustre/isaac24/proj/UTK0505/module2_data/group?_results/04_bcftools/*.raw.vcf.gz* .
+```
+
+2. Now, we need to index them with bcftools, which we can do with the following in-line loop. Note that there is NO semicolon after do! By echoing the file name in our loop, we can track the loop's progress.
+```
+for VCF in *vcf.gz; do echo $VCF; bcftools index $VCF; done
+```
+
+3. To merge these VCFs, we'll also use bcftools.
+```
+bcftools merge -m both -Oz -o merged.vcf.gz *.raw.vcf.gz
+```
+* `-m both` makes sure to merge any variants (SNPs or indels) into a single locus at each position.
+* `-Oz` ensures the output is gzipped.
+* `-o` specifies your outfile name.
+
+4. To finish up, you should always index your VCF!
+```
+bcftools index merged.vcf.gz
+```
+
 ***
 
 ## 03. SNP Ordination
+
+
