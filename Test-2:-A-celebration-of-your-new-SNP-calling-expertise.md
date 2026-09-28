@@ -34,25 +34,13 @@ You will need to set up a github wiki template. To get set up:
 **1. Wiki documentation (30%)**
 Goals: assessing command line skill development; reproducibility, documentation and organization skills.
 I expect sensible formatting of wiki (use headers, formatted code blocks) and sensible formatting of work on the server filesystem (subfolders for each analysis, good file naming).
-* Fastqc commands
-* Fastqc comments
-* Fastqc results in wiki
-* Fastp commands
-* Fastp comments
-* Fastp results in wiki
-* bwa-mem2 commands
-* bwa-mem2 comments
-* bwa-mem2 results in wiki
-* bcftools snp calling and genotyping commands
-* bcftools snp calling and genotyping comments
-* bcftools snp calling and genotyping results in wiki
-* bcftools snp filtering commands
-* bcftools snp filtering comments
-* bcftools snp filtering results in wiki
-* evaluate commands
-* evaluate comments
-* evaluate results in wiki
-* directory structure
+* Step 1 - Fastqc comments, commands, and results following template
+* Step 2 - Fastp comments, commands, and results following template
+* Step 3 - bwa-mem2 comments, commands, and results following template
+* Step 4 - bcftools snp calling and genotyping comments, commands, and results following template
+* Step 5 - bcftools filtering comments, commands, and results following template
+* Step 6 - evaluation of your calls against the ground truth - comments, commands, and results following template
+* directory structure - see template
 
 **2. MultiQC and stats reports (30%)**
 Goals: assessing command line development, understanding of pipeline mechanics, ability to identify incorrect or incomplete results
