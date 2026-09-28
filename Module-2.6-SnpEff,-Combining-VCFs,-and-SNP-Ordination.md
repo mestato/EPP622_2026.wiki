@@ -88,7 +88,12 @@ bcftools merge -m both -Oz -o merged.vcf.gz *.raw.vcf.gz
 * `-Oz` ensures the output is gzipped.
 * `-o` specifies your outfile name.
 
-4. To finish up, you should always index your VCF!
+4. Next, we would filter all of the samples in the merged VCF.
+```
+bcftools filter -i 'type="snp" && QUAL>=40 && FORMAT/DP>=10 && F_MISSING>=0.90' merged.vcf.gz > merged.QUAL40-DP10-FM90.vcf.gz
+```
+
+5. To finish up, you should always index your VCFs!
 ```
 bcftools index merged.vcf.gz
 ```
