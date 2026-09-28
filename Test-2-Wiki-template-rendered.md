@@ -188,14 +188,16 @@ From `this folder` that holds all my analysis, here is the directory structure (
 
 > What are the relative merits and drawbacks of filtering? Interpret the above chart in terms of the original quality issues, and how those yielded different outcomes. When is filtering a good idea vs when it is it a bad idea? Think specifically about false positives vs false negatives. 
 
-> Pick **two false negatives** and **two false positives**, from at least two different samples. For each, tell me the coordinate, put in a screenshot of IGV or JBrwose, and explain the specific cause.
+> Pick **two false negatives** and **two false positives**, from any sample. For each, tell me the sample, tell me the chromosome and coordinate location, put in a screenshot of IGV or JBrowse, and explain the specific cause of the FN or FP call.
 
 ## AI Analysis - Pipeline Audit
 
 This is an evaluation of the pipeline you generated at the beginning of the learning module. Provide full sentences and thoughtful rationale.
 
 Model used:
+
 Date generated:
+
 Exact prompt:
 
 > Three things it got right.
