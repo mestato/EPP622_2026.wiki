@@ -8,8 +8,10 @@
 
 ## Overview and Setup
 
-Name: -
+Your Name: -
+
 Server: -
+
 Repository URL: -
 
 Create directory and symbolically link provided files.
