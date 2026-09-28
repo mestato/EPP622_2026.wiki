@@ -109,16 +109,19 @@ This module will last for 7 class periods. The grading will be as follows:
 Test 2 help in class
 
 ### Class 15. Thursday October 8th
-* ISAAC intro - scaling up!
-* Guest speaker Dr. Ryan Kuster.
+Test 2 help in class
 
 ### Class 16. Tuesday October 13th
-Test 2 help in class
+* ISAAC intro - scaling up!
+* Guest speaker Dr. Ryan Kuster.
 
 ### Test 2
   * [[Test 2: A celebration of your new SNP calling expertise]]
   * [[Test 2 Wiki template rendered]]
   * [Test 2 Wiki template raw](https://github.com/mestato/EPP622_2026/blob/main/wiki_template.txt)
+  * October 13th - Optional deadline to turn in work for Steps 1-6 (or partial work). Zane and I will help you figure out if you have any issues to fix prior to writing the reports.
+  * October 20th - Final due date
+
 
 ## Module 3: Long Read Assembly and Structural Variation 10/15-11/5
 
