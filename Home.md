@@ -102,7 +102,7 @@ This module will last for 7 class periods. The grading will be as follows:
 
 ### Class 13. Tuesday September 29th
 * Slides: 
-* Lab: [[Module 2.6 SnpEff, SNP Ordination, and Combining VCFs]]
+* Lab: [Module 2.6 SnpEff, SNP Ordination, and Combining VCFs](https://github.com/mestato/EPP622_2026/wiki/Module-2.6-SnpEff,-Combining-VCFs,-and-SNP-Ordination)
 * Assign test
   * [[Test 2 Wiki template rendered]]
   * [Test 2 Wiki template raw](https://github.com/mestato/EPP622_2026/blob/main/wiki_template.txt)
