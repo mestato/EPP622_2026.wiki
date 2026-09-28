@@ -10,7 +10,50 @@
 conda create -n snpeff -c snpeff
 ```
 
-3.
+3. Next, we need to set up the directory structure expected by snpEff and copy over our reference files.
+```
+mkdir -p data data/Fraxinus_pennsylvanica_PE-57
+cp /lustre/isaac24/proj/UTK0505/module2_data/reference_genome/Fraxinus_pennsylvanica_PE-57.fasta data/Fraxinus_pennsylvanica_PE-57/sequences.fa
+cp /lustre/isaac24/proj/UTK0505/module2_data/reference_genome/Fraxinus_pennsylvanica_PE-57.gff3 data/Fraxinus_pennsylvanica_PE-57/genes.gff
+```
 
+4. To build the database, we need to create a `snpEff.config` file. We can accomplish this by opening our text editor and copying the following text into the file. It *must* be named `snpEff.config`.
+```
+# snpEff Config
+
+data.dir = ./data/
+Fraxinus_pennsylvanica_PE-57.genome : Fraxinus_pennsylvanica_PE-57
+```
+
+5. Now, we can build our snpEff database.
+```
+# Run snpEff database build
+# Note: -noCheckProtein and -noCheckCds should be used with caution in actual data analysis.
+# It is preferable to include a CDS and protein file, so exon boundaries can be verified.
+snpEff build \
+        -c ${PWD}/snpEff.config \
+        -gff3 \
+        -v Fraxinus_pennsylvanica_PE-57 \
+        -noCheckProtein \
+        -noCheckCds
+```
+
+6. Finally, we can annotate our VCF with our structural gene annotations and relevant amino acid changes induced by our SNPs.
+```
+# Now, annotate the VCF using your database.
+snpEff \
+        Fraxinus_pennsylvanica_PE-57 \
+        <YOUR_GROUP>.filteredMQ40DP10.vcf.gz \
+        > <YOUR_GROUP>.filteredMQ40DP10_annotated.vcf.gz
+```
+
+7. Now, let's do a quick sanity check to look at a variant within a genic region.
+```
+zgrep -v 'intergenic' group1.filteredMQ40DP10_annotated.vcf.gz | head -n 80 | tail -n 1
+```
+Syntax explanation:
+`grep` - lets you search for strings in a file.
+`zgrep` - lets you search for strings in a *gzipped* file.
+`-v` - this flag searches for rows NOT matching the search pattern.
 
 ***
