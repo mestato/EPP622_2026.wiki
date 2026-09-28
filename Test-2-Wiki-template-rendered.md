@@ -17,7 +17,9 @@ Repository URL: -
 
 Create directory and symbolically link provided files.
 
-Code:
+```bash
+commands
+```
 
 ## Step 1: Quality Control (FastQC + MultiQC)
 
