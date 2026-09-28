@@ -63,13 +63,13 @@ Provide paths to these files to instructor and TA:
 * bwa-mem2 multiqc (from stats, flagstats and coverage)
 * output of bcftools stats for raw, gentle and stringent snp sets
 
-**3. Assignment Analysis (20%)**
+**3. Report: Assignment Analysis (20%)**
 
 Goals: assessing understanding of SNP calling concepts and ability to evaluate the meaning of results of the pipeline. 
 
 See specifics and embed your writing in the wiki markdown.
 
-**4. AI Analysis (20%)**
+**4. Report: AI Analysis (20%)**
 
 Goals: assessing understanding of SNP calling concepts and ability to evaluate the use the AI for executing bioinformatic tasks. Taking a pro-AI, an anti-AI or an ambivalent/nuaced ("bit of both") stance is fine. I'm looking for thoughtful engagement with how you could or would use AI and ensure your results are correct. 
 
