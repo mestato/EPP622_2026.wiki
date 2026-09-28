@@ -12,6 +12,14 @@ You will need to set up a github wiki template. To get set up:
 * Go to the wiki tab at the top and start your documentation there.
 * Github wikis use the markdown language for formatting, [learn more here](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
+**Individual Work Expected**: You may discuss concepts with classmates; the commands, wiki, and writing must be your own. Do not share code.
+
+**Using AI for this test**:  You may use AI assistants. Report 2 requires it. But the wiki must document work you performed. You may be asked, in person, to walk through the steps of your pipeline and explain your choices and interpret the results.
+
+**October 13th** - Optional deadline to turn in work for Steps 1-6, from fastqc to evaluating your SNP sets against the ground truth set. Zane and I will help you figure out if you have any issues to fix prior to writing the reports.
+
+**October 20th** - Final due date
+
 ### Files
 * Reference genome (sacCer3.fa) plus many of the indices you will need
 `/lustre/isaac24/proj/UTK0505/test2/ref`
@@ -21,14 +29,6 @@ You will need to set up a github wiki template. To get set up:
 `/lustre/isaac24/proj/UTK0505/test2/check`
 * [[Test 2 Wiki template rendered]]
 * [Test 2 Wiki template raw](https://github.com/mestato/EPP622_2026/blob/main/wiki_template.txt)
-
-**Individual Work Expected**: You may discuss concepts with classmates; the commands, wiki, and writing must be your own. Do not share code.
-
-**Using AI for this test**:  You may use AI assistants. Report 2 requires it. But the wiki must document work you performed. You may be asked, in person, to walk through the steps of your pipeline and explain your choices and interpret the results.
-
-**October 13th** - Optional deadline to turn in work for Steps 1-6, from fastqc to evaluating your SNP sets against the ground truth set. Zane and I will help you figure out if you have any issues to fix prior to writing the reports.
-
-**October 20th** - Final due date
 
 ### Rubric
 **1. Wiki documentation (30%)**
