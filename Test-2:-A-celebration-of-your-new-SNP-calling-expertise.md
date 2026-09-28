@@ -14,9 +14,9 @@ You will need to set up a github wiki template. To get set up:
 
 **Individual Work Expected**: You may discuss concepts with classmates; the commands, wiki, and writing must be your own. Do not share code.
 
-**Using AI for this test**:  You may use AI assistants. Report 2 requires it. But the wiki must document work you performed. You may be asked, in person, to walk through the steps of your pipeline and explain your choices and interpret the results.
+**Using AI for this test**:  You may use AI assistants. The last part, the analysis of the AI pipeline, requires it. But the wiki must document work you performed. You may be asked, in person, to walk through the steps of your pipeline and explain your choices and interpret the results.
 
-**October 13th** - Optional deadline to turn in work for Steps 1-6, from fastqc to evaluating your SNP sets against the ground truth set. Zane and I will help you figure out if you have any issues to fix prior to writing the reports.
+**October 13th** - Optional deadline to turn in work for Steps 1-6, from fastqc to evaluating your SNP sets against the ground truth set. Zane and I will help you figure out if you have any issues to fix prior to answer the final two sections, i.e. the questions asking you to interpret your results and to think about AI usage. 
 
 **October 20th** - Final due date
 
@@ -63,13 +63,13 @@ Provide paths to these files to instructor and TA:
 * bwa-mem2 multiqc (from stats, flagstats and coverage)
 * output of bcftools stats for raw, gentle and stringent snp sets
 
-**3. Report: Assignment Analysis (20%)**
+**3. Questions: Assignment Analysis (20%)**
 
 Goals: assessing understanding of SNP calling concepts and ability to evaluate the meaning of results of the pipeline. 
 
 See specifics and embed your writing in the wiki markdown.
 
-**4. Report: AI Analysis (20%)**
+**4. Questions: AI Analysis (20%)**
 
 Goals: assessing understanding of SNP calling concepts and ability to evaluate the use the AI for executing bioinformatic tasks. Taking a pro-AI, an anti-AI or an ambivalent/nuaced ("bit of both") stance is fine. I'm looking for thoughtful engagement with how you could or would use AI and ensure your results are correct. 
 
