@@ -1,4 +1,4 @@
-### SnpEff: Structurally annotating your variants
+## 01. SnpEff: Structurally annotating your variants
 
 1. Variants are not created equal. 
   * Variation in non-coding regions (e.g., introns and intergenic regions) is useful for population structure, kinship estimation, molecular dating, etc.
@@ -57,3 +57,9 @@ Syntax explanation:
 `-v` - this flag searches for rows NOT matching the search pattern.
 
 ***
+
+## 02. Combine VCFs
+
+***
+
+## 03. SNP Ordination
