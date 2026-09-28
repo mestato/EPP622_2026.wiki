@@ -25,9 +25,9 @@ Files
 
 **Using AI for this test**:  You may use AI assistants. Report 2 requires it. But the wiki must document work you performed. You may be asked, in person, to walk through the steps of your pipeline and explain your choices and interpret the results.
 
-**October 9th** - Optional deadline to turn in work for Steps 1-6. Zane and I will help you figure out if you have any issues to fix prior to writing the reports.
+**October 13th** - Optional deadline to turn in work for Steps 1-6. Zane and I will help you figure out if you have any issues to fix prior to writing the reports.
 
-**October 16th** - Final due date
+**October 20th** - Final due date
 
 ### Rubric
 **1. Wiki documentation (30%)**
