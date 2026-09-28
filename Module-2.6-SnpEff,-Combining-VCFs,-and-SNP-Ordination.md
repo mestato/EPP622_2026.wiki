@@ -63,14 +63,20 @@ Syntax explanation:
 
 ## 02. Combine VCFs
 
-Sometimes, you will sequence additional samples for a project. In that case, you may find you want to only call SNPs on the new individuals and merge those calls with the previous VCF.
+Sometimes, you will sequence additional samples for a project. In that case, you may find you want to only call SNPs on the new individuals and merge those calls with the previous VCF. Typically, I would suggest recalling all of your SNPs together to reduce batch effects from false monomorphic loci--loci that vary in the population, but not in the samples you are calling variants on.
+
+As a caveat, the 5 sample sets (one per group) have too few samples to robustly combine between runs. The more samples you have in a run, the more accurately you can detect variation across a population, and the lower the chance that you will have false negative SNP errors (site where variation occurs, but the variant caller did not capture it due to insufficient individuals, read coverage, or read depth).
+
+Merging VCFs after filtering is also typically a very bad idea because you can introduce additional filtering batch effects. For some genotyping methods--particularly GATK which performs a Bayesian joint-genotyping procedure across all samples--it is advisable to recall SNPs on your entire cohort as you add new samples, *not* merge VCFs.
+
+TL;DR: Merge VCFs with the utmost caution. Caveat emptor.
 
 1. First, make sure you're in your conda environment!
 ```
 conda activate snps
 ```
 
-2. Let's grab the *raw* VCFs from all 5 groups. Merging VCFs after filtering is typically a very bad idea because you can introduce additional filtering batch effects. For some genotyping methods--particularly GATK which performs a Bayesian joint-genotyping procedure across all samples--it is advisable to recall SNPs on your entire cohort as you add new samples, not merge VCFs.
+2. Let's grab the *raw* VCFs from all 5 groups.
 ```
 ln -s /lustre/isaac24/proj/UTK0505/module2_data/group?_results/04_bcftools/*.raw.vcf.gz* .
 ```
@@ -97,6 +103,14 @@ bcftools filter -i 'type="snp" && QUAL>=40 && FORMAT/DP>=10 && F_MISSING>=0.90' 
 ```
 bcftools index merged.vcf.gz
 ```
+
+6. Now, let's look at our VCF to see the perils of merging. We'll use `less`, so we can interactively scroll through without loading the entire file into memory _and_ not have to `gunzip` the VCF.
+```
+less merged.QUAL40-DP10-FM90.vcf.gz
+```
+* Image Example: Notice how the presence/absence of called alleles conspicuously tend to come in presence-absence blocks of 10 individuals (the number of individuals we had in each original VCF?)
+<img width="2000" height="600" alt="image" src="https://github.com/user-attachments/assets/6845f9e0-fabf-462f-8fe1-4a0ea824544c" />
+
 
 ***
 
