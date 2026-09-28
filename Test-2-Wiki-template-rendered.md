@@ -159,10 +159,10 @@ code
 
 ## Directory structure
 
-From `this folder` that holds all my analysis, here is the directory structure:
+From `this folder` that holds all my analysis, here is the directory structure (paste the output of: `tree .`):
 
 ```
-# paste the output of: tree .
+#output of tree command:
 ```
 
 ### Results
