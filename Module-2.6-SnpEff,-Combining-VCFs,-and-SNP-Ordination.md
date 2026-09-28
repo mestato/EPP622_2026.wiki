@@ -116,6 +116,17 @@ less merged.QUAL40-DP10-FM90.vcf.gz
 
 ## 03. SNP Ordination
 
-1.
+Slides: https://docs.google.com/presentation/d/10CeNgG8AQG81MJdBoaLDNawafleOTdqpWTqCmpP0FDI/edit?slide=id.p#slide=id.p
 
+1. Time to make a conda environment! This will create the environment and install all dependencies in one step. This might take a few minutes...
+```
+conda create -n pca scikit-allel scikit-learn matplotlib numpy pandas
+```
+
+2. Link over your VCF from your group's directories. Replace <YOUR_GROUP> with your group. :)
+```
+ln -s /lustre/isaac24/proj/UTK0505/module2_data/<YOUR_GROUP>_results/04_bcftools/*.vcf.gz* .
+```
+
+3. 
 
