@@ -56,6 +56,9 @@ Syntax explanation:
 `zgrep` - lets you search for strings in a *gzipped* file.
 `-v` - this flag searches for rows NOT matching the search pattern.
 
+8. snpEff also produces a nice HTML report that you can view here:
+[snpEff_summary.html](https://github.com/user-attachments/files/32749945/snpEff_summary.html)
+
 ***
 
 ## 02. Combine VCFs
@@ -95,3 +98,5 @@ bcftools index merged.vcf.gz
 ## 03. SNP Ordination
 
 1.
+
+
