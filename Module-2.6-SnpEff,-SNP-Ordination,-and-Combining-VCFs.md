@@ -94,4 +94,4 @@ bcftools index merged.vcf.gz
 
 ## 03. SNP Ordination
 
-
+1.
