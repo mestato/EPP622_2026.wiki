@@ -116,10 +116,6 @@ Gentle: exclude variants with a QUAL less than 20 or less than 5 total read dept
 
 Stringent: exclude variants with a QUAL less than 30 or less than 10 total read depth across all samples or a site level mapping quality (root mean square) of less than 40
 
-bcftools \
-filter -e 'QUAL&lt;30 || INFO/MQ&lt;40 || INFO/DP&lt;10' \
--Oz -o test2.filter_moderate.vcf.gz test2.raw.vcf.gz
-
 ```bash
 #filtering gentle
 #filtering stringent
