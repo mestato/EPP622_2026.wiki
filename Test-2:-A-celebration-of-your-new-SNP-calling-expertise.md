@@ -12,14 +12,15 @@ You will need to set up a github wiki template. To get set up:
 * Go to the wiki tab at the top and start your documentation there.
 * Github wikis use the markdown language for formatting, [learn more here](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
-Files
+### Files
 * Reference genome (sacCer3.fa) plus many of the indices you will need
 `/lustre/isaac24/proj/UTK0505/test2/ref`
 * Read 1 and read 2 for samples A, B, C and D
 `/lustre/isaac24/proj/UTK0505/test2/reads`
 * Python script (evaluate_snps_v4.py)  and truth set (truth_snps.vcf) to check your SNP calls against the ground truth (more description on how to use these is available in the wiki template.)
 `/lustre/isaac24/proj/UTK0505/test2/check`
-
+* [[Test 2 Wiki template rendered]]
+* [Test 2 Wiki template raw](https://github.com/mestato/EPP622_2026/blob/main/wiki_template.txt)
 
 **Individual Work Expected**: You may discuss concepts with classmates; the commands, wiki, and writing must be your own. Do not share code.
 
