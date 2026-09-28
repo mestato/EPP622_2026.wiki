@@ -6,13 +6,14 @@
 
 **Each command needs a comment.** What are you running and why? No need to be too long, but something like "Running FastQC to check the quality of the reads."
 
-## Overview and Setup
 
 Your Name: -
 
 Server: -
 
 Repository URL: -
+
+## Setup
 
 Create directory and symbolically link provided files.
 
