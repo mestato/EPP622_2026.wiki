@@ -311,8 +311,8 @@ python3 pcas.py <your_group>.filteredMQ40DP10.vcf.gz
 ```
 
 * 2D PCA:
-<img width="800" height="800" alt="pca_2d" src="https://github.com/user-attachments/assets/748a6b9f-3e7e-4b3b-b42e-5780eb6bc703" />
+<img width="600" height="520" alt="pca_2d" src="https://github.com/user-attachments/assets/748a6b9f-3e7e-4b3b-b42e-5780eb6bc703" />
 
 * 3D PCA:
-<img width="800" height="800" alt="pca_3d" src="https://github.com/user-attachments/assets/69ccae7b-6bc3-4f06-859d-a11ad5eb77ce" />
+<img width="600" height="520" alt="pca_3d" src="https://github.com/user-attachments/assets/69ccae7b-6bc3-4f06-859d-a11ad5eb77ce" />
 
