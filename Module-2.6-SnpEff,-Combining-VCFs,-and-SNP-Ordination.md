@@ -340,6 +340,8 @@ Explained variance ratio, first 10 PCs (%):
 
 1. This is a bonus sections showing you how I generally prefer to visualize my SNP data. Here's the script to generate an interactive, HTML pca. The syntax for this script is the same, except it uses plotly instead of matplotlib.
 
+I saved the following script to a file called `pcas_plotly.py`.
+
 ```
 import argparse
 import sys
@@ -496,7 +498,13 @@ if len(explained) < 10:
 
 ```
 
-Output Files for your convenience:
+2. Now, we can run this script with the same syntax.
+
+```
+python3 pcas_plotly.py <your_group>.filteredMQ40DP10.vcf.gz
+```
+
+3. And voila, here are the output Files for your convenience:
 * 2D: [pca_2d.html](https://github.com/user-attachments/files/32782177/pca_2d.html)
 * 3D: [pca_3d.html](https://github.com/user-attachments/files/32782186/pca_3d.html)
 
