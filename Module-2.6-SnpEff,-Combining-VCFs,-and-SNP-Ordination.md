@@ -120,7 +120,7 @@ Slides: https://docs.google.com/presentation/d/10CeNgG8AQG81MJdBoaLDNawafleOTdqp
 
 1. Time to make a conda environment! This will create the environment and install all dependencies in one step. This might take a few minutes...
 ```
-conda create -n pca scikit-allel scikit-learn matplotlib numpy pandas
+conda create -n pca scikit-allel scikit-learn matplotlib numpy pandas plotly
 ```
 
 2. Link over your VCF from your group's directories. Replace <YOUR_GROUP> with your group.
@@ -334,8 +334,169 @@ Explained variance ratio, first 10 PCs (%):
   PC10: 0.00%
 ```
 
-### Bonus: Interactive PCAs
+***
 
-1. This is a bonus sections showing you how I generally prefer to visualize my SNP data.
+### Bonus: Interactive PCAs with Plotly
 
+1. This is a bonus sections showing you how I generally prefer to visualize my SNP data. Here's the script to generate an interactive, HTML pca. The syntax for this script is the same, except it uses plotly instead of matplotlib.
+
+```
+import argparse
+import sys
+import numpy as np
+import pandas as pd
+
+import allel  # scikit-allel
+from sklearn.decomposition import PCA
+import plotly.express as px
+import plotly.graph_objects as go
+
+# ---------------------------------------------------------------------------
+# Parse arguments
+# ---------------------------------------------------------------------------
+parser = argparse.ArgumentParser(description="Basic 2D/3D PCA on a VCF file.")
+parser.add_argument("vcf", help="Path to VCF or VCF.gz file")
+parser.add_argument("--out", default="pca", help="Output file prefix (default: pca)")
+parser.add_argument("--n-components", type=int, default=3,
+                     help="Number of PCs to compute (default: 3, need >=3 for 3D plot)")
+parser.add_argument("--keep-multiallelic", action="store_true",
+                     help="Keep multiallelic/non-SNP sites instead of filtering them out")
+parser.add_argument("--labels", default=None,
+                     help="Optional CSV/TSV with sample,group columns for coloring points")
+args = parser.parse_args()
+
+# ---------------------------------------------------------------------------
+# Load genotype matrix from VCF
+# ---------------------------------------------------------------------------
+print(f"Reading VCF: {args.vcf}")
+callset = allel.read_vcf(
+    args.vcf,
+    fields=['samples', 'calldata/GT', 'variants/ALT', 'variants/is_snp']
+)
+
+if callset is None:
+    sys.exit("No data read from VCF. Check the file path/format.")
+
+samples = callset['samples']
+gt = allel.GenotypeArray(callset['calldata/GT'])
+
+# Optionally restrict to biallelic SNPs (ALT has exactly 1 allele)
+if not args.keep_multiallelic:
+    n_alt = (callset['variants/ALT'] != '').sum(axis=1)
+    is_biallelic_snp = callset['variants/is_snp'] & (n_alt == 1)
+    gt = gt[is_biallelic_snp]
+    print(f"Kept {is_biallelic_snp.sum()} biallelic SNPs out of {len(is_biallelic_snp)} variants")
+
+# Convert genotypes to alternate-allele counts per sample (0, 1, 2), missing -> -1
+ac_matrix = gt.to_n_alt(fill=-1).astype(float)  # shape: (n_variants, n_samples)
+
+# ---------------------------------------------------------------------------
+# Clean and impute missing genotypes
+# ---------------------------------------------------------------------------
+ac_matrix[ac_matrix == -1] = np.nan
+
+# Drop variants with no variance (uninformative for PCA) or all-missing
+variant_std = np.nanstd(ac_matrix, axis=1)
+valid = (variant_std > 0) & (~np.isnan(variant_std))
+ac_matrix = ac_matrix[valid]
+print(f"Retained {ac_matrix.shape[0]} variable variants for PCA")
+
+# Mean-impute remaining missing values per variant
+row_means = np.nanmean(ac_matrix, axis=1, keepdims=True)
+nan_mask = np.isnan(ac_matrix)
+ac_matrix[nan_mask] = np.take(row_means, np.where(nan_mask)[0])
+
+# ---------------------------------------------------------------------------
+# Run PCA
+# ---------------------------------------------------------------------------
+# Ensure enough PCs for the 3D plot AND for the final 10-PC report,
+# but never request more components than samples/features allow.
+max_possible = min(ac_matrix.shape[1], ac_matrix.shape[0])  # samples x variants bound
+n_components = max(args.n_components, 3, 10)
+n_components = min(n_components, max_possible)
+
+X = ac_matrix.T  # samples x variants
+
+# Standardize each variant (zero mean, unit variance) - common for genotype PCA
+X = (X - X.mean(axis=0)) / (X.std(axis=0) + 1e-9)
+
+pca = PCA(n_components=n_components)
+coords = pca.fit_transform(X)
+explained = pca.explained_variance_ratio_ * 100
+
+# ---------------------------------------------------------------------------
+# Optional labels for coloring
+# ---------------------------------------------------------------------------
+labels = None
+if args.labels:
+    df = pd.read_csv(args.labels, sep=None, engine='python')
+    df = df.set_index(df.columns[0])
+    group_col = df.columns[0]
+    labels = df.reindex(samples)[group_col].fillna('unknown').values
+
+# ---------------------------------------------------------------------------
+# Save coordinates to CSV
+# ---------------------------------------------------------------------------
+pc_cols = [f"PC{i+1}" for i in range(coords.shape[1])]
+out_df = pd.DataFrame(coords, columns=pc_cols)
+out_df.insert(0, "sample", samples)
+if labels is not None:
+    out_df.insert(1, "group", labels)
+out_df.to_csv(f"{args.out}_coordinates.csv", index=False)
+print(f"Saved: {args.out}_coordinates.csv")
+
+# ---------------------------------------------------------------------------
+# 2D interactive plot (PC1 vs PC2)
+# ---------------------------------------------------------------------------
+plot_df = out_df.copy()
+color_col = "group" if labels is not None else None
+
+fig_2d = px.scatter(
+    plot_df, x="PC1", y="PC2",
+    color=color_col,
+    hover_name="sample",
+    labels={
+        "PC1": f"PC1 ({explained[0]:.1f}% var)",
+        "PC2": f"PC2 ({explained[1]:.1f}% var)",
+    },
+    title="2D PCA of VCF Genotypes",
+)
+fig_2d.update_traces(marker=dict(size=9, opacity=0.8))
+fig_2d.write_html(f"{args.out}_2d.html")
+print(f"Saved: {args.out}_2d.html")
+
+# ---------------------------------------------------------------------------
+# 3D interactive plot (PC1 vs PC2 vs PC3)
+# ---------------------------------------------------------------------------
+fig_3d = px.scatter_3d(
+    plot_df, x="PC1", y="PC2", z="PC3",
+    color=color_col,
+    hover_name="sample",
+    labels={
+        "PC1": f"PC1 ({explained[0]:.1f}%)",
+        "PC2": f"PC2 ({explained[1]:.1f}%)",
+        "PC3": f"PC3 ({explained[2]:.1f}%)",
+    },
+    title="3D PCA of VCF Genotypes",
+)
+fig_3d.update_traces(marker=dict(size=5, opacity=0.8))
+fig_3d.write_html(f"{args.out}_3d.html")
+print(f"Saved: {args.out}_3d.html")
+
+# ---------------------------------------------------------------------------
+# Print explained variance for the first 10 PCs
+# ---------------------------------------------------------------------------
+n_report = min(10, len(explained))
+print(f"\nExplained variance ratio, first {n_report} PCs (%):")
+for i in range(n_report):
+    print(f"  PC{i+1}: {explained[i]:.2f}%")
+
+if len(explained) < 10:
+    print(f"\nNote: only {len(explained)} PCs were available (limited by data dimensions).")
+
+```
+
+Output Files for your convenience:
+* 2D: [pca_2d.html](https://github.com/user-attachments/files/32782177/pca_2d.html)
+* 3D: [pca_3d.html](https://github.com/user-attachments/files/32782186/pca_3d.html)
 
