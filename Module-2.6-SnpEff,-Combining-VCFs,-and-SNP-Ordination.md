@@ -7,7 +7,7 @@
 
 2. Let's install SnpEff (short for: "SNP Effect") to annotate where our variants occur. 
 ```
-conda create -n snpeff -c snpeff
+conda create -n snpeff bioconda::snpeff
 ```
 
 3. Next, we need to set up the directory structure expected by snpEff and copy over our reference files.
