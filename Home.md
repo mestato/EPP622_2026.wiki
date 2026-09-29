@@ -101,7 +101,7 @@ This module will last for 7 class periods. The grading will be as follows:
   * Homopolymer - Length-variable indel calls
 
 ### Class 13. Tuesday September 29th
-* Slides: 
+* Slides: https://docs.google.com/presentation/d/10CeNgG8AQG81MJdBoaLDNawafleOTdqpWTqCmpP0FDI/edit?slide=id.p#slide=id.p
 * Lab: [Module 2.6 SnpEff, SNP Ordination, and Combining VCFs](https://github.com/mestato/EPP622_2026/wiki/Module-2.6-SnpEff,-Combining-VCFs,-and-SNP-Ordination)
 * Assign test - see below
 
