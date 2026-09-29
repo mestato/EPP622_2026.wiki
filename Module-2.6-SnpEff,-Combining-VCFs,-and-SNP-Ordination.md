@@ -123,10 +123,196 @@ Slides: https://docs.google.com/presentation/d/10CeNgG8AQG81MJdBoaLDNawafleOTdqp
 conda create -n pca scikit-allel scikit-learn matplotlib numpy pandas
 ```
 
-2. Link over your VCF from your group's directories. Replace <YOUR_GROUP> with your group. :)
+2. Link over your VCF from your group's directories. Replace <YOUR_GROUP> with your group.
 ```
 ln -s /lustre/isaac24/proj/UTK0505/module2_data/<YOUR_GROUP>_results/04_bcftools/*.vcf.gz* .
 ```
 
-3. 
+3. Now, we can run a PCA. The simplest way to accomplish this is using python. I've prepared a simplified form of my usual plotting technique with Claude for teaching purposes.
+
+Open a text-editor on the server via `nano` and copy this script into a file called `pcas.py`.
+```
+import argparse
+import sys
+import numpy as np
+import pandas as pd
+
+import allel  # scikit-allel
+from sklearn.decomposition import PCA
+import matplotlib.pyplot as plt
+from mpl_toolkits.mplot3d import Axes3D  # noqa: F401 (needed for 3D projection)
+
+# ---------------------------------------------------------------------------
+# Parse arguments
+# ---------------------------------------------------------------------------
+parser = argparse.ArgumentParser(description="Basic 2D/3D PCA on a VCF file.")
+parser.add_argument("vcf", help="Path to VCF or VCF.gz file")
+parser.add_argument("--out", default="pca", help="Output file prefix (default: pca)")
+parser.add_argument("--n-components", type=int, default=3,
+                     help="Number of PCs to compute (default: 3, need >=3 for 3D plot)")
+parser.add_argument("--keep-multiallelic", action="store_true",
+                     help="Keep multiallelic/non-SNP sites instead of filtering them out")
+parser.add_argument("--labels", default=None,
+                     help="Optional CSV/TSV with sample,group columns for coloring points")
+args = parser.parse_args()
+
+# ---------------------------------------------------------------------------
+# Load genotype matrix from VCF
+# ---------------------------------------------------------------------------
+print(f"Reading VCF: {args.vcf}")
+callset = allel.read_vcf(
+    args.vcf,
+    fields=['samples', 'calldata/GT', 'variants/ALT', 'variants/is_snp']
+)
+
+if callset is None:
+    sys.exit("No data read from VCF. Check the file path/format.")
+
+samples = callset['samples']
+gt = allel.GenotypeArray(callset['calldata/GT'])
+
+# Optionally restrict to biallelic SNPs (ALT has exactly 1 allele)
+if not args.keep_multiallelic:
+    n_alt = (callset['variants/ALT'] != '').sum(axis=1)
+    is_biallelic_snp = callset['variants/is_snp'] & (n_alt == 1)
+    gt = gt[is_biallelic_snp]
+    print(f"Kept {is_biallelic_snp.sum()} biallelic SNPs out of {len(is_biallelic_snp)} variants")
+
+# Convert genotypes to alternate-allele counts per sample (0, 1, 2), missing -> -1
+ac_matrix = gt.to_n_alt(fill=-1).astype(float)  # shape: (n_variants, n_samples)
+
+# ---------------------------------------------------------------------------
+# Clean and impute missing genotypes
+# ---------------------------------------------------------------------------
+ac_matrix[ac_matrix == -1] = np.nan
+
+# Drop variants with no variance (uninformative for PCA) or all-missing
+variant_std = np.nanstd(ac_matrix, axis=1)
+valid = (variant_std > 0) & (~np.isnan(variant_std))
+ac_matrix = ac_matrix[valid]
+print(f"Retained {ac_matrix.shape[0]} variable variants for PCA")
+
+# Mean-impute remaining missing values per variant
+row_means = np.nanmean(ac_matrix, axis=1, keepdims=True)
+nan_mask = np.isnan(ac_matrix)
+ac_matrix[nan_mask] = np.take(row_means, np.where(nan_mask)[0])
+
+# ---------------------------------------------------------------------------
+# Run PCA
+# ---------------------------------------------------------------------------
+# Ensure enough PCs for the 3D plot, but never request more components than samples/features allow.
+max_possible = min(ac_matrix.shape[1], ac_matrix.shape[0])  # samples x variants bound
+n_components = max(args.n_components, 3, 10)
+n_components = min(n_components, max_possible)
+
+X = ac_matrix.T  # samples x variants
+
+# Standardize each variant (zero mean, unit variance) - common for genotype PCA
+X = (X - X.mean(axis=0)) / (X.std(axis=0) + 1e-9)
+
+pca = PCA(n_components=n_components)
+coords = pca.fit_transform(X)
+explained = pca.explained_variance_ratio_ * 100
+
+# ---------------------------------------------------------------------------
+# Optional labels for coloring
+# ---------------------------------------------------------------------------
+labels = None
+if args.labels:
+    df = pd.read_csv(args.labels, sep=None, engine='python')
+    df = df.set_index(df.columns[0])
+    group_col = df.columns[0]
+    labels = df.reindex(samples)[group_col].fillna('unknown').values
+
+# ---------------------------------------------------------------------------
+# 2D plot (PC1 vs PC2)
+# ---------------------------------------------------------------------------
+fig, ax = plt.subplots(figsize=(7, 6))
+
+if labels is not None:
+    for grp in pd.unique(labels):
+        mask = labels == grp
+        ax.scatter(coords[mask, 0], coords[mask, 1], label=str(grp), s=40, alpha=0.8)
+    ax.legend(title="Group", fontsize=8)
+else:
+    ax.scatter(coords[:, 0], coords[:, 1], s=40, alpha=0.8)
+
+ax.set_xlabel(f"PC1 ({explained[0]:.1f}% var)")
+ax.set_ylabel(f"PC2 ({explained[1]:.1f}% var)")
+ax.set_title("2D PCA of VCF Genotypes")
+fig.tight_layout()
+fig.savefig(f"{args.out}_2d.png", dpi=200)
+print(f"Saved: {args.out}_2d.png")
+plt.close(fig)
+
+# ---------------------------------------------------------------------------
+# 3D plot (PC1 vs PC2 vs PC3)
+# ---------------------------------------------------------------------------
+fig = plt.figure(figsize=(8, 7))
+ax = fig.add_subplot(111, projection='3d')
+
+if labels is not None:
+    for grp in pd.unique(labels):
+        mask = labels == grp
+        ax.scatter(coords[mask, 0], coords[mask, 1], coords[mask, 2],
+                   label=str(grp), s=40, alpha=0.8)
+    ax.legend(title="Group", fontsize=8)
+else:
+    ax.scatter(coords[:, 0], coords[:, 1], coords[:, 2], s=40, alpha=0.8)
+
+ax.set_xlabel(f"PC1 ({explained[0]:.1f}%)")
+ax.set_ylabel(f"PC2 ({explained[1]:.1f}%)")
+ax.set_zlabel(f"PC3 ({explained[2]:.1f}%)")
+ax.set_title("3D PCA of VCF Genotypes")
+fig.tight_layout()
+fig.savefig(f"{args.out}_3d.png", dpi=200)
+print(f"Saved: {args.out}_3d.png")
+plt.close(fig)
+
+
+# ---------------------------------------------------------------------------
+# Print explained variance for the first 10 PCs
+# ---------------------------------------------------------------------------
+n_report = min(10, len(explained))
+print(f"\nExplained variance ratio, first {n_report} PCs (%):")
+for i in range(n_report):
+    print(f"  PC{i+1}: {explained[i]:.2f}%")
+
+if len(explained) < 10:
+    print(f"\nNote: only {len(explained)} PCs were available (limited by data dimensions).")
+
+```
+
+4. Below, you'll find an explanation of how this script works. Python programming is outside the scope of this course, but feel free to ask questions if you're interested in learning more.
+
+```
+Basic 2D and 3D PCA on a VCF file.
+
+Dependencies:
+    pip install scikit-allel scikit-learn matplotlib numpy pandas
+
+Usage:
+    python pcas.py input.vcf.gz --out pca_output --n-components 3
+
+Notes:
+    - Missing genotypes are mean-imputed per variant.
+    - Only biallelic SNPs are used by default (set --keep-multiallelic to skip filtering).
+    - If sample population/group labels exist in a separate file (sample, group columns),
+      pass it via --labels to color the plots.
+    - The final report always shows explained variance for the first 10 PCs
+      (regardless of --n-components used for plotting). This is important for knowing whether your
+      PCA is capturing a sufficient amount of the variation in your data.
+```
+
+5. Now, let's run our PCAs! We're going to run a 2D PCA and a 3D PCA. In the following images, you'll notice 2 dimensions doesn't do an excellent job of describing our data. 
+
+```
+python3 pcas.py <your_group>.filteredMQ40DP10.vcf.gz
+```
+
+* 2D PCA:
+<img width="1400" height="1200" alt="pca_2d" src="https://github.com/user-attachments/assets/748a6b9f-3e7e-4b3b-b42e-5780eb6bc703" />
+
+* 3D PCA:
+<img width="1600" height="1400" alt="pca_3d" src="https://github.com/user-attachments/assets/69ccae7b-6bc3-4f06-859d-a11ad5eb77ce" />
 
