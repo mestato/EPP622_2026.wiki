@@ -306,7 +306,7 @@ Notes:
 
 5. Now, let's run our PCAs! We're going to run a 2D PCA and a 3D PCA. In the following images, you'll notice 2 dimensions doesn't do an excellent job of describing our data, but 3 dimensions does a better job.
 
-I most commonly see 2D PCAs, but I generally see this as a mistake, unless it truly captures the dimensions of your data. In our case below, the second and third PC loadings explain nearly equivalent proportions of the variance of our data.
+I most commonly see 2D PCAs, but I generally see this as a mistake, unless it truly captures the dimensions of your data. In our case below, the second and third PC loadings explain nearly equivalent proportions of the variance of our data. This script will report the values of the first 10 PC loadings, so you can judge whether or not it's appropriate.
 
 ```
 python3 pcas.py <your_group>.filteredMQ40DP10.vcf.gz
@@ -317,4 +317,25 @@ python3 pcas.py <your_group>.filteredMQ40DP10.vcf.gz
 
 * 3D PCA:
 <img width="600" height="520" alt="pca_3d" src="https://github.com/user-attachments/assets/69ccae7b-6bc3-4f06-859d-a11ad5eb77ce" />
+
+* Variance Explained:
+
+```
+Explained variance ratio, first 10 PCs (%):
+  PC1: 23.24%
+  PC2: 17.26%
+  PC3: 14.08%
+  PC4: 9.60%
+  PC5: 8.87%
+  PC6: 8.13%
+  PC7: 7.23%
+  PC8: 6.20%
+  PC9: 5.37%
+  PC10: 0.00%
+```
+
+### Bonus: Interactive PCAs
+
+1. This is a bonus sections showing you how I generally prefer to visualize my SNP data.
+
 
