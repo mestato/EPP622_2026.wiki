@@ -16,6 +16,10 @@ mkdir -p data data/Fraxinus_pennsylvanica_PE-57
 cp /lustre/isaac24/proj/UTK0505/module2_data/reference_genome/Fraxinus_pennsylvanica_PE-57.fasta data/Fraxinus_pennsylvanica_PE-57/sequences.fa
 cp /lustre/isaac24/proj/UTK0505/module2_data/reference_genome/Fraxinus_pennsylvanica_PE-57.gff3 data/Fraxinus_pennsylvanica_PE-57/genes.gff
 ```
+```
+# Copy VCF
+cp /lustre/isaac24/proj/UTK0505/module2_data/group1_results/04_bcftools/group1.filteredMQ40DP10.vcf.gz 
+```
 
 4. To build the database, we need to create a `snpEff.config` file. We can accomplish this by opening our text editor and copying the following text into the file. It *must* be named `snpEff.config`.
 ```
