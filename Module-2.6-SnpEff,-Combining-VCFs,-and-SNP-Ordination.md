@@ -304,7 +304,9 @@ Notes:
       PCA is capturing a sufficient amount of the variation in your data.
 ```
 
-5. Now, let's run our PCAs! We're going to run a 2D PCA and a 3D PCA. In the following images, you'll notice 2 dimensions doesn't do an excellent job of describing our data. 
+5. Now, let's run our PCAs! We're going to run a 2D PCA and a 3D PCA. In the following images, you'll notice 2 dimensions doesn't do an excellent job of describing our data, but 3 dimensions does a better job.
+
+I most commonly see 2D PCAs, but I generally see this as a mistake, unless it truly captures the dimensions of your data. In our case below, the second and third PC loadings explain nearly equivalent proportions of the variance of our data.
 
 ```
 python3 pcas.py <your_group>.filteredMQ40DP10.vcf.gz
