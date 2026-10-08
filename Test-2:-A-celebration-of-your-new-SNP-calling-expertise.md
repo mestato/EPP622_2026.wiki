@@ -48,7 +48,7 @@ Goals: assessing command line development, understanding of pipeline mechanics, 
 Provide paths to these files to instructor and TA:
 * Fastqc - pretrimming multiqc
 * Fastqc - posttrimming multiqc
-* bwa-mem2 multiqc (from stats, flagstats and coverage)
+* bwa-mem2 multiqc (from `samtools stats`, `samtools flagstats`, and `samtools coverage`)
 * output of bcftools stats for raw, gentle and stringent snp sets
 
 **3. Questions: Assignment Analysis (20%)**
