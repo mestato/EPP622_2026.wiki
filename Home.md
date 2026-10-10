@@ -116,9 +116,9 @@ Test 2 help in class
 * Guest speaker Dr. Ryan Kuster.
 
 ### Test 2
-  * [[Test 2: A celebration of your new SNP calling expertise]]
-  * [[Test 2 Wiki template rendered]]
-  * [Test 2 Wiki template raw](https://github.com/mestato/EPP622_2026/blob/main/wiki_template.txt)
+  * Test 2 Explanation & Rubric: [[Test 2: A celebration of your new SNP calling expertise]]
+  * Test 2 Template to Copy into your own GitHub Repo: [Test 2 Wiki template raw](https://github.com/mestato/EPP622_2026/blob/main/wiki_template.txt)
+  * Example of Rendered Test 2 Template: [[Test 2 Wiki template rendered]]
   * October 13th -  Optional deadline to turn in work for Steps 1-6, from fastqc to evaluating your SNP sets against the ground truth set. Zane and I will help you figure out if you have any issues to fix prior to writing the reports.
   * October 20th - Final due date
 
