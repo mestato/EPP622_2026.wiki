@@ -1,3 +1,5 @@
+Note: *Reads were simulated as diploid reads*
+
 I have taken the Saccharomyces cerevisiae genome and engineered in 5000 SNPs. Then I simulated 4 sets of Illumina reads from that genome. They vary in quality, level of adapter or poly-G contamination, and coverage. Your job is to
 
 * Use the pipeline from class labs to call SNPs from the original Saccharomyces cerevisiae genome. Your job is to find those 5000 snps.
