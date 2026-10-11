@@ -87,3 +87,53 @@ Check on it
 squeue -u <yourusername>
 ```
 Explore your output/error files. 
+
+### Minimap2
+
+We will map reads with minimap2. I already made the reference index in `/lustre/isaac24/proj/UTK0505/module3_data` so you don't have to do this. But here are the commands to index with minimap2 and samtools.
+```
+samtools faidx AppSpring_Hap1_Chr9.fasta
+minimap2 -d AppSpring_Hap1_Chr9.mmi  AppSpring_Hap1_Chr9.fasta
+```
+
+We'll use a for loop even though there are only two samples - just to show how you would scale up.
+We'll create a slurm script `minimap2.qsh`. Run from new directory, `/lustre/isaac24/proj/UTK0505/mstaton1/02_minimap2`, the output files will land in that directory.
+```
+#!/bin/bash
+#SBATCH --job-name minimap2
+#SBATCH --nodes=1
+#SBATCH --cpus-per-task=10
+#SBATCH -A ISAAC-UTK0505
+#SBATCH --partition=short
+#SBATCH --qos=short
+#SBATCH --time=02:00:00
+#SBATCH --mail-type=BEGIN,END,FAIL
+#SBATCH --mail-user=youruserid@utk.edu
+
+# Activate the conda environment
+eval "$(conda shell.bash hook)"
+conda activate svs
+
+
+
+
+# Run minimap2 on two sequence sets
+for FASTQ in /lustre/isaac24/proj/UTK0505/yourusername/01_fastplong/*trimmed.fq.gz
+do
+
+  # The */ matches any text ending with a forward slash.
+  SAMPLE="${FASTQ##*/}"
+  # second, remove trimmed.fq.gz from the file name
+  SAMPLE="${SAMPLE%.trimmed.fq.gz}"
+
+  minimap2 \
+  -a -x map-hifi \
+  -t 10 \
+  /lustre/isaac24/proj/UTK0505/module3_data/AppSpring_Hap1_Chr9.fasta \
+  $FASTQ \
+  | samtools sort -O BAM \
+  -o $SAMPLE.hifi.bam
+done
+
+samtools index *bam
+```
