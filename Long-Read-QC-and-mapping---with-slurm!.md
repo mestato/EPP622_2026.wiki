@@ -5,20 +5,13 @@ Two dogwood (<i>Cornus florida</i>) cultivars from UTK, ['Cherokee Brave'](https
 
 We need software. Lets start a new conda environment
 ```
-conda create -name svs fastplong minimap2 cutesv samtools
+conda create -n svs fastplong minimap2 cutesv samtools
 conda activate svs
 ```
+All the files for this lab are in `/lustre/isaac24/proj/UTK0505/module3_data` .
 
 
-Lets start a new space for this lab session
-```
-cd /lustre/isaac24/proj/UTK0505/<yourusername>
-mkdir module3
-cd module3
-mkdir 01_fastplong
-```
-
-Now we will go find the HiFi reads on NCBI. I have already downloaded them in `/lustre/isaac24/proj/UTK0505/module3_data` but if you ever need to download ncbi files, here's how to do it with sra-toolkit:
+But if you ever need to download ncbi files, here's how to do it with sra-toolkit:
 **You do not need to do this**
 ```
 conda install sra-tools
@@ -33,6 +26,55 @@ fasterq-dump SRR34635021
 
 # Compress
 pigz *.fastq 
+
+# Clean up the large temporary directories left behind
+rm -rf SRR34635021 SRR34660596
+
+# Rename read files to have meaningful names
+mv SRR34660596.fastq.gz AppSpring2.fq.gz
+mv SRR34635021.fastq.gz CherBrave3.fq.gz
+```
+
+
+### Directory Set up
+
+Lets start a new space for this lab session
+```
+cd /lustre/isaac24/proj/UTK0505/<yourusername>
+mkdir module3
+cd module3
+mkdir 01_fastplong
 ```
 
 ### Fastplong - QC and trimming in one!
+Lets use fastplong to quality trim, adapter trim, and output qc stats in one go. The default number of threads is 3, we'll increase that to 10. There are many options, but we will stick with the defaults for the rest. 
+
+We'll create a slurm script to run fastplong for both files sequentially. Name it `fastplong.qsh`
+```
+#!/bin/bash
+#SBATCH --job-name fastplong
+#SBATCH --nodes=1
+#SBATCH --cpus-per-task=10
+#SBATCH -A ISAAC-UTK0505
+#SBATCH --partition=short
+#SBATCH --qos=short
+#SBATCH --time=02:00:00
+#SBATCH --mail-type=BEGIN,END,FAIL
+#SBATCH --mail-user=youruserid@utk.edu
+
+# Activate the conda environment
+eval "$(conda shell.bash hook)"
+conda activate svs
+
+# Run fastplong on each of two sequence sets
+fastplong \
+  --in /lustre/isaac24/proj/UTK0505/module3_data/AppSpring2.fq.gz \
+  --out AppSpring2.trimmed.fq.gz \
+  --html AppSpring2.trimmed.html \
+  --thread 10
+fastplong \
+  --in /lustre/isaac24/proj/UTK0505/module3_data/CherBrave3.fq.gz
+  --out CherBrave3.trimmed.fq.gz \
+  --html CherBrave3.trimmed.html \
+  --thread 10
+```
