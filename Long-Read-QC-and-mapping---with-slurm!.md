@@ -112,15 +112,16 @@ We'll create a slurm script `minimap2.qsh`. Run from new directory, `/lustre/isa
 #SBATCH --partition=short
 #SBATCH --qos=short
 #SBATCH --time=02:00:00
+#SBATCH --mem=40G
 #SBATCH --mail-type=BEGIN,END,FAIL
-#SBATCH --mail-user=youruserid@utk.edu
+#SBATCH --mail-user=mstaton1@utk.edu
 
 # Activate the conda environment
 eval "$(conda shell.bash hook)"
 conda activate svs
 
 # Run minimap2 on two sequence sets
-for FASTQ in /lustre/isaac24/proj/UTK0505/yourusername/01_fastplong/*trimmed.fq.gz
+for FASTQ in /lustre/isaac24/proj/UTK0505/mstaton1/01_fastplong/*trimmed.fq.gz
 do
 
   # The */ matches any text ending with a forward slash.
@@ -128,13 +129,15 @@ do
   # second, remove trimmed.fq.gz from the file name
   SAMPLE="${SAMPLE%.trimmed.fq.gz}"
 
+  # minimap2 memory is based on index size; samtools is memory per thread
+
   minimap2 \
   -a -x map-hifi \
   -t 10 \
   /lustre/isaac24/proj/UTK0505/module3_data/AppSpring_Hap1_Chr9.fasta \
   $FASTQ \
-  | samtools sort -O BAM \
-  -o $SAMPLE.hifi.bam
+  | samtools sort -@ 10 -m 4G -O BAM \
+  -o $SAMPLE.bam
 done
 
 samtools index *bam
