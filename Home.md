@@ -137,7 +137,7 @@ This module will last for 7 class periods. The grading will be as follows:
 
 ### Class 17. Thursday October 15th
 * Discussion
-* Lab
+* Lab - [[Long Read QC and mapping - with slurm!]]
 
 ### Class 18. Tuesday October 20th
 * Lecture
