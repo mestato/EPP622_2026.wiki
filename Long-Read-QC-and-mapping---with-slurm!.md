@@ -5,7 +5,7 @@ Two dogwood (<i>Cornus florida</i>) cultivars from UTK, ['Cherokee Brave'](https
 
 We need software. Lets start a new conda environment
 ```
-conda create -n svs sra-tools
+conda create -n svs fastplong minimap2 cutesv samtools
 conda activate svs
 ```
 
@@ -15,18 +15,24 @@ Lets start a new space for this lab session
 cd /lustre/isaac24/proj/UTK0505/<yourusername>
 mkdir module3
 cd module3
-mkdir 01_nanoplot
+mkdir 01_fastplong
 ```
 
 Now we will go find the HiFi reads on NCBI. I have already downloaded them in `/lustre/isaac24/proj/UTK0505/module3_data` but if you ever need to download ncbi files, here's how to do it with sra-toolkit:
 **You do not need to do this**
 ```
+conda install sra-tools
+
 # HiFi sequencing of Appalachian Spring Run 2 (SRR34660596)
 prefetch SRR34660596
 fasterq-dump SRR34660596
+
 # Cherokee Brave HiFi Run 3 (SRR34635021)
 prefetch SRR34635021
 fasterq-dump SRR34635021
+
 # Compress
 pigz *.fastq 
 ```
+
+### Fastplong - QC and trimming in one!
