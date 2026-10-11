@@ -73,7 +73,7 @@ fastplong \
   --html AppSpring2.trimmed.html \
   --thread 10
 fastplong \
-  --in /lustre/isaac24/proj/UTK0505/module3_data/CherBrave3.fq.gz
+  --in /lustre/isaac24/proj/UTK0505/module3_data/CherBrave3.fq.gz \
   --out CherBrave3.trimmed.fq.gz \
   --html CherBrave3.trimmed.html \
   --thread 10
