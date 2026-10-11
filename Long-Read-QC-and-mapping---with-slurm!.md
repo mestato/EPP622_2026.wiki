@@ -38,7 +38,7 @@ mv SRR34635021.fastq.gz CherBrave3.fq.gz
 
 ### Directory Set up
 
-Lets start a new space for this lab session
+Lets start a new space for this lab session. 
 ```
 cd /lustre/isaac24/proj/UTK0505/<yourusername>
 mkdir module3
@@ -50,6 +50,8 @@ mkdir 01_fastplong
 Lets use fastplong to quality trim, adapter trim, and output qc stats in one go. The default number of threads is 3, we'll increase that to 10. There are many options, but we will stick with the defaults for the rest. 
 
 We'll create a slurm script to run fastplong for both files sequentially. Name it `fastplong.qsh`. Note that since i am running it from the directory `/lustre/isaac24/proj/UTK0505/mstaton1/01_fastplong`, the output files will land in that directory.
+
+**Don't forget to change yourusername to your user name.**
 ```
 #!/bin/bash
 #SBATCH --job-name fastplong
@@ -98,6 +100,9 @@ minimap2 -d AppSpring_Hap1_Chr9.mmi  AppSpring_Hap1_Chr9.fasta
 
 We'll use a for loop even though there are only two samples - just to show how you would scale up.
 We'll create a slurm script `minimap2.qsh`. Run from new directory, `/lustre/isaac24/proj/UTK0505/mstaton1/02_minimap2`, the output files will land in that directory.
+
+**Don't forget to change yourusername to your user name.**
+
 ```
 #!/bin/bash
 #SBATCH --job-name minimap2
