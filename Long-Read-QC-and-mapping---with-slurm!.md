@@ -18,7 +18,7 @@ cd module3
 mkdir 01_nanoplot
 ```
 
-Now we will go find the HiFi reads on NCBI. I have already downloaded them in `` but if you ever need to download ncbi files, here's how to do it with sra-toolkit:
+Now we will go find the HiFi reads on NCBI. I have already downloaded them in `/lustre/isaac24/proj/UTK0505/module3_data` but if you ever need to download ncbi files, here's how to do it with sra-toolkit:
 **You do not need to do this**
 ```
 # HiFi sequencing of Appalachian Spring Run 2 (SRR34660596)
