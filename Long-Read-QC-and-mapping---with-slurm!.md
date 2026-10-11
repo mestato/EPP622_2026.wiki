@@ -49,7 +49,7 @@ mkdir 01_fastplong
 ### Fastplong - QC and trimming in one!
 Lets use fastplong to quality trim, adapter trim, and output qc stats in one go. The default number of threads is 3, we'll increase that to 10. There are many options, but we will stick with the defaults for the rest. 
 
-We'll create a slurm script to run fastplong for both files sequentially. Name it `fastplong.qsh`
+We'll create a slurm script to run fastplong for both files sequentially. Name it `fastplong.qsh`. Note that since i am running it from the directory `/lustre/isaac24/proj/UTK0505/mstaton1/01_fastplong`, the output files will land in that directory.
 ```
 #!/bin/bash
 #SBATCH --job-name fastplong
@@ -78,3 +78,12 @@ fastplong \
   --html CherBrave3.trimmed.html \
   --thread 10
 ```
+Run it
+```
+sbatch fastplong.qah
+```
+Check on it
+```
+squeue -u <yourusername>
+```
+Explore your output/error files. 
