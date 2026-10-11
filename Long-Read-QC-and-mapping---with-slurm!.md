@@ -114,9 +114,6 @@ We'll create a slurm script `minimap2.qsh`. Run from new directory, `/lustre/isa
 eval "$(conda shell.bash hook)"
 conda activate svs
 
-
-
-
 # Run minimap2 on two sequence sets
 for FASTQ in /lustre/isaac24/proj/UTK0505/yourusername/01_fastplong/*trimmed.fq.gz
 do
