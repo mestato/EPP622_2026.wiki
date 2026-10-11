@@ -111,10 +111,6 @@ Test 2 help in class
 ### Class 15. Thursday October 8th
 Test 2 help in class
 
-### Class 16. Tuesday October 13th
-* ISAAC intro - scaling up!
-* Guest speaker Dr. Ryan Kuster.
-
 ### Test 2
   * Test 2 Explanation & Rubric: [[Test 2: A celebration of your new SNP calling expertise]]
   * Test 2 Template to Copy into your own GitHub Repo: [Test 2 Wiki template raw](https://github.com/mestato/EPP622_2026/blob/main/wiki_template.txt)
@@ -126,6 +122,49 @@ Test 2 help in class
 ## Module 3: Long Read Assembly and Structural Variation 10/15-11/5
 
 [[ISAAC topic request list]]
+
+### Module 3 Grading
+This module will last for 7 class periods. The grading will be as follows:
+* 60% Project-based test
+* 40% In class discussion participation (4)
+
+### Class 16. Tuesday October 13th
+* ISAAC intro - scaling up!
+* Guest speaker Dr. Ryan Kuster.
+* HW Readings:
+  * Marx 2023 [Method of the year: long-read sequencing](https://www.nature.com/articles/s41592-022-01730-w)
+  * Mahmoud 2025 [A Hitchhiker's Guide to long-read genomic analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC12047252/)
+
+### Class 17. Thursday October 15th
+* Discussion
+* Lab
+
+### Class 18. Tuesday October 20th
+* Lecture
+* Lab
+
+### Class 19. Thursday October 22nd
+* Discussion
+* Lab
+
+### Class 20. Tuesday October 27th
+* Lecture
+* Lab
+
+### Class 21. Thursday October 29th
+* Discussion
+* Lab
+
+### NO CLASS. Tuesday November 3rd
+* Go vote!
+
+### Class 21. Thursday November 5th
+* Discussion
+* Lab
+
+### Class 22. Tuesday November 10th
+* TEST 3 in class help
+
 
 ## Module 4: Choose your own adventure 11/5-12/1
 
