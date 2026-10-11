@@ -5,7 +5,7 @@ Two dogwood (<i>Cornus florida</i>) cultivars from UTK, ['Cherokee Brave'](https
 
 We need software. Lets start a new conda environment
 ```
-conda create -n svs fastplong minimap2 cutesv samtools
+conda create -name svs fastplong minimap2 cutesv samtools
 conda activate svs
 ```
 
