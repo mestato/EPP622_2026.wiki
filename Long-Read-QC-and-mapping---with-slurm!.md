@@ -138,7 +138,10 @@ do
   $FASTQ \
   | samtools sort -@ 10 -m 4G -O BAM \
   -o $SAMPLE.bam
+
+  samtools index $SAMPLE.bam
+  samtools stats $SAMPLE.bam > $SAMPLE.stats.txt
+  samtools coverage $SAMPLE.bam > $SAMPLE.coverage.txt
 done
 
-samtools index *bam
 ```
