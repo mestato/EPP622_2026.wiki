@@ -107,21 +107,21 @@ We'll create a slurm script `minimap2.qsh`. Run from new directory, `/lustre/isa
 #!/bin/bash
 #SBATCH --job-name minimap2
 #SBATCH --nodes=1
-#SBATCH --cpus-per-task=10
+#SBATCH --cpus-per-task=8
 #SBATCH -A ISAAC-UTK0505
-#SBATCH --partition=short
-#SBATCH --qos=short
-#SBATCH --time=02:00:00
-#SBATCH --mem=40G
+#SBATCH --partition=campus
+#SBATCH --qos=campus
+#SBATCH --time=08:00:00
+#SBATCH --mem=60G
 #SBATCH --mail-type=BEGIN,END,FAIL
-#SBATCH --mail-user=mstaton1@utk.edu
+#SBATCH --mail-user=youruserid@utk.edu
 
 # Activate the conda environment
 eval "$(conda shell.bash hook)"
 conda activate svs
 
 # Run minimap2 on two sequence sets
-for FASTQ in /lustre/isaac24/proj/UTK0505/mstaton1/01_fastplong/*trimmed.fq.gz
+for FASTQ in /lustre/isaac24/proj/UTK0505/youruserid/01_fastplong/*trimmed.fq.gz
 do
 
   # The */ matches any text ending with a forward slash.
@@ -133,10 +133,10 @@ do
 
   minimap2 \
   -a -x map-hifi \
-  -t 10 \
+  -t 7 \
   /lustre/isaac24/proj/UTK0505/module3_data/AppSpring_Hap1_Chr9.fasta \
   $FASTQ \
-  | samtools sort -@ 10 -m 4G -O BAM \
+  | samtools sort -@ 7 -m 6G -O BAM \
   -o $SAMPLE.bam
 
   samtools index $SAMPLE.bam
