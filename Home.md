@@ -129,7 +129,7 @@ This module will last for 7 class periods. The grading will be as follows:
 * 40% In class discussion participation (4)
 
 ### Class 16. Tuesday October 13th
-* [[ISAAC intro - scaling up!]]
+* [[ISAAC intro]] - scaling up!
 * Guest speaker Dr. Ryan Kuster.
 * HW Readings:
   * Marx 2023 [Method of the year: long-read sequencing](https://www.nature.com/articles/s41592-022-01730-w)
