@@ -92,7 +92,7 @@ Explore your output/error files.
 
 ### Minimap2
 
-We will map reads with minimap2. I already made the reference index in `/lustre/isaac24/proj/UTK0505/module3_data` so you don't have to do this. But here are the commands to index with minimap2 and samtools.
+We will map reads with minimap2. I already made the reference index in `/lustre/isaac24/proj/UTK0505/module3_data` so **you don't have to do this**. But here are the commands to index with minimap2 and samtools.
 ```
 samtools faidx AppSpring_Hap1_Chr9.fasta
 minimap2 -d AppSpring_Hap1_Chr9.mmi  AppSpring_Hap1_Chr9.fasta
