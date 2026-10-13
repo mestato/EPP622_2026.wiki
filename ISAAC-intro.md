@@ -661,6 +661,7 @@ A list of useful commands and topics to mention:
 - tour of resources
   - [Open OnDemand](https://oit.utk.edu/hpsc/)
   - Open OnDemand RStudio
+    - (don't forget .libPaths(c("/lustre/isaac24/scratch/<user>/R", .libPaths())) )
   - Open OnDemand Jupyter
   - Open OnDemand shell
   - Open OnDemand file browser
