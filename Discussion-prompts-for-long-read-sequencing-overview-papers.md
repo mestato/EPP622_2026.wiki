@@ -1,16 +1,16 @@
 1. Check understanding - how do long reads differ from short reads? 
-   a. read length 
-   b. cost (you may need to look this up outside of the papers)
-   c. sample input requirements
-   d. output quality
-   e. companies
-   f. chemistry
+   * read length 
+   * cost (you may need to look this up outside of the papers)
+   * sample input requirements
+   * output quality
+   * companies
+   * chemistry
 
 2. For each of these research use cases, why are long reads better?
-   a. genome assembly
-   b. structural variant analysis and/or repetitive element analysis
-   c. methylation analysis
-   d. haplotype phasing (wondering what phasing is? See this image from pacbio website below)
+   * genome assembly
+   * structural variant analysis and/or repetitive element analysis
+   * methylation analysis
+   * haplotype phasing (wondering what phasing is? See this image from pacbio website below)
 
 3. Reference-based mapping vs. de novo assembly. The Hitchhiker's Guide frames this as the first critical fork in the workflow (Fig. 2). What is the difference and how would you pick which to use for a given project?
 
