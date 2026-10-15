@@ -136,7 +136,7 @@ This module will last for 7 class periods. The grading will be as follows:
   * Mahmoud 2025 [A Hitchhiker's Guide to long-read genomic analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC12047252/)
 
 ### Class 17. Thursday October 15th
-* Discussion
+* Discussion - [[Discussion prompts for long read sequencing overview papers]]
 * Lab - [[Long Read QC and mapping - with slurm!]]
 
 ### Class 18. Tuesday October 20th
