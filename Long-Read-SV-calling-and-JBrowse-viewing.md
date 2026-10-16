@@ -1,8 +1,12 @@
+Set up
+```
 mkdir 03_cutesv
 cd 03_cutesv
 mkdir AppSpring2_workdir
 mkdir CherBrave3_workdir
-
+```
+slurm script. using recommended hifi params from cutesv documentation
+```
 #!/bin/bash
 #SBATCH --job-name cutesv
 #SBATCH --nodes=1
@@ -41,5 +45,5 @@ $SAMPLE.vcf \
 
 --threads | Number of threads to use.
 -- | --
-
+```
 
