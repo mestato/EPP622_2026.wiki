@@ -141,7 +141,7 @@ This module will last for 7 class periods. The grading will be as follows:
 
 ### Class 18. Tuesday October 20th
 * Lecture
-* Lab
+* Lab - [[Long Read SV calling and JBrowse viewing]]
 
 ### Class 19. Thursday October 22nd
 * Discussion
