@@ -121,7 +121,7 @@ eval "$(conda shell.bash hook)"
 conda activate svs
 
 # Run minimap2 on two sequence sets
-for FASTQ in /lustre/isaac24/proj/UTK0505/youruserid/01_fastplong/*trimmed.fq.gz
+for FASTQ in /lustre/isaac24/proj/UTK0505/youruserid/module3/01_fastplong/*trimmed.fq.gz
 do
 
   # The */ matches any text ending with a forward slash.
