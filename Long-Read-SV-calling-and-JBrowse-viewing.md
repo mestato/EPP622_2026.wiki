@@ -1,11 +1,11 @@
-Set up
+Set up. We need working directories, separate for each sample, for cutesv
 ```
 mkdir 03_cutesv
 cd 03_cutesv
 mkdir AppSpring2_workdir
 mkdir CherBrave3_workdir
 ```
-slurm script. using recommended hifi params from cutesv documentation
+slurm script. using recommended hifi params from cutesv documentation, also not specifying memory, cutesv doesn't need much ram.
 ```
 #!/bin/bash
 #SBATCH --job-name cutesv
@@ -15,7 +15,6 @@ slurm script. using recommended hifi params from cutesv documentation
 #SBATCH --partition=campus
 #SBATCH --qos=campus
 #SBATCH --time=12:00:00
-#SBATCH --mem=60G
 #SBATCH --mail-type=BEGIN,END,FAIL
 #SBATCH --mail-user=youruserid@utk.edu
 
@@ -24,26 +23,24 @@ eval "$(conda shell.bash hook)"
 conda activate svs
 
 # Run cutesv on two sequence sets
-for BAM in /lustre/isaac24/proj/UTK0505/mstaton1/module3/02_minimap2/*bam
+for BAM in /lustre/isaac24/proj/UTK0505/youruserid/module3/02_minimap2/*bam
 do
  # The */ matches any text ending with a forward slash.
   SAMPLE="${BAM##*/}"
   # second, remove .bam from the file name
   SAMPLE="${SAMPLE%.bam}"
 
-cuteSV \
-$BAM \
-/lustre/isaac24/proj/UTK0505/module3_data/AppSpring_1.0.0_Hap1.Chr.fasta \
-$SAMPLE.vcf \
-<work_dir>
+  cuteSV \
+  $BAM \
+  /lustre/isaac24/proj/UTK0505/module3_data/AppSpring_1.0.0_Hap1.Chr.fasta \
+  $SAMPLE.vcf \
+  ${SAMPLE}_work_dir
+  --max_cluster_bias_INS 1000 \
+  --diff_ratio_merging_INS 0.9 \
+  --max_cluster_bias_DEL 1000 \
+  --diff_ratio_merging_DEL 0.5 \
+  --threads 8
 
-> For PacBio CCS(HIFI) data:
-	--max_cluster_bias_INS		1000
-	--diff_ratio_merging_INS	0.9
-	--max_cluster_bias_DEL	1000
-	--diff_ratio_merging_DEL	0.5
-
---threads | Number of threads to use.
--- | --
+done
 ```
 
