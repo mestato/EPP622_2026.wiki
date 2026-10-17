@@ -47,6 +47,7 @@ do
   --diff_ratio_merging_INS 0.9 \
   --max_cluster_bias_DEL 1000 \
   --diff_ratio_merging_DEL 0.5 \
+  --genotype \
   --threads 8
 
 done
