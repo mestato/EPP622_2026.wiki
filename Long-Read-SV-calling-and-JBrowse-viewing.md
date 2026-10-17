@@ -59,4 +59,11 @@ SURVIVOR stats AppSpring2.vcf -1 -1 -1 AppSpring2.vcf.stats.txt
 SURVIVOR stats CherBrave3.vcf -1 -1 -1 CherBrave3.vcf.stats.txt
 
 ```
+Lets also check out our 0/0, 0/1, and 1/1 rates.
+```
+grep '0/0' *vcf
+grep '0/1' *vcf
+grep '1/1' *vcf
+```
+
 
