@@ -1,3 +1,9 @@
+We need some new software
+```
+conda activate svs
+conda install bcftools survivor
+```
+
 Set up. 
 ```
 mkdir 03_cutesv
@@ -44,5 +50,12 @@ do
   --threads 8
 
 done
+```
+
+Lets get stats from SURVIVOR
+```
+SURVIVOR stats AppSpring2.vcf -1 -1 -1 AppSpring2.vcf.stats.txt
+SURVIVOR stats CherBrave3.vcf -1 -1 -1 CherBrave3.vcf.stats.txt
+
 ```
 
