@@ -34,7 +34,7 @@ do
   $BAM \
   /lustre/isaac24/proj/UTK0505/module3_data/AppSpring_1.0.0_Hap1.Chr.fasta \
   $SAMPLE.vcf \
-  ${SAMPLE}_workdir
+  ${SAMPLE}_workdir \
   --max_cluster_bias_INS 1000 \
   --diff_ratio_merging_INS 0.9 \
   --max_cluster_bias_DEL 1000 \
