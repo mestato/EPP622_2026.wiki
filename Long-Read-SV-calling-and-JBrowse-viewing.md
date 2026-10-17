@@ -21,11 +21,6 @@ slurm script. using recommended hifi params from cutesv documentation, also not 
 eval "$(conda shell.bash hook)"
 conda activate svs
 
-# We need working directories, separate for each sample, for cutesv
-# make if they don't exist
-mkdir -p AppSpring2_workdir
-mkdir -p CherBrave3_workdir
-
 # Run cutesv on two sequence sets
 for BAM in /lustre/isaac24/proj/UTK0505/youruserid/module3/02_minimap2/*bam
 do
@@ -33,6 +28,9 @@ do
   SAMPLE="${BAM##*/}"
   # second, remove .bam from the file name
   SAMPLE="${SAMPLE%.bam}"
+
+  # We need a working directory, separate for each sample, for cutesv
+  mkdir -p ${SAMPLE}_workdir
 
   cuteSV \
   $BAM \
