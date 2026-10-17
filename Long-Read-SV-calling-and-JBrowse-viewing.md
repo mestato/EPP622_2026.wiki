@@ -1,3 +1,29 @@
+First, we need to filter our reads. I realized that by mapping to chromosome 9 only, we got a lot of very bad alignments. 
+```
+cd 02_minimap2
+```
+Script
+```
+#!/bin/bash
+#SBATCH --job-name bamfilter
+#SBATCH --nodes=1
+#SBATCH --cpus-per-task=1
+#SBATCH -A ISAAC-UTK0505
+#SBATCH --partition=short
+#SBATCH --qos=short
+#SBATCH --time=1:00:00
+#SBATCH --mail-type=BEGIN,END,FAIL
+#SBATCH --mail-user=youruserid@utk.edu
+
+# Activate the conda environment
+eval "$(conda shell.bash hook)"
+conda activate svs
+
+samtools view -b -F 256 -q 30 AppSpring2.bam > AppSpring2.noSec.MQ30.bam
+samtools view -b -F 256 -q 30 CherBrave3.bam > CherBrave3.noSec.MQ30.bam
+
+```
+
 Set up. We need working directories, separate for each sample, for cutesv
 ```
 mkdir 03_cutesv
