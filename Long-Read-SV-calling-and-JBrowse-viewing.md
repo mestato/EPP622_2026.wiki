@@ -1,9 +1,8 @@
-Set up. We need working directories, separate for each sample, for cutesv
+Set up. 
 ```
 mkdir 03_cutesv
 cd 03_cutesv
-mkdir AppSpring2_workdir
-mkdir CherBrave3_workdir
+
 ```
 slurm script. using recommended hifi params from cutesv documentation, also not specifying memory, cutesv doesn't need much ram.
 ```
@@ -21,6 +20,11 @@ slurm script. using recommended hifi params from cutesv documentation, also not 
 # Activate the conda environment
 eval "$(conda shell.bash hook)"
 conda activate svs
+
+# We need working directories, separate for each sample, for cutesv
+# make if they don't exist
+mkdir -p AppSpring2_workdir
+mkdir -p CherBrave3_workdir
 
 # Run cutesv on two sequence sets
 for BAM in /lustre/isaac24/proj/UTK0505/youruserid/module3/02_minimap2/*bam
