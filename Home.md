@@ -141,6 +141,7 @@ This module will last for 7 class periods. The grading will be as follows:
 
 ### Class 18. Tuesday October 20th
 * Lecture - [SV Slides](https://docs.google.com/presentation/d/1Iu3nIsmz1qJ-jJZHhDSf80H0m_dhF-ktWJZbigXFP4Y/edit?usp=sharing)
+* [Great infographic from the Broad using a sweater as an analogy for SV categories](https://www.broadinstitute.org/visuals/explainer-structural-variation)
 * Lab - [[Long Read SV calling and JBrowse viewing]]
 
 ### Class 19. Thursday October 22nd
