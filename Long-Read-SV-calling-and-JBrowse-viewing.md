@@ -81,6 +81,14 @@ AppSpring_1.0.0_Hap1_Chr09	11910377	cuteSV.DEL.1948	TATCTATGCAAGGACAAGGCATAAAATC
 AppSpring_1.0.0_Hap1_Chr09	11913481	cuteSV.INS.1708	A	ACACGAACTGAGCTAAAACCTCATACGAATTGGCACGCTAACTCAATGTCAACTG	648.9	PASS	PRECISE;SVTYPE=INS;SVLEN=54;END=11913481;CIPOS=-16,16;CILEN=-1,1;RE=111;AF=0.8346	GT:DR:DV:PL:GQ	1/1:22:111:649,103,0:102
 
 ```
+Lets decode the genotype stats
+```
+GT = genotype
+DR = high quality reference reads
+DV = high quality variant reads
+PL = Phred-scaled genotype likelihoods rounded to the closest integer
+GQ = Genotype quality	
+```
 I'm going to downsample the bam to select the alignments right around this variant - 100kb up and down stream. This makes the bam much smaller.
 ```
 cd ../02_minimap2
