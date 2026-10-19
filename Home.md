@@ -140,7 +140,7 @@ This module will last for 7 class periods. The grading will be as follows:
 * Lab - [[Long Read QC and mapping - with slurm!]]
 
 ### Class 18. Tuesday October 20th
-* Lecture
+* Lecture - [SV Slides](https://docs.google.com/presentation/d/1Iu3nIsmz1qJ-jJZHhDSf80H0m_dhF-ktWJZbigXFP4Y/edit?usp=sharing)
 * Lab - [[Long Read SV calling and JBrowse viewing]]
 
 ### Class 19. Thursday October 22nd
