@@ -61,9 +61,41 @@ SURVIVOR stats CherBrave3.vcf -1 -1 -1 CherBrave3.vcf.stats.txt
 ```
 Lets also check out our 0/0, 0/1, and 1/1 rates.
 ```
-grep '0/0' *vcf
-grep '0/1' *vcf
-grep '1/1' *vcf
+grep -c '0/0' *vcf 
+grep -c '0/1' *vcf
+grep -c '1/1' *vcf
 ```
+
+What is suspicious about those 0/0 calls? How many are IMPRECISE?
+grep -c 'IMPRECISE' *vcf
+
+Lets look at a well behaved call from Cher Brave that is 1/1.
+```
+grep '1/1' CherBrave3.vcf | head -n 1000 | tail -n 10
+```
+Why might I not want the first ten?
+
+Lets check out this one. Line from the vcf:
+```
+AppSpring_1.0.0_Hap1_Chr09	11910377	cuteSV.DEL.1948	TATCTATGCAAGGACAAGGCATAAAATCTAT	T	610.7	PASS	PRECISE;SVTYPE=DEL;SVLEN=-30;END=11910407;CIPOS=-515,515;CILEN=-5,5;RE=126;AF=0.8182;STRAND=+-	GT:DR:DV:PL:GQ	1/1:28:126:611,84,0:83
+```
+I'm going to downsample the bam to select the alignments right around this variant - 100kb up and down stream. This makes the bam much smaller.
+```
+cd ../02_minimap2
+samtools view  -b -h -o CherBrave3.Chr9_12Mb.bam CherBrave3.bam AppSpring_1.0.0_Hap1_Chr09:11810377-12010377
+samtools index CherBrave3.Chr9_12Mb.bam
+ls -lah Cher*bam
+```
+Our bam went from 26Gb to 47Mb.
+
+
+On a laptop terminal, transfer files to your laptop. Bam, bam.bai, reference genome fasta, and ref genome fai.
+```
+scp isaac:/lustre/isaac24/proj/UTK0505/mstaton1/module3/02_minimap2/CherBrave3.Chr9_12Mb.bam\* .
+scp isaac:/lustre/isaac24/proj/UTK0505/module3_data/AppSpring_Hap1_Chr9.fasta\* .
+```
+Load into JBrowse and lets take a look.
+
+
 
 
