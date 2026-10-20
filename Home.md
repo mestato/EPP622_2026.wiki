@@ -143,6 +143,11 @@ This module will last for 7 class periods. The grading will be as follows:
 * Lecture - [SV Slides](https://docs.google.com/presentation/d/1Iu3nIsmz1qJ-jJZHhDSf80H0m_dhF-ktWJZbigXFP4Y/edit?usp=sharing)
 * [Great infographic from the Broad using a sweater as an analogy for SV categories](https://www.broadinstitute.org/visuals/explainer-structural-variation)
 * Lab - [[Long Read SV calling and JBrowse viewing]]
+* Papers - **pick one**. We will get in groups by paper. Come prepared to discus how the methods accomplish SV detection and how SV data is used for biological inference
+  * Yano et al (2025) [The genomic landscape of gene-level structural variations in Japanese and global soybean Glycine max cultivars](https://www.nature.com/articles/s41588-025-02113-5) Nature Genetics
+  * Weissensteiner et al. (2020) [Discovery and population genomics of structural variation in a songbird genus](https://www.nature.com/articles/s41467-020-17195-4)
+  * Schloissnig et al. (2025) [Structural variation in 1,019 diverse humans based on long-read sequencing](https://www.nature.com/articles/s41586-025-09290-7) Nature.
+  * Worakitchanon et al. (2024) [Comprehensive analysis of Mycobacterium tuberculosis genomes reveals genetic variations in bacterial virulence](https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(24)00362-7) Cell Host & Microbe
 
 ### Class 19. Thursday October 22nd
 * Discussion
