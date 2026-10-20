@@ -141,6 +141,8 @@ This module will last for 7 class periods. The grading will be as follows:
 
 ### Class 18. Tuesday October 20th
 * Lecture - [SV Slides](https://docs.google.com/presentation/d/1Iu3nIsmz1qJ-jJZHhDSf80H0m_dhF-ktWJZbigXFP4Y/edit?usp=sharing)
+  * Benchmarking papers mentioned in lecture: [Liu 2024](https://link.springer.com/article/10.1186/s13059-024-03324-5#Sec2)-human,[Zhang 2026](https://link.springer.com/article/10.1186/s13059-026-04300-x)-plants
+  * CuteSV papers: [Jiang 2020](https://pubmed.ncbi.nlm.nih.gov/35751813/), [Jiang 2025](https://link.springer.com/article/10.1186/s13059-025-03642-2)
 * [Great infographic from the Broad using a sweater as an analogy for SV categories](https://www.broadinstitute.org/visuals/explainer-structural-variation)
 * Lab - [[Long Read SV calling and JBrowse viewing]]
 * Papers - **pick one**. We will get in groups by paper. Come prepared to discus how the methods accomplish SV detection and how SV data is used for biological inference
