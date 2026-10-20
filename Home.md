@@ -153,7 +153,7 @@ This module will last for 7 class periods. The grading will be as follows:
 
 ### Class 19. Thursday October 22nd
 * Discussion
-* Lab
+* Lab - [[SVs impacting genes]]
 
 ### Class 20. Tuesday October 27th
 * Lecture
