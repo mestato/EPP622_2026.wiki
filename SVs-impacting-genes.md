@@ -36,7 +36,7 @@ bcftools view -f PASS ../03_cutesv/CherBrave3.vcf -O z -o CherBrave3.PASS.vcf.gz
 tabix -f -p vcf CherBrave3.PASS.vcf.gz
 ```
 
-Now we can run VEP through slurm
+Now we can run VEP. It runs very fast (<1 min) so I'm not even going to bother with slurm.
 ```
 vep \
     --input_file CherBrave3.PASS.vcf.gz \
@@ -44,25 +44,11 @@ vep \
     --vcf --compress_output bgzip --force_overwrite \
     --fasta /lustre/isaac24/proj/UTK0505/module3_data/AppSpring_Hap1_Chr9.fasta \
     --gff /lustre/isaac24/proj/UTK0505/module3_data/AppSpring_Hap1_Chr9.genes.sorted.gff3.gz \
-    --distance 1000 \
-    --fork "${SLURM_CPUS_PER_TASK}"
-
-tabix -f -p vcf CherBrave3.PASS.VEP.vcf.gz
+    --distance 1000 
 ```
 
 
+Summary of results can be found in the html file.
 
 
 
-
-
-
-We are now going to use a container to run vep
-```
-apptainer --version
-apptainer pull --name vep.sif docker://ensemblorg/ensembl-vep
-
-
-
-apptainer exec containers/ensembl-vep_116.sif vep --help | head
-```
