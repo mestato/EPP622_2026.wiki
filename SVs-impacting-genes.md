@@ -70,3 +70,8 @@ samtools view  -b -h -o CherBrave3.Chr9_62Mb.bam CherBrave3.bam AppSpring_1.0.0_
 samtools index CherBrave3.Chr9_62Mb.bam
 ```
 
+Zoom out and scroll left and right. 
+* How does the knowledge that this organism is diploid help with interpreting read mapping and variant calling?
+* How does long read mapping support phasing?
+* How about repeats? What do poorly mapped reads look like? What can be learned from read depth?
+
