@@ -41,7 +41,6 @@ Complete. Great job, everyone! See module 2 course information here:  [[Module 2
 
 ## Module 3: Long Read Assembly and Structural Variation 10/15-11/5
 
-[[ISAAC topic request list]]
 
 ### Module 3 Grading
 This module will last for 7 class periods. The grading will be as follows:
