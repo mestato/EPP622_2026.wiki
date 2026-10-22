@@ -50,5 +50,10 @@ vep \
 
 Summary of results can be found in the html file.
 
+Some genes are deleted, lets look at a deletion impacting a gene:
+```
+AppSpring_1.0.0_Hap1_Chr09	94315338	cuteSV.DEL.15332	ATTAATTAAAACCACATG...ATT	A	209.9	PASS	PRECISE;SVTYPE=DEL;SVLEN=-19779;END=94335117;CIPOS=-178,178;CILEN=-8,8;RE=22;AF=1;STRAND=+-;CSQ=-|transcript_ablation|HIGH||g21035|Transcript|g21035.t1|protein_coding|1/1|||||||||||-1||||AppSpring_Hap1_Chr9.genes.sorted.gff3.gz|	GT:DR:DV:PL:GQ	1/1:0:22:210,56,0:56
+```
+
 
 
