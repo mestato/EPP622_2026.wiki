@@ -152,7 +152,12 @@ This module will last for 7 class periods. The grading will be as follows:
   * Worakitchanon et al. (2024) [Comprehensive analysis of Mycobacterium tuberculosis genomes reveals genetic variations in bacterial virulence](https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(24)00362-7) Cell Host & Microbe
 
 ### Class 19. Thursday October 22nd
-* Discussion
+* Discussion - for the paper you selected:
+  * How do the methods accomplish SV detection? How are they similar or different to what we saw in lab? 
+  * How was QC and filtering handled? Was it discussed in the paper?
+  * How was the SV data is used for biological inference?
+  * Any other important "take homes" worth sharing/remembering
+  * Any points of skepticism or concern?
 * Lab - [[SVs impacting genes]]
 
 ### Class 20. Tuesday October 27th
