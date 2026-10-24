@@ -113,6 +113,205 @@ bgzip $TRIMMED_FASTQ
 
 ### 02. Assembly (hifiasm)
 
+1. Link your trimmed reads.
+```
+ln -s ../01_fastplong/*trimmed*fastq.gz .
+```
+
+2. Run hifiasm to assemble your genome.
+```
+#!/bin/bash
+#SBATCH --job-name=hifiasm
+#SBATCH --nodes=1
+#SBATCH --ntasks=40
+#SBATCH --mem=120G
+#SBATCH -A ACF-UTK0032
+#SBATCH --partition=short
+#SBATCH --qos=short
+#SBATCH --time=3:00:00
+#SBATCH -o outfiles/%x_%A.out
+#SBATCH -e outfiles/%x_%A.err
+#SBATCH --time=3:00:00
+
+eval "$(conda shell.bash hook)"
+conda activate hifiasm
+
+HIFI_READS=dd_as111_100X.trimmed.fastq.gz
+HIC_R1=23ddas111_1327065_S3HiC_trimmed_R1.fastq.gz
+HIC_R2=23ddas111_1327065_S3HiC_trimmed_R2.fastq.gz
+PREFIX=dd_as111_assembly
+
+hifiasm \
+        -o $PREFIX \
+        -t 40 \
+        --hg-size 49m  \
+        --n-hap 1 \
+        --n-weight 10 \
+        --f-perturb 100000 \
+        --n-perturb 0.25 \
+        --h1 $HIC_R1 \
+        --h2 $HIC_R2 \
+        $HIFI_READS \
+        >& hifiasm_hgsize49m_nhap1_nweight10_fperturb10k_nperturb_0.25.log
+
+# -o $outfile : assembly prefix
+# -t 32 : threads
+# --hg-size 49m  : genome size (usually not necessary)
+# --n-hap 1 : number of haplotypes
+# --n-weight 10 : Number of rounds of Hi-C reweighting (helps with phasing)
+# --f-perturb 100000 : Number of rounds to "flip" when checking for misjoins
+# --n-perturb 0.25 : Percent of the genome to "flip" when checking for misjoin during each perturbation
+# --h1 $hic_r1 : Hi-C read 1
+# --h2 $hic_r2 : Hi-C read 2
+```
+
+3. Look at your assembly k-mer spectrum. This will give you an idea if hifiasm is finding the expected number of peaks. Usually, you should have 1 peak per ploidy. Discula destructiva is haploid, and we see one peak as expected.
+```
+[M::ha_analyze_count] lowest: count[12] = 541
+[M::ha_analyze_count] highest: count[99] = 1015657
+[M::ha_hist_line]     2: **************************** 286208
+[M::ha_hist_line]     3: **** 36871
+[M::ha_hist_line]     4: * 12640
+[M::ha_hist_line]     5: * 7587
+[M::ha_hist_line]     6:  4157
+[M::ha_hist_line]     7:  2608
+[M::ha_hist_line]     8:  2079
+[M::ha_hist_line]     9:  1378
+[M::ha_hist_line]    10:  791
+[M::ha_hist_line]    11:  759
+[M::ha_hist_line]    12:  541
+[M::ha_hist_line]    13:  637
+[M::ha_hist_line]    14:  430
+[M::ha_hist_line]    15:  229
+[M::ha_hist_line]    16:  164
+[M::ha_hist_line]    17:  134
+[M::ha_hist_line]    18:  156
+[M::ha_hist_line]    19:  48
+[M::ha_hist_line]    20:  246
+[M::ha_hist_line]    21:  450
+[M::ha_hist_line]    22:  364
+[M::ha_hist_line]    23:  871
+[M::ha_hist_line]    24:  1225
+[M::ha_hist_line]    25:  3704
+[M::ha_hist_line]    26:  3397
+[M::ha_hist_line]    27:  2468
+[M::ha_hist_line]    28:  4187
+[M::ha_hist_line]    29: * 6392
+[M::ha_hist_line]    30: * 6563
+[M::ha_hist_line]    31: * 7401
+[M::ha_hist_line]    32: * 7865
+[M::ha_hist_line]    33: * 7299
+[M::ha_hist_line]    34: * 5851
+[M::ha_hist_line]    35: * 6536
+[M::ha_hist_line]    36: * 7448
+[M::ha_hist_line]    37: * 7477
+[M::ha_hist_line]    38: * 7914
+[M::ha_hist_line]    39: * 7306
+[M::ha_hist_line]    40: * 8569
+[M::ha_hist_line]    41: * 9447
+[M::ha_hist_line]    42: * 9413
+[M::ha_hist_line]    43: * 9606
+[M::ha_hist_line]    44: * 12675
+[M::ha_hist_line]    45: ** 17733
+[M::ha_hist_line]    46: ** 16578
+[M::ha_hist_line]    47: ** 17371
+[M::ha_hist_line]    48: ** 20574
+[M::ha_hist_line]    49: ** 24436
+[M::ha_hist_line]    50: *** 28769
+[M::ha_hist_line]    51: *** 28035
+[M::ha_hist_line]    52: *** 33200
+[M::ha_hist_line]    53: **** 36466
+[M::ha_hist_line]    54: **** 37490
+[M::ha_hist_line]    55: **** 37508
+[M::ha_hist_line]    56: **** 38128
+[M::ha_hist_line]    57: **** 38512
+[M::ha_hist_line]    58: **** 41539
+[M::ha_hist_line]    59: **** 44336
+[M::ha_hist_line]    60: **** 45464
+[M::ha_hist_line]    61: ***** 54460
+[M::ha_hist_line]    62: ****** 58069
+[M::ha_hist_line]    63: ****** 63647
+[M::ha_hist_line]    64: ******* 70231
+[M::ha_hist_line]    65: ******** 77575
+[M::ha_hist_line]    66: ******** 83252
+[M::ha_hist_line]    67: ********* 90008
+[M::ha_hist_line]    68: ********** 98279
+[M::ha_hist_line]    69: ************ 117064
+[M::ha_hist_line]    70: ************** 139608
+[M::ha_hist_line]    71: *************** 153385
+[M::ha_hist_line]    72: **************** 167350
+[M::ha_hist_line]    73: ******************* 189184
+[M::ha_hist_line]    74: ******************** 203788
+[M::ha_hist_line]    75: ********************** 222691
+[M::ha_hist_line]    76: ************************* 248917
+[M::ha_hist_line]    77: **************************** 283751
+[M::ha_hist_line]    78: ******************************* 313645
+[M::ha_hist_line]    79: *********************************** 351158
+[M::ha_hist_line]    80: ************************************* 373163
+[M::ha_hist_line]    81: **************************************** 403863
+[M::ha_hist_line]    82: ****************************************** 428870
+[M::ha_hist_line]    83: ********************************************** 470303
+[M::ha_hist_line]    84: ************************************************* 493654
+[M::ha_hist_line]    85: ****************************************************** 552549
+[M::ha_hist_line]    86: ********************************************************** 589057
+[M::ha_hist_line]    87: ************************************************************** 634094
+[M::ha_hist_line]    88: ******************************************************************** 694233
+[M::ha_hist_line]    89: ************************************************************************* 736953
+[M::ha_hist_line]    90: ****************************************************************************** 795498
+[M::ha_hist_line]    91: *********************************************************************************** 842439
+[M::ha_hist_line]    92: ************************************************************************************* 868240
+[M::ha_hist_line]    93: *************************************************************************************** 887811
+[M::ha_hist_line]    94: **************************************************************************************** 895923
+[M::ha_hist_line]    95: ******************************************************************************************* 928766
+[M::ha_hist_line]    96: *********************************************************************************************** 962281
+[M::ha_hist_line]    97: ************************************************************************************************ 976522
+[M::ha_hist_line]    98: *************************************************************************************************** 1001864
+[M::ha_hist_line]    99: **************************************************************************************************** 1015657
+[M::ha_hist_line]   100: *************************************************************************************************** 1008436
+[M::ha_hist_line]   101: ************************************************************************************************** 992095
+[M::ha_hist_line]   102: ************************************************************************************************ 977306
+[M::ha_hist_line]   103: *********************************************************************************************** 963001
+[M::ha_hist_line]   104: ********************************************************************************************** 953401
+[M::ha_hist_line]   105: ******************************************************************************************** 935992
+[M::ha_hist_line]   106: *************************************************************************************** 884211
+[M::ha_hist_line]   107: ********************************************************************************** 830597
+[M::ha_hist_line]   108: ****************************************************************************** 787771
+[M::ha_hist_line]   109: ************************************************************************* 737663
+[M::ha_hist_line]   110: ********************************************************************* 698739
+[M::ha_hist_line]   111: ***************************************************************** 655752
+[M::ha_hist_line]   112: ************************************************************* 621422
+[M::ha_hist_line]   113: ********************************************************** 589590
+[M::ha_hist_line]   114: ***************************************************** 539818
+[M::ha_hist_line]   115: ************************************************* 493792
+[M::ha_hist_line]   116: ******************************************** 441823
+[M::ha_hist_line]   117: ************************************** 387669
+[M::ha_hist_line]   118: ********************************** 349436
+[M::ha_hist_line]   119: ******************************* 319712
+[M::ha_hist_line]   120: *************************** 277357
+[M::ha_hist_line]   121: *********************** 236866
+[M::ha_hist_line]   122: ******************** 202427
+[M::ha_hist_line]   123: ****************** 178630
+[M::ha_hist_line]   124: **************** 158024
+[M::ha_hist_line]   125: ************** 137863
+[M::ha_hist_line]   126: *********** 114951
+[M::ha_hist_line]   127: ********** 99818
+[M::ha_hist_line]   128: ******** 85601
+[M::ha_hist_line]   129: ******* 75671
+[M::ha_hist_line]   130: ****** 62108
+[M::ha_hist_line]   131: ***** 51300
+[M::ha_hist_line]   132: **** 42754
+[M::ha_hist_line]   133: *** 34086
+[M::ha_hist_line]   134: *** 27961
+[M::ha_hist_line]   135: ** 23675
+[M::ha_hist_line]   136: ** 18259
+[M::ha_hist_line]   137: * 14572
+[M::ha_hist_line]   138: * 13556
+[M::ha_hist_line]   139: * 13054
+[M::ha_hist_line]   140: * 9927
+[M::ha_hist_line]   141: * 8842
+[M::ha_hist_line]   142: * 6514
+[M::ha_hist_line]  rest: ******************* 191062
+```
 
 ### 03. Assembly QC: 
 
