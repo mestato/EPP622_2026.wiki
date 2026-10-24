@@ -67,7 +67,7 @@ cd /lustre/isaac24/proj/UTK0505/$USER/module3_genome_assembly
 
 01. Create a conda environment.
 ```
-conda create -n assembly fastp fastplong hifiasm oatk samtools gfatools bbmap compleasm
+conda create -n assembly fastp fastplong hifiasm oatk samtools gfatools bbmap
 ```
 
 02. Link your files.
