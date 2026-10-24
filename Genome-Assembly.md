@@ -349,7 +349,7 @@ hifiasm \
 <details><summary> Hi-C Contact Map for Discula destructiva </summary>
 <p>
 
-<img width="4361" height="4207" alt="image" src="https://github.com/user-attachments/assets/1716c9de-8da5-4783-91d1-0ff26beab4fc" />
+<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/1716c9de-8da5-4783-91d1-0ff26beab4fc" />
 
 </p>
 </details>
