@@ -1,7 +1,7 @@
 ## Genome Assembly - October 27, 2026
 
 
-### 01. Read QC
+### 0. Read QC
 01. Nanopore (ONT) and PacBio Instruments (HiFi) typically give really nice QC reports out-of-the-box. Let's take a peek at some!
 
 #### ONT
@@ -12,7 +12,7 @@
   * Sequencing QC (HiFi Movie): [SMRT Link-FPAC23H003643-1A.pdf](https://github.com/user-attachments/files/33911314/SMRT.Link-FPAC23H003643-1A.pdf)
 
 
-### 02. Trimming (fastplong)
+### 01. Read Trimming (fastplong)
 
 
 01. Link your files!
