@@ -387,14 +387,75 @@ hifiasm \
 
 ### 03. Assembly QC: BBMap & Compleasm
 
-1. Link your assembly!
+1. First, we need a new environment because compleasm and oatk clash.
+```
+conda create -n compleasm compleasm
+```
+
+2. Link your assembly!
 ```
 ln -s ../02_hifiasm/*
 ```
 
-2. Run bbmap.
+3. Run bbmap to check basic assembly statistics. Note: I ran this as a for-loop, but there is only one assembly we need to assess in this case.
+```
+#!/bin/bash
+#SBATCH --job-name=bbmap_stats
+#SBATCH --nodes=1
+#SBATCH --ntasks=2
+#SBATCH --mem=8G
+#SBATCH -A ACF-UTK0032
+#SBATCH --partition=short
+#SBATCH --qos=short
+#SBATCH --time=00:30:00
+#SBATCH -o outfiles/%x_%A.out
+#SBATCH -e outfiles/%x_%A.err
+#SBATCH --mail-type=BEGIN,END,FAIL
+#SBATCH --mail-user=zsmith10@vols.utk.edux
+
+eval "$(conda shell.bash hook)"
+conda activate bbmap
+
+for ASM in *p_ctg.fasta
+do
+        STATS=$(basename $ASM | sed 's/.fasta/.stats.txt/')
+
+        stats.sh \
+                -Xmx8g \
+                in=$ASM \
+                > $STATS
+done
 ```
 
+4. Run compleasm to check BUSCO completeness.
+```
+#!/bin/bash
+#SBATCH --job-name=compleasm
+#SBATCH --nodes=1
+#SBATCH --ntasks=12
+#SBATCH --mem=50G
+#SBATCH -A ACF-UTK0032
+#SBATCH --partition=short
+#SBATCH --qos=short
+#SBATCH --time=3:00:00
+#SBATCH -o outfiles/%x_%A.out
+#SBATCH -e outfiles/%x_%A.err
+
+eval "$(conda shell.bash hook)"
+conda activate compleasm
+
+# Time to check our BUSCOs!
+for ASM in *fasta
+do
+        OUTDIR=$(basename $ASM | sed 's/.fasta/.COMPLEASM/')
+
+        compleasm \
+                run \
+                -a $ASM \
+                -o $OUTDIR \
+                -t 12 \
+                -l ascomycota
+done
 ```
 
 </p>
