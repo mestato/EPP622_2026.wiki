@@ -43,12 +43,20 @@ fastplong \
 ```
 
 
-### 03. Assembly (hifiasm)
+### 02. Assembly (hifiasm)
 
 
-### 04. Assembly QC: 
+### 03. Assembly QC: 
 
 
-### 05. Assembly QC: BUSCO
+### 04. Assembly QC: BUSCO
 
+***
 
+## Assembly Scaffolding - October 29, 2026
+
+***
+
+## Assembly Scaffolding - November 3, 2026
+
+***
