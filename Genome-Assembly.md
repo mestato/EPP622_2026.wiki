@@ -16,7 +16,7 @@
 
 01. Create a conda environment.
 ```
-conda create -n assembly fastp fastplong hifiasm oatk
+conda create -n assembly fastp fastplong hifiasm oatk samtools
 ```
 
 02. Link your files.
