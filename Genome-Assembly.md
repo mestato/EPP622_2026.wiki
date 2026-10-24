@@ -46,7 +46,7 @@
 
 01. Create a conda environment.
 ```
-conda create -n assembly fastp fastplong hifiasm oatk samtools
+conda create -n assembly fastp fastplong hifiasm oatk samtools gfatools
 ```
 
 02. Link your files.
@@ -361,22 +361,20 @@ hifiasm \
 
 ***
 
-<details><summary> 03. Assembly QC </summary>
+<details><summary> 03. Assembly QC: BBMap & Compleasm </summary>
 <p>
 
-### 03. Assembly QC: 
+### 03. Assembly QC: BBMap & Compleasm
 
+1. Link your assembly!
+```
+ln -s ../02_hifiasm/*
+```
 
-</p>
-</details>
+2. Run bbmap.
+```
 
-***
-
-<details><summary> 04. Assembly QC: BUSCO </summary>
-<p>
-
-### 04. Assembly QC: BUSCO
-
+```
 
 </p>
 </details>
