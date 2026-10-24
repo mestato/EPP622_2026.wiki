@@ -9,7 +9,7 @@
 
 ***
 
-<img width="1060" height="200" alt="image" src="https://github.com/user-attachments/assets/14acb2bf-6a0b-4c20-8e38-cdf2d594f845" />
+<img width="1060" height="220" alt="image" src="https://github.com/user-attachments/assets/14acb2bf-6a0b-4c20-8e38-cdf2d594f845" />
 
 <img width="350" height="350" alt="image" src="https://github.com/user-attachments/assets/0c19cf64-8815-4362-9214-f4d3ff32f40f" />
 <img width="350" height="350" alt="image" src="https://github.com/user-attachments/assets/121f0052-fe21-4d0e-a143-682109c0b58f" />
@@ -67,7 +67,7 @@ cd /lustre/isaac24/proj/UTK0505/$USER/module3_genome_assembly
 
 01. Create a conda environment.
 ```
-conda create -n assembly fastp fastplong hifiasm oatk samtools gfatools
+conda create -n assembly fastp fastplong hifiasm oatk samtools gfatools bbmap compleasm
 ```
 
 02. Link your files.
