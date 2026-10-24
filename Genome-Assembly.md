@@ -2,14 +2,15 @@
 
 
 ### 01. Read QC
-01. Nanopore (ONT) and PacBio Instruments (HiFi) typically give really nice QC reports out-of-the-box. Let's take a peek at some.
+01. Nanopore (ONT) and PacBio Instruments (HiFi) typically give really nice QC reports out-of-the-box. Let's take a peek at some!
 
 #### ONT
-
+  * Sequencing QC: [Example_ONT_QC_Report.html](https://github.com/user-attachments/files/33911232/Example_ONT_QC_Report.html)
 
 #### HiFi
   * Library QC: [library QC results-NVUS2023080304.pdf](https://github.com/user-attachments/files/33911168/library.QC.results-NVUS2023080304.pdf)
-  * Sequencing QC: [Example_HiFi_QC.zip](https://github.com/user-attachments/files/33911179/Example_HiFi_QC.zip)
+  * Sequencing QC (HiFi Movie): [SMRT Link-FPAC23H003643-1A.pdf](https://github.com/user-attachments/files/33911314/SMRT.Link-FPAC23H003643-1A.pdf)
+
 
 ### 02. Trimming (fastplong)
 
