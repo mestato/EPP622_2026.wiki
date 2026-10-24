@@ -1,6 +1,6 @@
 ## Genome Assembly - October 27, 2026
 
-<img width="1182" height="260" alt="image" src="https://github.com/user-attachments/assets/14acb2bf-6a0b-4c20-8e38-cdf2d594f845" />
+<img width="1182" height="230" alt="image" src="https://github.com/user-attachments/assets/14acb2bf-6a0b-4c20-8e38-cdf2d594f845" />
 
 
 ***
