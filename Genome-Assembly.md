@@ -19,6 +19,27 @@
   * Source: https://www.forestryimages.org/browse/image/5334050
   * Source: https://www.forestryimages.org/browse/image/3035062
 
+* Project Set-Up
+```
+# Directory
+cd /lustre/isaac24/proj/UTK0505/$USER
+mkdir -p module3_genome_assembly
+cd /lustre/isaac24/proj/UTK0505/$USER/module3_genome_assembly
+```
+```
+# Directory Structure
+.
+├── analysis
+│   ├── 01_fastplong
+│   ├── 02_hifiasm
+│   ├── 03_assembly_qc
+│   └── 04_oatk
+└── raw_data
+    ├── 23ddas111_1327065_S3HiC_R1.fastq.gz
+    ├── 23ddas111_1327065_S3HiC_R2.fastq.gz
+    └── dd_as111_100X.fastq.gz
+```
+
 ***
 
 <details><summary> 0. Read QC </summary>
