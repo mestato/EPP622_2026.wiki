@@ -1,2 +1,2 @@
-# Genome Assembly - October 27, 2026
+## Genome Assembly - October 27, 2026
 
