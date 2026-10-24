@@ -1,7 +1,23 @@
 ## Genome Assembly - October 27, 2026
 
-<img width="1182" height="230" alt="image" src="https://github.com/user-attachments/assets/14acb2bf-6a0b-4c20-8e38-cdf2d594f845" />
+### Biological Background: 
+  * Organism: Dogwood Anthracnose (<i>Discula destructiva</i>)
+  * Host: Dogwoods (<i>Cornus</i> spp.)
+  * Lifestyle: Hemibiotrophic pathogen
+  * Genome size: 49 Mb
+  * Ploidy: Haploid
 
+***
+
+<img width="1060" height="200" alt="image" src="https://github.com/user-attachments/assets/14acb2bf-6a0b-4c20-8e38-cdf2d594f845" />
+
+<img width="350" height="350" alt="image" src="https://github.com/user-attachments/assets/0c19cf64-8815-4362-9214-f4d3ff32f40f" />
+<img width="350" height="350" alt="image" src="https://github.com/user-attachments/assets/121f0052-fe21-4d0e-a143-682109c0b58f" />
+<img width="350" height="350" alt="image" src="https://github.com/user-attachments/assets/6e75c424-8c27-4cd6-88fe-d3d3d22834b2" />
+
+  * Source: https://www.inaturalist.org/observations/45451935
+  * Source: https://www.forestryimages.org/browse/image/5334050
+  * Source: https://www.forestryimages.org/browse/image/3035062
 
 ***
 
@@ -122,6 +138,12 @@ fastplong \
         --html ${PREFIX}.fastplong-report.html
 
 bgzip $TRIMMED_FASTQ
+
+```
+
+05. Run multiqc!
+```
+multiqc .
 ```
 
 </p>
@@ -337,10 +359,27 @@ hifiasm \
 </p>
 </details>
 
+***
+
+<details><summary> 03. Assembly QC </summary>
+<p>
+
 ### 03. Assembly QC: 
 
 
+</p>
+</details>
+
+***
+
+<details><summary> 04. Assembly QC: BUSCO </summary>
+<p>
+
 ### 04. Assembly QC: BUSCO
+
+
+</p>
+</details>
 
 ***
 
