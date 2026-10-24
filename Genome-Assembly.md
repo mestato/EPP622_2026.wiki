@@ -4,10 +4,10 @@
 ### 01. Read QC
 #### Nanopore (ONT) and PacBio Instruments (HiFi) typically give really nice QC reports out-of-the-box. Let's take a peek at some.
 
-# ONT
+#### ONT
 
 
-# HiFi
+#### HiFi
 
 
 ### 02. Trimming (fastplong)
