@@ -505,7 +505,7 @@ These are useful rules of thumb for the `-c` parameter, which is minimum read co
 #SBATCH --job-name=oatk
 #SBATCH --nodes=1
 #SBATCH --ntasks=20
-#SBATCH --mem=60G
+#SBATCH --mem=100G
 #SBATCH -A ACF-UTK0032
 #SBATCH --partition=short
 #SBATCH --qos=short
@@ -516,25 +516,25 @@ These are useful rules of thumb for the `-c` parameter, which is minimum read co
 eval "$(conda shell.bash hook)"
 conda activate oatk
 
-# Define hifi input reads
-HIFI_READS=dd_as111_100X.trimmed.fastq.gz
+# HiFi reads
+HIFI_READS="dd_as111_100X.trimmed.fastq.gz"
 
-# Define prefix
-PREFIX=$(basename ${HIFI_READS%%_*})
+# Set output prefix: 'dd_as111_100X'
+PREFIX="${HIFI_READS%%.*}"
 
-# Download and define databases
-wget https://github.com/c-zhou/OatkDB/blob/main/v20230921/dikarya_mito.fam
-MITO_DB=dikarya_mito.fam
+# Specify your database
+MITO_DB="${PWD}/OatkDB/v20230921/dikarya_mito.fam"
 
 # Run oatk
 oatk \
-        -k 1001 \
-        -c 60 \
-        -t 20 \
-        --nhmmscan nhmmscan \
-        -m ${PWD}/$MITO_DB \
-        -o ${PREFIX}_oatk_default.asm \
-        $HIFI_READS
+    -k 1001 \
+    -c 60 \
+    -t 20 \
+    --nhmmscan nhmmscan \
+    -m "${MITO_DB}" \
+    -o "${PREFIX}_oatk_default" \
+    "$HIFI_READS"
+
 ```
 
 </p>
