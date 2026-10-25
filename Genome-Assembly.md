@@ -41,9 +41,13 @@ cd /lustre/isaac24/proj/UTK0505/$USER/module3_genome_assembly
     └── dd_as111_100X.fastq.gz
 ```
 
-* Installing the necessary `conda` environments.
+* Installing the necessary `conda` environments. Typically, I install nearly all of my software in separate environments, so feel free to do that if you like!
 ```
+# General tools used in this lab.
+conda create -n assembly fastp fastplong hifiasm oatk samtools gfatools bbmap
 
+# Environment for compleasm because it clashes with oatk.
+conda create -n compleasm compleasm
 ```
 
 ***
