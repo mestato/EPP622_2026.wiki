@@ -80,8 +80,8 @@ This module will last for 7 class periods. The grading will be as follows:
 * Lab - [[SVs impacting genes]]
 
 ### Class 20. Tuesday October 27th
-* Lecture
-* Lab
+* Lecture: [Slides](https://docs.google.com/presentation/d/1SVJyf98SWTGMpM1VBrB1UJrgn54NT4N_ZJE9lvQAJbg/edit?slide=id.h1674402cf896723d_1_580#slide=id.h1674402cf896723d_1_580)
+* Lab: [Genome Assembly](https://github.com/mestato/EPP622_2026/wiki/Genome-Assembly)
 
 ### Class 21. Thursday October 29th
 * Discussion
