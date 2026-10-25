@@ -382,7 +382,7 @@ hifiasm \
 
 ***
 
-<details><summary> 03. Assembly QC: BBMap & Compleasm </summary>
+<details><summary> 03. Assembly QC: (bbmap & compleasm) </summary>
 <p>
 
 ### 03. Assembly QC: BBMap & Compleasm
@@ -469,7 +469,7 @@ compleasm \
 
 ***
 
-<details><summary> 04. oatk: organelle assembly </summary>
+<details><summary> 04. Organelle Assembly (oatk) </summary>
 <p>
 
 1. Here, we'll link our trimmed HiFi reads back over.
