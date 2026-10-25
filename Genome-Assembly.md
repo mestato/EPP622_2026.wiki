@@ -537,6 +537,21 @@ oatk \
 
 ```
 
+4. Now, we can visually inspect our mitochondrial genome using the `Bandage` software, which you can download here: https://github.com/rrwick/Bandage
+
+To view in Bandage:
+  * Secure copy your GFA to your desktop
+  * Load bandage
+  * Load your GFA: File => Load Graph => Draw Graph 
+
+```
+# Insert your NetID below.
+scp '<YOUR_NETID>@dtn1.isaac.utk.edu:/lustre/isaac24/proj/UTK0505/<YOUR_NETID>/module3_genome_assembly/analysis/04_oatk/*mito.gfa' .
+```
+
+<img width="1300" height="800" alt="image" src="https://github.com/user-attachments/assets/02967ca9-4beb-4c74-b23e-672d20faa0ad" />
+
+
 </p>
 </details>
 
