@@ -26,8 +26,9 @@ cd /lustre/isaac24/proj/UTK0505/$USER
 mkdir -p module3_genome_assembly
 cd /lustre/isaac24/proj/UTK0505/$USER/module3_genome_assembly
 ```
+
+* Directory structure:
 ```
-# Directory Structure
 .
 ├── analysis
 │   ├── 01_fastplong
@@ -38,6 +39,11 @@ cd /lustre/isaac24/proj/UTK0505/$USER/module3_genome_assembly
     ├── 23ddas111_1327065_S3HiC_R1.fastq.gz
     ├── 23ddas111_1327065_S3HiC_R2.fastq.gz
     └── dd_as111_100X.fastq.gz
+```
+
+* Installing the necessary `conda` environments.
+```
+
 ```
 
 ***
@@ -477,7 +483,12 @@ compleasm \
 ln -s ../01_fastplong/*trimmed.fastq.gz .
 ```
 
-2. Now, we can assemble our mitochondrion! Plant plastids can also be assembled with oatk. Typically, you would expect your mitochondrial read depth to be approximately ~5-10x higher than your nuclear reads, while plastid reads would be expect to be ~50x-100x higher. 
+2. Next, let's make sure we have the Oatk databases.
+```
+git clone https://github.com/c-zhou/OatkDB.git
+```
+
+3. Now, we can assemble our mitochondrion! Plant plastids can also be assembled with oatk. Typically, you would expect your mitochondrial read depth to be approximately ~5-10x higher than your nuclear reads, while plastid reads would be expect to be ~50x-100x higher. 
 
 Here, we have 100x nuclear genome coverage, so we would expect ~500x-1000x mitochondrial read coverage. Using a different assembler (like Spades), you can expect similar read ratios in Illumina WGS reads. 
 
