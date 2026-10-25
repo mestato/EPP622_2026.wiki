@@ -444,18 +444,80 @@ done
 eval "$(conda shell.bash hook)"
 conda activate compleasm
 
-# Time to check our BUSCOs!
-for ASM in *fasta
-do
-        OUTDIR=$(basename $ASM | sed 's/.fasta/.COMPLEASM/')
+ASM="dd_as111_assembly.hic.p_ctg.fasta"
+LINEAGE="sordariomycetes_odb12"
+OUTDIR=$(basename $ASM | sed 's/.fasta/.COMPLEASM/')
 
-        compleasm \
-                run \
-                -a $ASM \
-                -o $OUTDIR \
-                -t 12 \
-                -l ascomycota
-done
+echo "$ASM"
+echo "$OUTDIR"
+echo "$LINEAGE"
+
+
+# Run compleasm -- make sure you have version 0.2.8
+compleasm --version
+
+compleasm \
+        run \
+        -a $ASM \
+        -o $OUTDIR \
+        -t 12 \
+        -l $LINEAGE
+```
+
+</p>
+</details>
+
+***
+
+<details><summary> 04. oatk: organelle assembly </summary>
+<p>
+
+1. Here, we'll link our trimmed HiFi reads back over.
+```
+ln -s ../01_fastplong/*trimmed.fastq.gz .
+```
+
+2. Now, we can assemble our mitochondrion! Plant plastids can also be assembled with oatk. Typically, you would expect your mitochondrial read depth to be approximately ~5-10x higher than your nuclear reads, while plastid reads would be expect to be ~50x-100x higher. 
+
+Here, we have 100x nuclear genome coverage, so we would expect ~500x-1000x mitochondrial read coverage. Using a different assembler (like Spades), you can expect similar read ratios in Illumina WGS reads. 
+
+These are useful rules of thumb for the `-c` parameter, which is minimum read coverage of a unitig to be considered a candidate for organelle assembly. However, it's best to be conservative and underestimate.
+
+```
+#!/bin/bash
+#SBATCH --job-name=oatk
+#SBATCH --nodes=1
+#SBATCH --ntasks=20
+#SBATCH --mem=60G
+#SBATCH -A ACF-UTK0032
+#SBATCH --partition=short
+#SBATCH --qos=short
+#SBATCH --time=3:00:00
+#SBATCH -o outfiles/%x_%A.out
+#SBATCH -e outfiles/%x_%A.err
+
+eval "$(conda shell.bash hook)"
+conda activate oatk
+
+# Define hifi input reads
+HIFI_READS=dd_as111_100X.trimmed.fastq.gz
+
+# Define prefix
+PREFIX=$(basename ${HIFI_READS%%_*})
+
+# Download and define databases
+wget https://github.com/c-zhou/OatkDB/blob/main/v20230921/dikarya_mito.fam
+MITO_DB=dikarya_mito.fam
+
+# Run oatk
+oatk \
+        -k 1001 \
+        -c 60 \
+        -t 20 \
+        --nhmmscan nhmmscan \
+        -m ${PWD}/$MITO_DB \
+        -o ${PREFIX}_oatk_default.asm \
+        $HIFI_READS
 ```
 
 </p>
