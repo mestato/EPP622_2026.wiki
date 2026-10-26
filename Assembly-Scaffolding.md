@@ -25,10 +25,13 @@ conda create -n scaffolding bwa-mem2 pairtools yahs samtools juicer=1.9.9
 <details><summary> Mapping Hi-C: Pairtools </summary>
 <p>
 
-From the Pairtools docs:
+### From the Pairtools docs:
 
 <img width="895" height="322" alt="image" src="https://github.com/user-attachments/assets/f3b7b51f-44b3-4058-93ec-140e6566d5fa" />
 
+***
+
+### Mapping Hi-C: Pairtools
 
 1. Once we have our draft assembly put together, we can align our Hi-C data and get started on some 3D genomics! First, we link our draft assembly and trimmed Hi-C reads over.
 ```
@@ -137,6 +140,8 @@ pairtools dedup \
 
 <details><summary> Scaffolding: YaHS & Juicebox </summary>
 <p>
+
+### Scaffolding: YaHS & Juicebox
 
 1. Link your files over!
 ```
