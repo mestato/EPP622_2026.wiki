@@ -18,7 +18,7 @@
 conda create -n scaffolding bwa-mem2 pairtools yahs samtools juicer=1.9
 ```
 
-* Download the Juicebox GUI: [[text](url)](https://github.com/aidenlab/Juicebox/wiki/Download)
+* Download the Juicebox GUI: https://github.com/aidenlab/Juicebox/wiki/Download
 
 ***
 
