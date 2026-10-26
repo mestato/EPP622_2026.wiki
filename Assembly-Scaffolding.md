@@ -28,7 +28,7 @@ conda create -n scaffolding bwa-mem2 pairtools yahs samtools juicer=1.9.9
 <details><summary> Mapping Hi-C: Pairtools </summary>
 <p>
 
-From the pairtools docs:
+From the Pairtools docs:
 
 <img width="895" height="322" alt="image" src="https://github.com/user-attachments/assets/f3b7b51f-44b3-4058-93ec-140e6566d5fa" />
 
@@ -138,7 +138,7 @@ pairtools dedup \
 
 ***
 
-<details><summary> Scaffolding: YaHS </summary>
+<details><summary> Scaffolding: YaHS & Juicebox </summary>
 <p>
 
 1. Link your files over!
@@ -339,7 +339,13 @@ echo "Plot saved to ${OUTDIR}/${OUTFILE}.tsv"
 ```
 
 6. Now, let's secure copy our contact maps and TIDK plots to our local computer and load the contact maps in Juicebox Assembly Toolkit.
+```
+mkdir JBAT
+cd JBAT
+scp '<YOUR_NETID>@dtn1.isaac.utk.edu:/lustre/isaac24/proj/UTK0505/$USER/module3_genome_assembly/analysis/*yahs*/*JBAT*' .
+scp -r '<YOUR_NETID>@dtn1.isaac.utk.edu:/lustre/isaac24/proj/UTK0505/$USER/module3_genome_assembly/analysis/*yahs*/*TIDK*' .
 
+```
 
 
 
