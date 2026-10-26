@@ -15,6 +15,7 @@
 <p>
 
 From the pairtools docs:
+
 <img width="895" height="322" alt="image" src="https://github.com/user-attachments/assets/f3b7b51f-44b3-4058-93ec-140e6566d5fa" />
 
 
@@ -40,7 +41,7 @@ cut -f1,2 ${REF}.fai > $CHROM_SIZES
 
 3. Hi-C reads are--by nature--chimaeric due to their proximity ligations. Thus, we cannot simply map the reads like normal Illumina data.
 
-We have to handle
+Pairtools has extensive documentation on the theory behind their algorithms that is slightly too advanced to dig into here.
 
 ```
 #!/bin/bash
