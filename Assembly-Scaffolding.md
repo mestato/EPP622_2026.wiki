@@ -18,6 +18,7 @@
 conda create -n scaffolding bwa-mem2 pairtools yahs samtools juicer=1.9
 ```
 
+* Download the Juicebox GUI: [[text](url)](https://github.com/aidenlab/Juicebox/wiki/Download)
 
 ***
 
@@ -199,7 +200,12 @@ for AGP in *_final.agp; do
 done
 ```
 
-4. Now, let's create our Hi-C contact maps, so we can get to the most laborious part of genome assembly: manual scaffolding. 
+4. Download juicertools. We'll need this to process our Hi-C maps in a way that is compatible with the Juicebox GUI.
+```
+wget https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools.1.9.9_jcuda.0.8.jar
+```
+
+5. Now, let's create our Hi-C contact maps, so we can get to the most laborious part of genome assembly: manual scaffolding. 
 ```
 #SBATCH --job-name=yahs_hic-maps
 #SBATCH --nodes=1
@@ -210,7 +216,6 @@ done
 #SBATCH --partition=short
 #SBATCH --qos=short
 #SBATCH --time=3:00:00
-#SBATCH --array=0
 
 # Go to your software directory, and then download *this* version of juicer tools. As of writing this, the 2.0 **DO NOT** work.
 # cd /lustre/isaac24/scratch/zsmith10/software/
@@ -227,8 +232,7 @@ path2juicer=("/lustre/isaac24/scratch/zsmith10/software/")
 directory=$($pwd)
 path2drafts=(".")
 # Draft genome & index
-files=($(ls -1 $path2drafts/*_final.fa))
-contigs_ref=${files[SLURM_ARRAY_TASK_ID]}
+contigs_ref=($(ls -1 $path2drafts/*_final.fa))
 contigs_fai=$(basename $contigs_ref | sed 's/.MQ0.NCE_scaffolds_final.fa/.fasta.fai/')
 # Define variables
 base=($(basename "$contigs_ref" | sed 's/.fa//'))
@@ -330,6 +334,10 @@ tidk plot \
 echo "Plot saved to ${OUTDIR}/${OUTFILE}.tsv"
 
 ```
+
+6. Now, let's secure copy our contact maps and TIDK plots to our local computer and load the contact maps in Juicebox Assembly Toolkit.
+
+
 
 
 </p>
