@@ -82,6 +82,11 @@ This module will last for 7 class periods. The grading will be as follows:
 ### Class 20. Tuesday October 27th
 * Lecture: [Slides](https://docs.google.com/presentation/d/1SVJyf98SWTGMpM1VBrB1UJrgn54NT4N_ZJE9lvQAJbg/edit?slide=id.h1674402cf896723d_1_580#slide=id.h1674402cf896723d_1_580)
 * Lab: [Genome Assembly](https://github.com/mestato/EPP622_2026/wiki/Genome-Assembly)
+* Homework Readings: Pick 1 to help inform your introduction to manual scaffolding on Thursday. We won't do a group discussion this week, but you'll have a fun mini-assignment to turn based on small-group discussions.
+  * Plants: 
+  * Fungi: 
+  * Vertebrates: 
+  * Prokaryotes: 
 
 ### Class 21. Thursday October 29th
 * Discussion
