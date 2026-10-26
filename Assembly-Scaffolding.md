@@ -15,7 +15,7 @@
 
 * Conda Environments:
 ```
-conda create -n scaffolding bwa-mem2 pairtools yahs samtools juicer
+conda create -n scaffolding bwa-mem2 pairtools yahs samtools juicer=1.9
 ```
 
 
@@ -189,6 +189,147 @@ yahs \
   * `--file-type: pa5` specifies the .pairs format.
   * `--telo-motif AAACCCT` specifies the typical motif for plant telomeres. These differ across taxa, but the canonical motifs are broadly conserved to Kingdom/Phylum level.
   * `--no-contig-ec` prevents YaHS from breaking contigs assembled by hifiasm. I always start here because assemblers are more generally more trustworthy than scaffolders. If I see minor phasing issues, I will manually break contigs/scaffolds. If there are extensive phasing issues, I will try allowing YaHS to break contigs. 
+
+3. I highly recommend checking assembly gaps before and after scaffolding. `--no-contig-ec` reduces most of the gaps introduced during scaffolding, but it's always worth checking. 
+
+```
+for AGP in *_final.agp; do
+        GAPS=$(echo $AGP | sed 's/.agp/.gaps/')
+        awk 'BEGIN {OFS="\t"} $5 == "N" || $5 == "U" {gap_length = $3 - $2 + 1; print $1, $2, $3, gap_length, $6, $7}' $AGP > $GAPS
+done
+```
+
+4. Now, let's create our Hi-C contact maps, so we can get to the most laborious part of genome assembly: manual scaffolding. 
+```
+#SBATCH --job-name=yahs_hic-maps
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=20
+#SBATCH --mem=50G
+#SBATCH -A ACF-UTK0032
+#SBATCH --partition=short
+#SBATCH --qos=short
+#SBATCH --time=3:00:00
+#SBATCH --array=0
+
+# Go to your software directory, and then download *this* version of juicer tools. As of writing this, the 2.0 **DO NOT** work.
+# cd /lustre/isaac24/scratch/zsmith10/software/
+# wget https://s3.amazonaws.com/hicfiles.tc4ga.com/public/juicer/juicer_tools.1.9.9_jcuda.0.8.jar
+
+# Load Samtools
+eval "$(conda shell.bash hook)"
+conda activate yahs
+
+#-----------------------------------------------------------------------------------------------
+# Specify files and paths here
+#-----------------------------------------------------------------------------------------------
+path2juicer=("/lustre/isaac24/scratch/zsmith10/software/")
+directory=$($pwd)
+path2drafts=(".")
+# Draft genome & index
+files=($(ls -1 $path2drafts/*_final.fa))
+contigs_ref=${files[SLURM_ARRAY_TASK_ID]}
+contigs_fai=$(basename $contigs_ref | sed 's/.MQ0.NCE_scaffolds_final.fa/.fasta.fai/')
+# Define variables
+base=($(basename "$contigs_ref" | sed 's/.fa//'))
+outfile=($(basename "$contigs_ref" | sed 's/.fa/.out_JBAT/'))
+hic2contigs_bin=($(basename "$contigs_ref" | sed 's/_scaffolds_final.fa/.bin/'))
+scaffolds_final_agp=($(basename "$contigs_ref" | sed 's/.fa/.agp/'))
+
+#-----------------------------------------------------------------------------------------------
+# Index scaffolded reference
+#-----------------------------------------------------------------------------------------------
+if [ -e $contigs_fai ]
+then
+        echo "Found draft genome index. Skipping samtools indexing."
+else
+        samtools faidx $contigs_ref
+fi
+
+#-----------------------------------------------------------------------------------------------
+# Print sanity check
+#-----------------------------------------------------------------------------------------------
+echo "Using the following files..."
+echo "$contigs_ref"
+echo "$contigs_fai"
+echo "$hic2contigs_bin"
+echo "$scaffolds_final_agp"
+echo "Outputting file: $outfile"
+
+#-----------------------------------------------------------------------------------------------
+# Step 1 - Create files for juicer post
+#-----------------------------------------------------------------------------------------------
+juicer pre \
+        -a \
+        -o $outfile \
+        $hic2contigs_bin \
+        $scaffolds_final_agp \
+        $contigs_fai \
+        >juicer_pre.log 2>&1
+
+#-----------------------------------------------------------------------------------------------
+# Step 2 - Create juicebox Hi-C map files for manual creation
+#-----------------------------------------------------------------------------------------------
+(java -jar -Xmx32G $path2juicer/juicer_tools.1.9.9_jcuda.0.8.jar pre \
+        -r 1000,2500,5000,10000,25000,100000,250000,500000,1000000,2500000,5000000 \
+        ${outfile}.txt \
+        ${outfile}.hic.part \
+        <(cat juicer_pre.log | grep PRE_C_SIZE | awk '{print $2" "$3}')) \
+        && (mv ${outfile}.hic.part ${outfile}.hic)
+
+
+```
+
+5. Finally, let's generate some telomere plots, so we can use them to help guide our assembly efforts. Telomeres are highly repetitive and are often flanked by subtelomeric satellites, rDNA arrays, and other large tandem repeats. Thus, they are often low in contacts and can be difficult to place.
+
+We won't worry too much about this today as this is just practice.
+```
+#!/bin/bash
+#SBATCH --job-name=tidk
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=2
+#SBATCH --mem=25G
+#SBATCH -A ACF-UTK0032
+#SBATCH --partition=short
+#SBATCH --qos=short
+#SBATCH --time=1:00:00
+#SBATCH -o outfiles/%x_%A_%a.out
+#SBATCH -e outfiles/%x_%A_%a.err
+
+eval "$(conda shell.bash hook)"
+conda activate tidk
+
+FASTA=($(ls -1 *_final.fa))
+#OUTDIR=$(basename $FASTA | sed 's/.FINAL.fa/.TIDK.OUT/')
+#OUTFILE=$(basename $FASTA | sed 's/.FINAL.fa//')
+OUTDIR=$(basename $FASTA | sed 's/_final.fa/.TIDK.OUT/')
+OUTFILE=$(basename $FASTA | sed 's/_final.fa//')
+
+# Identifying telomeres using the Darwin Tree of Life tool.
+
+# Search for plant telomeres across 10kb windows.
+
+echo "Finding telomeres in ${FASTA}..."
+tidk search \
+        --window 10000 \
+        --string CCCTAAA \
+        --output $OUTFILE.CCCTAAA \
+        --dir $OUTDIR.CCCTAAA \
+        $FASTA
+echo "Telomere report saved to ${OUTDIR}/${OUTFILE}.tsv"
+
+
+# Plot telomeres
+echo "Plotting telomeres..."
+
+tidk plot \
+        --tsv ${OUTDIR}.CCCTAAA/${OUTFILE}.CCCTAAA_telomeric_repeat_windows.tsv \
+        --output ${OUTDIR}.CCCTAAA/${OUTFILE}.CCCTAAA
+
+echo "Plot saved to ${OUTDIR}/${OUTFILE}.tsv"
+
+```
 
 
 </p>
