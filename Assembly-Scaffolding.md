@@ -20,10 +20,6 @@ conda create -n scaffolding bwa-mem2 pairtools yahs samtools juicer=1.9.9
 
 * Download the Juicebox GUI: https://github.com/aidenlab/Juicebox/wiki/Download
 
-
-<img width="300 height="300" alt="image" src="https://github.com/user-attachments/assets/e1167ec9-ec93-4ea5-a24f-37622ad70026" />
-
-
 ***
 
 <details><summary> Mapping Hi-C: Pairtools </summary>
