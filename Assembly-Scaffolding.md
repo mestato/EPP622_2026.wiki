@@ -360,6 +360,16 @@ scp -r '<YOUR_NETID>@dtn1.isaac.utk.edu:/lustre/isaac24/proj/UTK0505/$USER/modul
 
 ### 3. Manual Scaffolding: Juicebox
 
+1. First, feel free to take a look at your Discula assembly in Juicebox! However, since it's a haploid organism, they assemble comparatively easily. 
+
+Diploids (and polyploids) are a little more tricky, so we'll work together on manually scaffolding a different genome, so we can visualize and examine interhaplotype diversity, structural variation, and some common assembly errors.
+
+In Juicebox, here's how we load our files:
+1. Select: File => Open...
+2. Navigate to your `JBAT` directory and upload your `.hic` file. This is your map.
+3. Next, select: Assembly => Import Map Assembly.
+4. Navigate to your `JBAT` directory and upload your `.assembly` file. This puts your map in order.
+5. If you have a `.review.assembly` from where you saved your work previously, you MUST upload the `.hic` and `.assembly` files FIRST. Then, you can upload your modified assembly via: Assembly => Import Modified Assembly. 
 
 </p>
 </details>
