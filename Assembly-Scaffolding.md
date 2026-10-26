@@ -11,6 +11,16 @@
 
 ***
 
+### Set up:
+
+* Conda Environments:
+```
+conda create -n scaffolding bwa-mem2 pairtools yahs samtools juicer
+```
+
+
+***
+
 <details><summary> Mapping Hi-C: Pairtools </summary>
 <p>
 
@@ -129,7 +139,14 @@ pairtools dedup \
 
 1. Link your files over!
 ```
+# Link pairs
+ln -s ../08_pairtools/*.dedup.pairs.gz .
 
+# Link draft assemblies
+ln -s ../08_*/*diploid*fasta .
+
+# Link draft assembly indexes
+ln -s ../08_pairtools/*diploid*fasta.fai .
 ```
 
 2. Yaaaaas, time to run Yet Another Hi-C Scaffolding tool (YaHS). 
