@@ -14,13 +14,34 @@
 <details><summary> Mapping Hi-C: Pairtools </summary>
 <p>
 
+From the pairtools docs:
+<img width="895" height="322" alt="image" src="https://github.com/user-attachments/assets/f3b7b51f-44b3-4058-93ec-140e6566d5fa" />
+
+
 1. Once we have our draft assembly put together, we can align our Hi-C data and get started on some 3D genomics! First, we link our draft assembly and trimmed Hi-C reads over.
 ```
 ln -s ../02_hifiasm/*p_ctg.fasta .
 ln -s ../02_hifiasm/*R?.fastq.gz .
 ```
 
-2. Hi-C reads are--by nature--chimaeric due to their proximity ligations. Thus, we cannot simply map the reads like normal Illumina data.
+2. To run pairtools, it requires a chromosome sizes file, which is basically a partial samtools index. Let's index our reference and generate the chrom_size file.
+```
+# Define draft reference assembly
+REF=*fasta
+
+# Index
+samtools faidx $REF
+bwa-mem2 index $REF
+
+# Create chromosome sizes
+cut -f1,2 ${REF}.fai > $CHROM_SIZES
+
+```
+
+3. Hi-C reads are--by nature--chimaeric due to their proximity ligations. Thus, we cannot simply map the reads like normal Illumina data.
+
+We have to handle
+
 ```
 #!/bin/bash
 #SBATCH --job-name=pairtools
