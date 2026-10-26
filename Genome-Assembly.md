@@ -489,7 +489,7 @@ compleasm \
 ln -s ../01_fastplong/*trimmed.fastq.gz .
 ```
 
-2. Next, let's make sure we have the Oatk databases.
+2. Next, let's make sure we have the Oatk databases. These have taxonomically relevant mitochondrial sequences to help bait for mitochondrial reads from our sample.
 ```
 git clone https://github.com/c-zhou/OatkDB.git
 ```
@@ -549,7 +549,9 @@ To view in Bandage:
 scp '<YOUR_NETID>@dtn1.isaac.utk.edu:/lustre/isaac24/proj/UTK0505/<YOUR_NETID>/module3_genome_assembly/analysis/04_oatk/*mito.gfa' .
 ```
 
-<img width="1300" height="800" alt="image" src="https://github.com/user-attachments/assets/02967ca9-4beb-4c74-b23e-672d20faa0ad" />
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/02967ca9-4beb-4c74-b23e-672d20faa0ad" />
+
+5. Once you're confident that your organelle is assembled correctly, we would typically remove those sequences from the reference genome and store it separately. This usually requires a bit of python coding, so we'll skip it for today.
 
 
 </p>
