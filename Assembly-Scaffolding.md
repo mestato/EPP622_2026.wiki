@@ -123,3 +123,58 @@ pairtools dedup \
 </details>
 
 ***
+
+<details><summary> Scaffolding: YaHS </summary>
+<p>
+
+1. Link your files over!
+```
+
+```
+
+2. Yaaaaas, time to run Yet Another Hi-C Scaffolding tool (YaHS). 
+```
+#!/bin/bash
+#SBATCH --job-name=yahs
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=5
+#SBATCH --mem=100G
+#SBATCH -A ACF-UTK0032
+#SBATCH --partition=short
+#SBATCH --qos=short
+#SBATCH --time=3:00:00
+#SBATCH -o outfiles/%x_%A_%a.out
+#SBATCH -e outfiles/%x_%A_%a.err
+
+# Load environment
+eval "$(conda shell.bash hook)"
+conda activate yahs
+
+# Make outdir because there are many outfiles from YaHS
+OUTDIR=($pwd)
+
+# Specify files
+DRAFT_ASM_DIPLOID=$(ls -1 *diploid*.fasta)
+DEDUP_PAIRS_DIPLOID=$(ls -1 *diploid*.dedup.pairs.gz)
+SCAFFOLDED_DRAFT_DIPLOID=$(echo "$DRAFT_ASM_DIPLOID" | sed 's/.fasta/.MQ0.NCE/')
+
+# Contig assembly
+yahs \
+        $DRAFT_ASM_DIPLOID \
+        $DEDUP_PAIRS_DIPLOID \
+        --file-type pa5 \
+        --telo-motif AAACCCT \
+        --no-contig-ec \
+        -o $SCAFFOLDED_DRAFT_DIPLOID
+```
+
+  * `--file-type: pa5` specifies the .pairs format.
+  * `--telo-motif AAACCCT` specifies the typical motif for plant telomeres. These differ across taxa, but the canonical motifs are broadly conserved to Kingdom/Phylum level.
+  * `--no-contig-ec` prevents YaHS from breaking contigs assembled by hifiasm. I always start here because assemblers are more generally more trustworthy than scaffolders. If I see minor phasing issues, I will manually break contigs/scaffolds. If there are extensive phasing issues, I will try allowing YaHS to break contigs. 
+
+
+</p>
+</details>
+
+***
