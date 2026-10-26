@@ -369,11 +369,11 @@ Diploids (and polyploids) are a little more tricky, so we'll work together on ma
   * Assembly: TBD
 
 3. In Juicebox, here's how we load our files:
-  1. Select: File => Open...
-  2. Navigate to your `JBAT` directory and upload your `.hic` file. This is your map.
-  3. Next, select: Assembly => Import Map Assembly.
-  4. Navigate to your `JBAT` directory and upload your `.assembly` file. This puts your map in order.
-  5. If you have a `.review.assembly` from where you saved your work previously, you MUST upload the `.hic` and `.assembly` files FIRST. Then, you can upload your modified assembly via: Assembly => Import Modified Assembly. 
+  * 1. Select: File => Open...
+  * 2. Navigate to your `JBAT` directory and upload your `.hic` file. This is your map.
+  * 3. Next, select: Assembly => Import Map Assembly.
+  * 4. Navigate to your `JBAT` directory and upload your `.assembly` file. This puts your map in order.
+  * 5. If you have a `.review.assembly` from where you saved your work previously, you MUST upload the `.hic` and `.assembly` files FIRST. Then, you can upload your modified assembly via: Assembly => Import Modified Assembly. 
 
 </p>
 </details>
