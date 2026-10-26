@@ -22,10 +22,12 @@ conda create -n scaffolding bwa-mem2 pairtools yahs samtools juicer=1.9.9
 
 ***
 
-<details><summary> Mapping Hi-C: Pairtools </summary>
+<details><summary> 1. Mapping Hi-C: Pairtools </summary>
 <p>
 
-### From the Pairtools docs:
+### 1. Mapping Hi-C: Pairtools
+
+#### From the Pairtools docs:
 
 <img width="895" height="322" alt="image" src="https://github.com/user-attachments/assets/f3b7b51f-44b3-4058-93ec-140e6566d5fa" />
 
@@ -138,10 +140,10 @@ pairtools dedup \
 
 ***
 
-<details><summary> Scaffolding: YaHS & Juicebox </summary>
+<details><summary> 2. Scaffolding: YaHS & Hi-C Contact Maps </summary>
 <p>
 
-### Scaffolding: YaHS & Juicebox
+### 2. Scaffolding: YaHS & Hi-C Contact Maps
 
 1. Link your files over!
 ```
@@ -346,9 +348,17 @@ mkdir JBAT
 cd JBAT
 scp '<YOUR_NETID>@dtn1.isaac.utk.edu:/lustre/isaac24/proj/UTK0505/$USER/module3_genome_assembly/analysis/*yahs*/*JBAT*' .
 scp -r '<YOUR_NETID>@dtn1.isaac.utk.edu:/lustre/isaac24/proj/UTK0505/$USER/module3_genome_assembly/analysis/*yahs*/*TIDK*' .
-
 ```
 
+</p>
+</details>
+
+***
+
+<details><summary> 3. Manual Scaffolding: Juicebox </summary>
+<p>
+
+### 3. Manual Scaffolding: Juicebox
 
 
 </p>
