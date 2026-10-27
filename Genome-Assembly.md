@@ -29,6 +29,11 @@ mkdir -p module3_genome_assembly
 cd /lustre/isaac24/proj/UTK0505/$USER/module3_genome_assembly
 ```
 
+* Raw Data Directory:
+```
+/lustre/isaac24/proj/UTK0505/module3_genome_assembly_data
+```
+
 * Directory structure:
 ```
 .
