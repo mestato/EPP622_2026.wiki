@@ -228,8 +228,8 @@ hifiasm \
         --hg-size 49m  \
         --n-hap 1 \
         --n-weight 10 \
-        --f-perturb 100000 \
-        --n-perturb 0.25 \
+        --f-perturb 0.25 \
+        --n-perturb 100000 \
         --h1 $HIC_R1 \
         --h2 $HIC_R2 \
         $HIFI_READS \
