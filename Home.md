@@ -83,10 +83,11 @@ This module will last for 7 class periods. The grading will be as follows:
 * Lecture: [Slides](https://docs.google.com/presentation/d/1SVJyf98SWTGMpM1VBrB1UJrgn54NT4N_ZJE9lvQAJbg/edit?slide=id.h1674402cf896723d_1_580#slide=id.h1674402cf896723d_1_580)
 * Lab: [Genome Assembly](https://github.com/mestato/EPP622_2026/wiki/Genome-Assembly)
 * Homework Readings: Pick 1 to help inform your introduction to manual scaffolding on Thursday. We won't do a group discussion this week, but you'll have a fun mini-assignment to turn based on small-group discussions on 3D genomics.
-  * Plants: 
-  * Fungi: 
-  * Vertebrates: 
-  * Prokaryotes: 
+  * Plants (easy read): [Deciphering the 3D structures of plant genomes: building blocks of hierarchically organized chromatin domains](https://academic.oup.com/jxb/article/77/1/134/8138202)
+  * Fungi (tough read): [Folding Features and Dynamics of 3D Genome Architecture in Plant Fungal Pathogens](https://journals.asm.org/doi/10.1128/spectrum.02608-22)
+  * Vertebrates (tough read): [Reconstruct high-resolution 3D genome structures for diverse cell-types using FLAMINGO
+](https://www.nature.com/articles/s41467-022-30270-2) 
+  * Prokaryotes (intermediate-level read): [Transcription of Bacterial Chromatin](https://www.sciencedirect.com/science/article/pii/S0022283619303250?casa_token=c5rrETeGKssAAAAA:Ni-eNMu1X2EnSJZ1Ls-LnEUD3yNvNCl4cKzChq_cOeiOjUJeAg6dt33K3q6CyF06LMSCfzsaXg) 
 
 ### Class 21. Thursday October 29th
 * Discussion
