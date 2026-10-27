@@ -94,7 +94,7 @@ ln -s ../../raw_data/dd_as111_100X.fastq.gz .
 #SBATCH --nodes=1
 #SBATCH --ntasks=16
 #SBATCH --mem=32G
-#SBATCH -A ACF-UTK0032
+#SBATCH -A ACF-UTK0011
 #SBATCH --partition=short
 #SBATCH --qos=short
 #SBATCH -o outfiles/%x_%A_%a.out
@@ -142,7 +142,7 @@ fastp -i ${READ_1} -o ${TRIMMED_READ_1} \
 #SBATCH --nodes=1
 #SBATCH --ntasks=16
 #SBATCH --mem=60G
-#SBATCH -A ACF-UTK0032
+#SBATCH -A ACF-UTK0011
 #SBATCH --partition=short
 #SBATCH --qos=short
 #SBATCH --time=3:00:00
@@ -201,7 +201,7 @@ ln -s ../01_fastplong/*trimmed*fastq.gz .
 #SBATCH --nodes=1
 #SBATCH --ntasks=40
 #SBATCH --mem=120G
-#SBATCH -A ACF-UTK0032
+#SBATCH -A ACF-UTK0011
 #SBATCH --partition=short
 #SBATCH --qos=short
 #SBATCH --time=3:00:00
@@ -416,7 +416,7 @@ ln -s ../02_hifiasm/*
 #SBATCH --nodes=1
 #SBATCH --ntasks=2
 #SBATCH --mem=8G
-#SBATCH -A ACF-UTK0032
+#SBATCH -A ACF-UTK0011
 #SBATCH --partition=short
 #SBATCH --qos=short
 #SBATCH --time=00:30:00
@@ -446,7 +446,7 @@ done
 #SBATCH --nodes=1
 #SBATCH --ntasks=12
 #SBATCH --mem=50G
-#SBATCH -A ACF-UTK0032
+#SBATCH -A ACF-UTK0011
 #SBATCH --partition=short
 #SBATCH --qos=short
 #SBATCH --time=3:00:00
@@ -506,7 +506,7 @@ These are useful rules of thumb for the `-c` parameter, which is minimum read co
 #SBATCH --nodes=1
 #SBATCH --ntasks=20
 #SBATCH --mem=100G
-#SBATCH -A ACF-UTK0032
+#SBATCH -A ACF-UTK0011
 #SBATCH --partition=short
 #SBATCH --qos=short
 #SBATCH --time=3:00:00
