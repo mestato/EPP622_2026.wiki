@@ -82,7 +82,7 @@ This module will last for 7 class periods. The grading will be as follows:
 ### Class 20. Tuesday October 27th
 * Lecture: [Slides](https://docs.google.com/presentation/d/1SVJyf98SWTGMpM1VBrB1UJrgn54NT4N_ZJE9lvQAJbg/edit?slide=id.h1674402cf896723d_1_580#slide=id.h1674402cf896723d_1_580)
 * Lab: [Genome Assembly](https://github.com/mestato/EPP622_2026/wiki/Genome-Assembly)
-* Homework Readings: Pick 1 to help inform your introduction to manual scaffolding on Thursday. We won't do a group discussion this week, but you'll have a fun mini-assignment to turn based on small-group discussions on 3D genomics.
+* Homework Readings: Pick 1 to help inform your introduction to manual scaffolding on Thursday. We won't do a group discussion this week, but you'll have a fun mini-assignment to turn based on small-group discussions on 3D genomics. **Note: Some of these papers are pretty tough, but very cool. Do NOT get caught up feeling like you need to understand everything. These papers are meant to demonstrate the field of 3D genomics. Just focus on some of the key takeaways, and feel free to use AI to help you summarize and digest your paper.**
   * Plants (easy read): [Deciphering the 3D structures of plant genomes: building blocks of hierarchically organized chromatin domains](https://academic.oup.com/jxb/article/77/1/134/8138202)
   * Fungi (tough read): [Folding Features and Dynamics of 3D Genome Architecture in Plant Fungal Pathogens](https://journals.asm.org/doi/10.1128/spectrum.02608-22)
   * Vertebrates (tough read): [Reconstruct high-resolution 3D genome structures for diverse cell-types using FLAMINGO
