@@ -240,8 +240,8 @@ hifiasm \
 # --hg-size 49m  : genome size (usually not necessary)
 # --n-hap 1 : number of haplotypes
 # --n-weight 10 : Number of rounds of Hi-C reweighting (helps with phasing)
-# --f-perturb 100000 : Number of rounds to "flip" when checking for misjoins
-# --n-perturb 0.25 : Percent of the genome to "flip" when checking for misjoin during each perturbation
+# --f-perturb 0.25 : Percent of the genome to "flip" when checking for misjoin during each perturbation
+# --n-perturb 100000 : Number of rounds to "flip" when checking for misjoins
 # --h1 $hic_r1 : Hi-C read 1
 # --h2 $hic_r2 : Hi-C read 2
 ```
