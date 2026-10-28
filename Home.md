@@ -94,11 +94,10 @@ This module will last for 7 class periods. The grading will be as follows:
 * Slides:
 * Lab: [Genome Scaffolding](https://github.com/mestato/EPP622_2026/wiki/Assembly-Scaffolding)
 * Discussion: Form small groups of 2-3 people. The paper you read is irrelevant. You will work together to explore scaffolding a diploid genome.
-  * For discussion credit: Submit the following on the canvas assignment labeled "Scaffolding & 3D Genomics Discussion". Answer the following questions briefly (1-2 sentence maximum per question).
+  * For discussion credit: Email Meg and I (mstaton1@utk.edu & zsmith10@vols.utk.edu) brief answers the following questions (1-2 sentence maximum per question). Feel free to answer questions solo or jointly with your group, just make sure to CC & list your other group members if you choose to submit as a group.
     1. Upload a screenshot of a structural variant in your Hi-C contact maps.
-    2. Tell me what kind of structural variant it is. How do you know?
+    2. Tell me what kind of structural variant it is. How do you know? 
     3. Tell me one thing you learned (or thought was cool) from your paper.
-
 
 ### NO CLASS. Tuesday November 3rd
 * Go vote!
