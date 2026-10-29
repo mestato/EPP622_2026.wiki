@@ -369,8 +369,7 @@ scp -r '<YOUR_NETID>@dtn1.isaac.utk.edu:/lustre/isaac24/proj/UTK0505/$USER/modul
 Diploids (and polyploids) are a little more tricky, so we'll work together on manually scaffolding a different genome, so we can visualize and examine interhaplotype diversity, structural variation, and some common assembly errors.
 
 2. Here's a set of pre-made diploid Hi-C contact map files to load in JBAT. 
-  * Hi-C Map: TBD
-  * Assembly: TBD
+  * Files: [Drive Link](https://drive.google.com/file/d/1lrvxQvoTqzGYdxdzv4a0X_ROooe79_HR/view?usp=drive_link)
 
 3. In Juicebox, here's how we load our files:
   * 1. Select: File => Open...
