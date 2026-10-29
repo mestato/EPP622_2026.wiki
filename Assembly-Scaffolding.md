@@ -19,6 +19,10 @@ conda create -n scaffolding bwa-mem2 pairtools yahs samtools juicer=1.9.9
 ```
 
 * Download the Juicebox GUI: https://github.com/aidenlab/Juicebox/wiki/Download
+* Diploid Hi-C Contact Map for Lab: [Drive Link](https://drive.google.com/file/d/1lrvxQvoTqzGYdxdzv4a0X_ROooe79_HR/view?usp=drive_link)
+  * This ZIP file includes:
+    1) a Hi-C contact map file
+    2) an assembly file to specify where contigs/scaffolds are
 
 ***
 
