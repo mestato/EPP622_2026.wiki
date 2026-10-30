@@ -7,6 +7,24 @@ Next up, we'll be looking at predicting functional elements of the genome!
 
 ***
 
+### Project Set-Up
+```
+mkdir -p module3_genome_annotations module3_genome_annotations/analysis module3_genome_annotations/analysis/01_helixer
+```
+
+```
+# Directory
+/lustre/isaac24/proj/UTK0505/zsmith10/module3_genome_annotations
+
+# Tree Structure
+.
+└── analysis
+    └── 01_helixer
+```
+
+
+***
+
 <details><summary> Containers: An Alternative to Conda </summary>
 
 ### Containers: An Alternative to Conda
@@ -18,8 +36,12 @@ Next up, we'll be looking at predicting functional elements of the genome!
 
 2. To circumvent this issue, we'll be using `apptainer` (formerly known as `singularity`). Singularity still exists, but they are now two different pieces of software. 
 
-3. So, let's install an `apptainer` environment with `conda`. 
+3. So, let's navigate to our analysis directory install an `apptainer` environment with `conda`. 
 ```
+# Change directories
+cd /lustre/isaac24/proj/UTK0505/$USER/module3_genome_annotations/analysis/01_helixer
+
+# Create environment
 conda create -n apptainer apptainer
 
 # Now activate your apptainer environment.
@@ -32,7 +54,7 @@ conda activate apptainer
 <img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/baa07164-ad89-491e-9985-1734db644c72" />
 
 6. Next, search for `helixer` in the search bar.
-<img width="1000" height="300"  alt="image" src="https://github.com/user-attachments/assets/b8c68843-bdcf-4c6b-9bef-e475e7725227" />
+<img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/5364b45b-0466-438a-9ace-01e3576a2e8e" />
 
 7. This will show us the helixer software image repository.
 <img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/9ef0dd32-9a75-4ac1-8c83-e8d20e3288e8" />
