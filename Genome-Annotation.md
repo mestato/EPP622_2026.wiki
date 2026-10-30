@@ -93,6 +93,8 @@ apptainer pull docker://quay.io/biocontainers/helixer-docker:helixer_v0.3.2_cuda
 
 ### 02. Helixer: Gene Annotation with Neural Networks
 
+<img width="187" height="63" alt="image" src="https://github.com/user-attachments/assets/d72f64e4-185c-42c7-a792-0f12ed31c9ad" />
+
 1. First, let's make sure we understand how to access containerized software. Remember, when you access your container, you are launching a small virtual environment that can only access the software within it. Here's how we check our software commands.
 ```
 # Usage: apptainer exec -B <working directory> <container_image.sif> <software name & software commands as usual>
