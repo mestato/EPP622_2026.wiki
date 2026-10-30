@@ -124,11 +124,11 @@ cp /lustre/isaac24/proj/UTK0505/module3_genome_assembly_data/dd_as111_assembly.h
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=10
 #SBATCH --mem=50G
-#SBATCH --gpus-per-node=v100:1
 #SBATCH --partition=short
 #SBATCH --qos=short
-#SBATCH -o outfiles/%j.out
-#SBATCH -e outfiles/%j.err
+#SBATCH --time=3:00:00
+#SBATCH -o outfiles/%x_%A_%a.out
+#SBATCH -e outfiles/%x_%A_%a.err
 
 apptainer exec \
     -B $PWD \
@@ -153,8 +153,9 @@ apptainer exec \
 #SBATCH --gpus-per-node=v100:1
 #SBATCH --partition=campus-gpu
 #SBATCH --qos=campus-gpu
-#SBATCH -o outfiles/%j.out
-#SBATCH -e outfiles/%j.err
+#SBATCH --time=3:00:00
+#SBATCH -o outfiles/%x_%A_%a.out
+#SBATCH -e outfiles/%x_%A_%a.err
 
 apptainer exec \
     -B $PWD \
