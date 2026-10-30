@@ -1,15 +1,15 @@
 
 ## Genome Annotation - November 5, 2026
 
-***
-
-Next up, we'll be looking at predicting functional elements of the genome! 
+### Next up, we'll be looking at predicting functional elements of the genome! 
 
 ***
 
 ### Project Set-Up
 ```
-mkdir -p module3_genome_annotations module3_genome_annotations/analysis module3_genome_annotations/analysis/01_helixer
+mkdir -p module3_genome_annotations
+mkdir -p module3_genome_annotations/analysis
+mkdir -p module3_genome_annotations/analysis/01_helixer
 ```
 
 ```
@@ -25,9 +25,9 @@ mkdir -p module3_genome_annotations module3_genome_annotations/analysis module3_
 
 ***
 
-<details><summary> Containers: An Alternative to Conda </summary>
+<details><summary> 01. Containers: An Alternative to Conda </summary>
 
-### Containers: An Alternative to Conda
+### 01. Containers: An Alternative to Conda
 
 <img width="718" height="520" alt="image" src="https://github.com/user-attachments/assets/2a51b73e-8757-474e-bf14-ff92649bd45f" />
 ********
@@ -88,11 +88,15 @@ apptainer pull docker://quay.io/biocontainers/helixer-docker:helixer_v0.3.2_cuda
 
 ***
 
-<details><summary> Helixer: Gene Annotation with Neural Networks </summary>
+<details><summary> 02. Helixer: Gene Annotation with Neural Networks </summary>
 
-### Helixer: Gene Annotation with Neural Networks
+### 02. Helixer: Gene Annotation with Neural Networks
 
-1. Let's
+1. First, let's make sure we understand how to access containerized software. Remember, when you access your container, you are launching a small virtual environment that can only access the software within it. Here's how we check our software commands.
+```
+
+```
+
 
 
 </p>
