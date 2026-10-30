@@ -30,7 +30,8 @@ mkdir -p module3_genome_annotations/analysis/01_helixer
 ### 01. Containers: An Alternative to Conda
 
 <img width="718" height="520" alt="image" src="https://github.com/user-attachments/assets/2a51b73e-8757-474e-bf14-ff92649bd45f" />
-********
+
+***
 
 1. Some software isn't hosted (or maintained) as a conda environment. Oftentimes, these tools will be maintained as either a docker container. However, to actually use Docker, you must have `sudo` access, which we do not have on ISAAC-NG.
 
@@ -63,17 +64,17 @@ conda activate apptainer
 <img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/e1f8be95-57f6-4fb3-a633-4b54acb0041f" />
 
 9. There's just one image for helixer, but often there are many images for different versions. Here, I've outlined the download button in red. Click on it.
-<img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/a88266d4-aea5-45e6-bbdc-6d9f823d7bb1" />
+<img width="1000" height="250" alt="image" src="https://github.com/user-attachments/assets/a88266d4-aea5-45e6-bbdc-6d9f823d7bb1" />
 
 10. Now, let's select it.
-<img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/098e3889-f810-4d14-8343-c52ad7b96984" />
+<img width="1000" height="250" alt="image" src="https://github.com/user-attachments/assets/098e3889-f810-4d14-8343-c52ad7b96984" />
 
 11. This gives us the correct container tag that we'll need to download this software image.
 ```
 quay.io/biocontainers/helixer-docker:helixer_v0.3.2_cuda_11.8.0-cudnn8
 ```
 
-<img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/633293e9-cd35-4834-b9c5-8b9f1ae8d70e" />
+<img width="1000" height="250" alt="image" src="https://github.com/user-attachments/assets/633293e9-cd35-4834-b9c5-8b9f1ae8d70e" />
 
 12. Now, we can use `apptainer` to download this `docker` image. Here's how we do this.
 ```
