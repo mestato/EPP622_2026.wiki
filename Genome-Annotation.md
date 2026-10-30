@@ -101,7 +101,6 @@ apptainer exec \
     -B $PWD \
     helixer_v0.3.2_cuda_11.8.0-cudnn8.sif \
     helixer --help
-
 ```
 
 * `-B` allows you to bind directories to the container. If you don't do this, your containerized software can't see your files. You can add multiple paths by simply adding additional `-B <absolute_path_to_directory>` to your command.
