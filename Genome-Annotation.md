@@ -112,9 +112,50 @@ apptainer exec \
 cp /lustre/isaac24/proj/UTK0505/module3_genome_assembly_data/dd_as111_assembly.hic.p_ctg.fasta .
 ```
 
-3. Now, let's annotate! 
+3. Now, let's annotate! Helixer can be used either on CPUs or GPUs for extra speed! 
+
+* CPU Version:
 
 ```
+#!/bin/bash
+#SBATCH --job-name=helixer_CPU
+#SBATCH --account ACF-UTK0011
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=10
+#SBATCH --mem=50G
+#SBATCH --gpus-per-node=v100:1
+#SBATCH --partition=short
+#SBATCH --qos=short
+#SBATCH -o outfiles/%j.out
+#SBATCH -e outfiles/%j.err
+
+apptainer exec \
+    -B $PWD \
+    helixer_v0.3.2_cuda_11.8.0-cudnn8.sif \
+    Helixer.py \
+        --lineage fungi \
+        --fasta-path $PWD/dd_as111_assembly.hic.p_ctg.fasta \
+        --species Discula_destructiva \
+        --gff-output-path $PWD/dd_as111_assembly.hic.p_ctg.gff3
+```
+
+* GPU Version:
+
+```
+#!/bin/bash
+#SBATCH --job-name=helixer_GPU
+#SBATCH --account ACF-UTK0011
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=10
+#SBATCH --mem=50G
+#SBATCH --gpus-per-node=v100:1
+#SBATCH --partition=campus-gpu
+#SBATCH --qos=campus-gpu
+#SBATCH -o outfiles/%j.out
+#SBATCH -e outfiles/%j.err
+
 apptainer exec \
     -B $PWD \
     helixer_v0.3.2_cuda_11.8.0-cudnn8.sif \
