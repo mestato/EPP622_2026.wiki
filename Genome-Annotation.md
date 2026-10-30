@@ -26,10 +26,56 @@ conda create -n apptainer apptainer
 conda activate apptainer
 ```
 
-4. Great, now let's download a software "image" (which 
+4. Great, now let's download a software "image" (which is what a containerized software files are called when you download them onto the server). These are typically `.sif` files. The repository quay.io is the primary repository I use for downloading containers.
+
+5. To start, go to quay.io.
+<img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/baa07164-ad89-491e-9985-1734db644c72" />
+
+6. Next, search for `helixer` in the search bar.
+<img width="1000" height="300"  alt="image" src="https://github.com/user-attachments/assets/b8c68843-bdcf-4c6b-9bef-e475e7725227" />
+
+7. This will show us the helixer software image repository.
+<img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/9ef0dd32-9a75-4ac1-8c83-e8d20e3288e8" />
+
+8. Click on the repository, and you'll see the following. Note the red box showing the "Tag" icon, which is what we're interested in. Click on it.
+<img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/e1f8be95-57f6-4fb3-a633-4b54acb0041f" />
+
+9. There's just one image for helixer, but often there are many images for different versions. Here, I've outlined the download button in red. Click on it.
+<img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/a88266d4-aea5-45e6-bbdc-6d9f823d7bb1" />
+
+10. Now, let's select it.
+<img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/098e3889-f810-4d14-8343-c52ad7b96984" />
+
+11. This gives us the correct container tag that we'll need to download this software image.
+```
+quay.io/biocontainers/helixer-docker:helixer_v0.3.2_cuda_11.8.0-cudnn8
+```
+
+<img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/633293e9-cd35-4834-b9c5-8b9f1ae8d70e" />
+
+12. Now, we can use `apptainer` to download this `docker` image. Here's how we do this.
+```
+apptainer pull docker://quay.io/biocontainers/helixer-docker:helixer_v0.3.2_cuda_11.8.0-cudnn8
+
+```
+
+13. In the next section, we'll put this software image to use!
 
 </p>
 </details>
 
 ***
+
+<details><summary> Helixer: Gene Annotation with Neural Networks </summary>
+
+### Helixer: Gene Annotation with Neural Networks
+
+1. Let's
+
+
+</p>
+</details>
+
+***
+
 
