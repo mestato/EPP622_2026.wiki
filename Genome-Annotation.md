@@ -99,7 +99,7 @@ apptainer pull docker://quay.io/biocontainers/helixer-docker:helixer_v0.3.2_cuda
 
 apptainer exec \
     -B $PWD \
-    sif \
+    helixer_v0.3.2_cuda_11.8.0-cudnn8.sif \
     helixer --help
 
 ```
