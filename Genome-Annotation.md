@@ -107,6 +107,24 @@ apptainer exec \
 
 * `-B` allows you to bind directories to the container. If you don't do this, your containerized software can't see your files. You can add multiple paths by simply adding additional `-B <absolute_path_to_directory>` to your command.
 
+2. Let's copy over our assembly FASTA for _Discula destructiva_. I've put a copy of it for you at the following path to copy over.
+```
+cp /lustre/isaac24/proj/UTK0505/module3_genome_assembly_data/dd_as111_assembly.hic.p_ctg.fasta .
+```
+
+3. Now, let's annotate! 
+
+```
+apptainer exec \
+    -B $PWD \
+    helixer_v0.3.2_cuda_11.8.0-cudnn8.sif \
+    Helixer.py \
+        --lineage fungi \
+        --fasta-path $PWD/dd_as111_assembly.hic.p_ctg.fasta \
+        --species Discula_destructiva \
+        --gff-output-path $PWD/dd_as111_assembly.hic.p_ctg.gff3
+```
+
 
 </p>
 </details>
