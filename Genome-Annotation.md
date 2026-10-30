@@ -95,9 +95,16 @@ apptainer pull docker://quay.io/biocontainers/helixer-docker:helixer_v0.3.2_cuda
 
 1. First, let's make sure we understand how to access containerized software. Remember, when you access your container, you are launching a small virtual environment that can only access the software within it. Here's how we check our software commands.
 ```
+# Usage: apptainer exec -B <working directory> <container_image.sif> <software name & software commands as usual>
+
+apptainer exec \
+    -B $PWD \
+    sif \
+    helixer --help
 
 ```
 
+* `-B` allows you to bind directories to the container. If you don't do this, your containerized software can't see your files. You can add multiple paths by simply adding additional `-B <absolute_path_to_directory>` to your command.
 
 
 </p>
