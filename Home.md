@@ -101,10 +101,16 @@ This module will last for 7 class periods. The grading will be as follows:
 
 ### NO CLASS. Tuesday November 3rd
 * Go vote!
+* Background Reading for Thursday: https://www.nature.com/articles/s41592-025-02939-1
 
 ### Class 21. Thursday November 5th
-* Discussion
-* Lab
+* Lab: Finish [Genome Scaffolding](https://github.com/mestato/EPP622_2026/wiki/Assembly-Scaffolding)
+* Lab: Genome Annotation
+* Zoom Link for Class:
+```
+link: https://tennessee.zoom.us/j/3310011260
+passcode: fraxinus
+```
 
 ### Class 22. Tuesday November 10th
 * TEST 3 in class help
