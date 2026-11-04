@@ -22,6 +22,10 @@ mkdir -p module3_genome_annotations/analysis/01_helixer
     └── 01_helixer
 ```
 
+* Conda environment
+```
+conda create -n annotation apptainer gffread compleasm
+```
 
 ***
 
@@ -173,5 +177,48 @@ apptainer exec \
 </details>
 
 ***
+
+<details><summary> 02. Evaluating Annotation Quality </summary>
+<p>
+
+Here, we're going to take a whirlwind tour of a few tools you all have seen previously.
+
+1. Let's link over our assembly FASTA and annotation GFF.
+```
+ln -s ../01_helixer/*fasta .
+ln -s ../01_helixer/*gff .
+```
+
+2. Next we'll need to make a FASTA of just our proteins, which we can use the FASTA and GFF to accomplish with GFFREAD.
+```
+#!/bin/bash
+#SBATCH --job-name=gffread
+#SBATCH --account ACF-UTK0011
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=2
+#SBATCH --mem=15G
+#SBATCH --partition=short
+#SBATCH --qos=short
+#SBATCH --time=1:00:00
+#SBATCH -o outfiles/%x_%A_%a.out
+#SBATCH -e outfiles/%x_%A_%a.err
+
+eval "$(conda shell.bash hook)"
+conda activate gffread
+
+gffread \
+    annotation.gff3 \
+    -g genome.fasta \
+    -y output_proteins.faa
+```
+
+3. Now, let's run compleasm on our proteins to see how complete our annotation is. It's nice to compare this with your nuclear genome as the results are often a bit different!
+```
+
+```
+
+</p>
+</details>
 
 
