@@ -113,8 +113,7 @@ passcode: fraxinus
 ```
 
 ### Class 22. Tuesday November 10th
-* TEST 3 in class help
-
+* [[Test 3]] in class help
 
 ## Module 4: Choose your own adventure 11/5-12/1
 
