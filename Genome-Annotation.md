@@ -113,7 +113,7 @@ apptainer exec \
 cp /lustre/isaac24/proj/UTK0505/module3_genome_assembly_data/dd_as111_assembly.hic.p_ctg.fasta .
 ```
 
-3. Now, let's annotate! Helixer can be used either on CPUs or GPUs for extra speed! 
+3. Now, let's annotate! Helixer can be used either on CPUs or GPUs for extra speed! I've included an example SLURM script for both below.
 
 * CPU Version:
 
@@ -141,7 +141,7 @@ apptainer exec \
         --gff-output-path $PWD/dd_as111_assembly.hic.p_ctg.gff3
 ```
 
-* GPU Version:
+* GPU Version: Note that when using a GPU, you sometimes need to know its name. `v100s` is the model of GPU on most of the `campus-gpu` nodes.
 
 ```
 #!/bin/bash
@@ -151,7 +151,7 @@ apptainer exec \
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=10
 #SBATCH --mem=50G
-#SBATCH --gpus-per-node=v100:1
+#SBATCH --gpus-per-node=v100s:1
 #SBATCH --partition=campus-gpu
 #SBATCH --qos=campus-gpu
 #SBATCH --time=3:00:00
