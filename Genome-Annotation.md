@@ -205,7 +205,7 @@ ln -s ../01_helixer/*gff .
 #SBATCH -e outfiles/%x_%A_%a.err
 
 eval "$(conda shell.bash hook)"
-conda activate gffread
+conda activate annotations
 
 gffread \
     annotation.gff3 \
@@ -215,7 +215,63 @@ gffread \
 
 3. Now, let's run compleasm on our proteins to see how complete our annotation is. It's nice to compare this with your nuclear genome as the results are often a bit different!
 ```
+#!/bin/bash
+#SBATCH --job-name=compleasm
+#SBATCH --nodes=1
+#SBATCH --ntasks=12
+#SBATCH --mem=50G
+#SBATCH -A ACF-UTK0011
+#SBATCH --partition=short
+#SBATCH --qos=short
+#SBATCH --time=3:00:00
+#SBATCH -o outfiles/%x_%A.out
+#SBATCH -e outfiles/%x_%A.err
 
+eval "$(conda shell.bash hook)"
+conda activate compleasm
+
+ASM="dd_as111_assembly.hic.p_ctg.fasta"
+LINEAGE="sordariomycetes_odb12"
+OUTDIR=$(basename $ASM | sed 's/.fasta/.COMPLEASM/')
+
+echo "$ASM"
+echo "$OUTDIR"
+echo "$LINEAGE"
+
+
+# Run compleasm -- make sure you have version 0.2.8
+compleasm --version
+
+compleasm \
+        protein \
+        -a $ASM \
+        -o $OUTDIR \
+        -t 12 \
+        -l $LINEAGE
+```
+
+4. Now, while compleasm is running, let's generate some basic statistics on our GFF file with gffcompare.
+```
+#!/bin/bash
+#SBATCH --job-name=gffread
+#SBATCH --account ACF-UTK0011
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=2
+#SBATCH --mem=15G
+#SBATCH --partition=short
+#SBATCH --qos=short
+#SBATCH --time=1:00:00
+#SBATCH -o outfiles/%x_%A_%a.out
+#SBATCH -e outfiles/%x_%A_%a.err
+
+eval "$(conda shell.bash hook)"
+conda activate annotation
+
+gffcompare \
+    -r annotation.gff3 \
+    -o gff_summary \
+    annotation.gff3
 ```
 
 </p>
