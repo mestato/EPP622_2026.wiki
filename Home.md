@@ -105,7 +105,7 @@ This module will last for 7 class periods. The grading will be as follows:
 
 ### Class 21. Thursday November 5th
 * Lab: Finish [Genome Scaffolding](https://github.com/mestato/EPP622_2026/wiki/Assembly-Scaffolding)
-* Lab: Genome Annotation
+* Lab: [Genome Annotation](https://github.com/mestato/EPP622_2026/wiki/Genome-Annotation)
 * Slides: [Genome Annotation](https://docs.google.com/presentation/d/1n2K6SGwsRf-UWo9KA9J5UWJ1XInxVOusTjNDv75WMAE/edit?slide=id.h24646420169c0f54_1_120#slide=id.h24646420169c0f54_1_120)
 * Zoom Link for Class:
 ```
