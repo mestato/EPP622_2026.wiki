@@ -52,6 +52,7 @@ This is the most structured option in the test — the path is laid out for you,
    - A functional enrichment analysis (GO or KEGG) on your DE gene set, and interpret the top terms biologically.
    - A re-analysis with one parameter or tool swapped (different trimming stringency, different aligner, different normalization/filtering threshold), with a direct comparison of how many genes change call status and why.
    - A heatmap of the top \~50 DE genes with sample clustering, interpreted against the experimental design.
+   - Redo the same pipeline on a different set of data (maybe your own data!)
 
 ### Deliverables
 
@@ -99,23 +100,13 @@ Pick any two from the menu below, or propose your own in the plan. (If you use t
 **Graph structure and content**
 
 1. Graph summary statistics (`odgi stats` / `vg stats` / `gfatools stat`): total graph length, node and edge counts, path counts. Report and interpret.
-2. **Core vs. accessory (pangenome openness).** Classify sequence by how many genomes carry it, build a presence/absence matrix, and report core / shell / cloud fractions.
-3. **Rarefaction / pangenome growth curve.** Add genomes one at a time and plot total pangenome size. Is your pangenome open or closed, and can you even tell with 3–5 genomes?
-4. **1D or 2D graph visualization** (`odgi viz`, `odgi draw`, Bandage on a subgraph) of a region with interesting structure. Explain what the picture is showing.
+2. **Core vs. accessory nodes (pangenome openness).** Classify sequence by how many genomes carry it, build a presence/absence matrix, and report core / shell / cloud fractions.
+3. **Rarefaction / pangenome growth curve.** Add genomes one at a time and plot total pangenome size. Is your pangenome open or closed, and can you even tell with 3–5 genomes? Interpret the bar chart.
+4. **1D or 2D graph visualization** (`odgi viz`, `odgi draw`) of a region with interesting structure. Explain what the picture is showing. (Depending on what parameters you use for graph construction, these output files may already exist). Interpret what they are showing.
 
 **Variation** 
 5. **Deconstruct the graph to a VCF** (`vg deconstruct`) and summarize variants by type and size. How many SVs, and what size distribution? 
-6. **Compare graph-derived variants to a linear-reference call set** for the same genomes (e.g. minimap2 + a SV caller, or published calls). Where do they agree and disagree? 
-7. **Characterize the largest structural variants** you find — size, location, and what genes they overlap.
-
-**Genes and biology** 
-8. **Presence/absence variation of genes.** Using annotations, find genes present in some genomes and absent in others. Are they enriched for any functional class (resistance genes, transporters, transposon-adjacent)? 
-9. **Synteny and rearrangement** (GENESPACE riparian plot, or graph path comparison). Identify at least one inversion or translocation and describe the evidence. 
-10. **Interrogate one locus you care about.** Pull the subgraph around a gene relevant to your research and describe its haplotype structure.
-
-**Methods** 
-11. **Parameter sensitivity.** Rebuild with one key parameter changed (PGGB `-p`/`-s`, Minigraph-Cactus settings) and quantify how the graph changes. This is a legitimate third analysis and often the most informative one. 
-12. **Map reads into the graph** (`vg giraffe`) for one sample and compare mapping rate to a linear reference.
+6. **Characterize the largest structural variants** you find — size, location, and what genes they overlap.
 
 ### Deliverables
 
@@ -128,12 +119,11 @@ Pick any two from the menu below, or propose your own in the plan. (If you use t
 
 ### Reflection (\~150 words minimum; answer all questions)
 
-1. Why did you choose your tool, and — now that you've run it — was that the right call? Name a specific result that would have come out differently with one of the other two approaches.
-2. What did the pangenome show you that mapping all your genomes to a single linear reference would have missed? Point to an actual result, not a general principle.
-3. How much do you trust your core/accessory numbers (or your SV calls)? List the specific things that could be inflating or deflating them: assembly gaps, repeat collapse, annotation quality, parameter choices, the number of genomes.
-4. You used 3–5 genomes (7 species, 14 haplotypes if you used the oak one). What would change with 50? Which of your conclusions is robust to sample size and which is an artifact of a small panel?
-5. Where would/could a graph pangenome help in your own research?
-
+1. What did the pangenome show you that mapping all your genomes to a single linear reference would have missed? 
+2. How much do you trust your core/accessory numbers (or your SV calls)? List the specific things that could be inflating or deflating them: assembly gaps, repeat collapse, annotation quality, parameter choices, the number of genomes.
+3. You used 3–5 genomes (7 species, 14 haplotypes if you used the oak one). What would change with 50? Which of your conclusions is robust to sample size and which is an artifact of a small panel?
+4. Where would/could a graph pangenome help in your own research?
+expansion vs contraction
 ---
 
 ## Option 3. Create Your Own Project
