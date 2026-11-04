@@ -78,7 +78,7 @@ A single linear reference throws away everything that is not in that one individ
 
 ### Choose your genomes
 
-- Find **at least 3** chromosome-scale genomes from a single species or genus. More is better up to a point — see the scoping note below.
+- Find **at least 3** chromosome-scale genomes from a single species or genus. More is better up to a point — see the scoping note below. **OR we can provide an oak graph**.
 - Keep them **small**. Target **under \~500 Mb per haplotype**, and smaller is genuinely better here. A 3-genome build of a 120 Mb fungal or insect genome will finish; a 5-genome build of a 2.5 Gb plant genome will not finish inside this exam, and that is the single most common way this track goes wrong.
 - Assembly quality matters more than count. Scaffold-level junk will produce a garbage graph no matter which tool you use. Check contiguity and BUSCO/compleasm numbers *before* you commit.
 - Sources: NCBI Genome / GenBank, Ensembl, Phytozome, the Darwin Tree of Life and ERGA collections, VGP. If your lab already has unpublished assemblies you'd like to use, that's fine — tell me in the plan.
@@ -94,7 +94,7 @@ Pick one and **justify the choice in your plan**.
 
 ### Choose at least 3 analyses
 
-Pick any three from the menu below, or propose your own in the plan.
+Pick any two from the menu below, or propose your own in the plan. (If you use the oak pangenome and don't construct your own, pick 3).
 
 **Graph structure and content**
 
@@ -103,11 +103,19 @@ Pick any three from the menu below, or propose your own in the plan.
 3. **Rarefaction / pangenome growth curve.** Add genomes one at a time and plot total pangenome size. Is your pangenome open or closed, and can you even tell with 3–5 genomes?
 4. **1D or 2D graph visualization** (`odgi viz`, `odgi draw`, Bandage on a subgraph) of a region with interesting structure. Explain what the picture is showing.
 
-**Variation** 5. **Deconstruct the graph to a VCF** (`vg deconstruct`) and summarize variants by type and size. How many SVs, and what size distribution? 6. **Compare graph-derived variants to a linear-reference call set** for the same genomes (e.g. minimap2 + a SV caller, or published calls). Where do they agree and disagree? 7. **Characterize the largest structural variants** you find — size, location, and what genes they overlap.
+**Variation** 
+5. **Deconstruct the graph to a VCF** (`vg deconstruct`) and summarize variants by type and size. How many SVs, and what size distribution? 
+6. **Compare graph-derived variants to a linear-reference call set** for the same genomes (e.g. minimap2 + a SV caller, or published calls). Where do they agree and disagree? 
+7. **Characterize the largest structural variants** you find — size, location, and what genes they overlap.
 
-**Genes and biology** 8. **Presence/absence variation of genes.** Using annotations, find genes present in some genomes and absent in others. Are they enriched for any functional class (resistance genes, transporters, transposon-adjacent)? 9. **Synteny and rearrangement** (GENESPACE riparian plot, or graph path comparison). Identify at least one inversion or translocation and describe the evidence. 10. **Interrogate one locus you care about.** Pull the subgraph around a gene relevant to your research and describe its haplotype structure.
+**Genes and biology** 
+8. **Presence/absence variation of genes.** Using annotations, find genes present in some genomes and absent in others. Are they enriched for any functional class (resistance genes, transporters, transposon-adjacent)? 
+9. **Synteny and rearrangement** (GENESPACE riparian plot, or graph path comparison). Identify at least one inversion or translocation and describe the evidence. 
+10. **Interrogate one locus you care about.** Pull the subgraph around a gene relevant to your research and describe its haplotype structure.
 
-**Methods** 11. **Parameter sensitivity.** Rebuild with one key parameter changed (PGGB `-p`/`-s`, Minigraph-Cactus settings) and quantify how the graph changes. This is a legitimate third analysis and often the most informative one. 12. **Map reads into the graph** (`vg giraffe`) for one sample and compare mapping rate to a linear reference.
+**Methods** 
+11. **Parameter sensitivity.** Rebuild with one key parameter changed (PGGB `-p`/`-s`, Minigraph-Cactus settings) and quantify how the graph changes. This is a legitimate third analysis and often the most informative one. 
+12. **Map reads into the graph** (`vg giraffe`) for one sample and compare mapping rate to a linear reference.
 
 ### Deliverables
 
@@ -123,8 +131,8 @@ Pick any three from the menu below, or propose your own in the plan.
 1. Why did you choose your tool, and — now that you've run it — was that the right call? Name a specific result that would have come out differently with one of the other two approaches.
 2. What did the pangenome show you that mapping all your genomes to a single linear reference would have missed? Point to an actual result, not a general principle.
 3. How much do you trust your core/accessory numbers (or your SV calls)? List the specific things that could be inflating or deflating them: assembly gaps, repeat collapse, annotation quality, parameter choices, the number of genomes.
-4. You used 3–5 genomes. What would change with 50? Which of your conclusions is robust to sample size and which is an artifact of a small panel?
-5. Where would a graph pangenome actually help in your own research, and what is the honest cost of getting there?
+4. You used 3–5 genomes (7 species, 14 haplotypes if you used the oak one). What would change with 50? Which of your conclusions is robust to sample size and which is an artifact of a small panel?
+5. Where would/could a graph pangenome help in your own research?
 
 ---
 
@@ -143,12 +151,12 @@ This is the highest-ceiling and highest-risk option. It is a good choice if you 
 
 ### Some things that will make good projects
 
+- Benchmarking two tools you're deciding between for your own research.
+- Picking option 3 or 4 from the previous test (genome assembly plus either juicebox or annotation)
 - Variant calling and population structure on a modest resequencing panel.
-- Repeat/TE annotation and comparison across related genomes.
 - Phylogenomics from a set of single-copy orthologs, with support assessment.
 - Organellar genome assembly and annotation across a set of accessions.
 - Metagenome or amplicon analysis from an environmental or host-associated sample set.
-- Benchmarking two tools you're deciding between for your dissertation.
 - Building a reproducible, documented pipeline (Nextflow/Snakemake) around an analysis you currently run by hand, with evidence it reproduces your manual result.
 
 ### Deliverables
@@ -176,17 +184,16 @@ This is the highest-ceiling and highest-risk option. It is a good choice if you 
 1. **Option and one-sentence summary.** What are you doing?
 2. **The question.** What will you be able to say at the end that you can't say now?
 3. **Data.** Species, accessions/BioProjects, genome sizes, file sizes, assembly quality stats. Where it will live on disk. Confirm you have already located it — a link, not a hope.
-4. **Tools and versions.** What you'll run, and whether it is already installed/containerized on our systems or you have to build it.
+4. **Tools.** What you'll run, and whether it has a conda install option or you have to build it.
 5. **Analyses.** For Option 2, your three (or more) chosen analyses. For Option 3, your analysis steps and your required comparison/evaluation.
-6. **Compute estimate.** Expected CPU, memory, and wall clock for the biggest step, and how you arrived at that number (tool docs, a paper, a test run on a subset). **A test run on one chromosome or a downsampled dataset is the best thing you can put here.**
-7. **Timeline.** What is done by Nov 24, by Nov 30, by Dec 4.
-8. **Fallback.** If the big step doesn't finish or doesn't work, what is the reduced version you turn in? Every plan needs one.
-9. **What you need from us.** Software installs, storage, accounts, a meeting — ask now, not December 2nd.
+6. **Timeline.** What is done by Nov 24, by Nov 30, by Dec 4.
+7. **Fallback.** What is the step most likely to fail? If that step doesn't finish or doesn't work, what is the reduced version you turn in? 
+8. **What you need from us.** Software installs, storage, accounts, a meeting — ask now, not December 2nd.
 
 ---
 
 ## A note on scope
 
-The most common failure in a test like this is not picking something too hard — it's picking something too *big*. Three small genomes analyzed well beats eight large genomes that never finished. Downsample. Subset to one chromosome for your test runs. Launch the long job early and write your wiki while it runs.
+The most common failure in a test like this is not picking something too hard — it's picking something too *big*. Three small genomes analyzed well beats eight large genomes that never finished. Launch jobs early and write your wiki while it runs.
 
 If at any point you realize your project isn't going to work, **tell us** — reducing scope with two weeks left is a normal part of computational research and costs you nothing. Discovering it on December 4th costs you a lot.
