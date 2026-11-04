@@ -33,13 +33,14 @@ mkdir -p module3_genome_annotations/analysis/01_helixer
 
 ***
 
-1. Some software isn't hosted (or maintained) as a conda environment. Oftentimes, these tools will be maintained as either a docker container. However, to actually use Docker, you must have `sudo` access, which we do not have on ISAAC-NG.
+1. Some software isn't hosted (or maintained) as a conda environment. Oftentimes, these tools will be maintained as either a conda environment or a Docker container. However, to actually use Docker, you must have `sudo` access, which we do not have on ISAAC-NG.
 
 2. To circumvent this issue, we'll be using `apptainer` (formerly known as `singularity`). Singularity still exists, but they are now two different pieces of software. 
 
-3. So, let's navigate to our analysis directory install an `apptainer` environment with `conda`. 
+3. So, let's navigate to our analysis directory install an `apptainer` environment with a little help from `conda`. 
 ```
 # Change directories
+mkdir -p /lustre/isaac24/proj/UTK0505/$USER/module3_genome_annotations/analysis/01_helixer
 cd /lustre/isaac24/proj/UTK0505/$USER/module3_genome_annotations/analysis/01_helixer
 
 # Create environment
@@ -51,7 +52,7 @@ conda activate apptainer
 
 4. Great, now let's download a software "image" (which is what a containerized software files are called when you download them onto the server). These are typically `.sif` files. The repository quay.io is the primary repository I use for downloading containers.
 
-5. To start, go to quay.io.
+5. To start, go to [quay.io](quay.io).
 <img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/baa07164-ad89-491e-9985-1734db644c72" />
 
 6. Next, search for `helixer` in the search bar.
