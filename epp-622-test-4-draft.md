@@ -36,7 +36,7 @@ You are graded on your process, your evaluation of the results, and the quality 
 
 Materials: <https://github.com/ryandkuster/EPP_575_RNA_26/wiki>
 
-This is the most structured option in the test — the path is laid out for you, there is no project plan to submit, and you always know what the next step is. The work is in actually doing it carefully and understanding what each step produces, rather than in designing anything. If you have never done an expression analysis,this is a great option. If you already took EPP 575 with Ryan, you cannot do this option.
+This is the most structured option in the test — the path is laid out for you, there is no project plan to submit, and you always know what the next step is. The work is in doing it carefully and understanding what each step produces, rather than in designing anything. If you have never done an expression analysis, this is a great option. If you already took EPP 575 with Ryan, you cannot do this option.
 
 ### What to do
 
@@ -89,9 +89,8 @@ A single linear reference throws away everything that is not in that one individ
 | --- | --- | --- |
 | **PGGB** | Unbiased, all-vs-all, reference-free base-level graph | Few genomes, small, closely related; you care about every variant including the messy ones |
 | **Minigraph-Cactus** | Reference-anchored, base-level graph; scales better; clean VCF output | More genomes or bigger genomes; you want a VCF and coordinates you can map back to a reference |
-| **GENESPACE** | Synteny and orthology across genomes (not a sequence graph) | Your question is about gene content, synteny, and structural rearrangement rather than base-level variation; you have good annotations |
 
-Pick one and **justify the choice in your plan**. If you pick GENESPACE, you need annotations (GFF3 + proteins) for every genome — verify they exist before you commit.
+Pick one and **justify the choice in your plan**. 
 
 ### Choose at least 3 analyses
 
