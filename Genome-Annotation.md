@@ -135,6 +135,9 @@ cp /lustre/isaac24/proj/UTK0505/module3_genome_assembly_data/dd_as111_assembly.h
 #SBATCH -o outfiles/%x_%A_%a.out
 #SBATCH -e outfiles/%x_%A_%a.err
 
+eval "$(conda shell.bash hook)"
+conda activate annotation
+
 apptainer exec \
     -B $PWD \
     helixer_v0.3.2_cuda_11.8.0-cudnn8.sif \
@@ -161,6 +164,9 @@ apptainer exec \
 #SBATCH --time=3:00:00
 #SBATCH -o outfiles/%x_%A_%a.out
 #SBATCH -e outfiles/%x_%A_%a.err
+
+eval "$(conda shell.bash hook)"
+conda activate annotation
 
 apptainer exec \
     -B $PWD \
@@ -205,12 +211,12 @@ ln -s ../01_helixer/*gff .
 #SBATCH -e outfiles/%x_%A_%a.err
 
 eval "$(conda shell.bash hook)"
-conda activate annotations
+conda activate annotation
 
 gffread \
-    annotation.gff3 \
-    -g genome.fasta \
-    -y output_proteins.faa
+    dd_as111_assembly.hic.p_ctg.gff3 \
+    -g dd_as111_assembly.hic.p_ctg.fasta \
+    -y dd_as111_assembly.hic.p_ctg.PROTEINS.fasta
 ```
 
 3. Now, let's run compleasm on our proteins to see how complete our annotation is. It's nice to compare this with your nuclear genome as the results are often a bit different!
@@ -230,7 +236,7 @@ gffread \
 eval "$(conda shell.bash hook)"
 conda activate compleasm
 
-ASM="dd_as111_assembly.hic.p_ctg.fasta"
+ASM="dd_as111_assembly.hic.p_ctg.PROTEINS.fasta"
 LINEAGE="sordariomycetes_odb12"
 OUTDIR=$(basename $ASM | sed 's/.fasta/.COMPLEASM/')
 
@@ -269,9 +275,9 @@ eval "$(conda shell.bash hook)"
 conda activate annotation
 
 gffcompare \
-    -r annotation.gff3 \
+    -r dd_as111_assembly.hic.p_ctg.gff3 \
     -o gff_summary \
-    annotation.gff3
+    dd_as111_assembly.hic.p_ctg.gff3
 ```
 
 </p>
