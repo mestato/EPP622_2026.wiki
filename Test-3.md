@@ -1,6 +1,6 @@
 ## Test 3 Choose Your Own Adventure
 
-In class help day: November 10th
+In class help days: November 10th, 12th, 17th
 
 Due date: November 17th
 
