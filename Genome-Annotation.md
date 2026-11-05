@@ -261,6 +261,16 @@ compleasm \
         -l $LINEAGE
 ```
 
+* Results
+```
+## lineage: sordariomycetes_odb12
+S:97.73%, 4390
+D:1.18%, 53
+F:0.45%, 20
+M:0.65%, 29
+N:4492
+```
+
 4. Now, while compleasm is running, let's generate some basic statistics on our GFF file with gffcompare.
 ```
 #!/bin/bash
