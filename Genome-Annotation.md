@@ -20,6 +20,7 @@ mkdir -p module3_genome_annotations/analysis/01_helixer
 .
 └── analysis
     └── 01_helixer
+    └── 02_qc
 ```
 
 * Conda environment
