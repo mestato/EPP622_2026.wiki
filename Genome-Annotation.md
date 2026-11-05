@@ -24,7 +24,7 @@ mkdir -p module3_genome_annotations/analysis/01_helixer
 
 * Conda environment
 ```
-conda create -n annotation apptainer gffread compleasm
+conda create -n annotation apptainer gffread compleasm agat
 ```
 
 ***
