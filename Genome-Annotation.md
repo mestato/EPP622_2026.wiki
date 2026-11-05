@@ -273,8 +273,8 @@ N:4492
 
 4. Now, while compleasm is running, let's generate some basic statistics on our GFF file with gffcompare.
 ```
-#!/bin/bash
-#SBATCH --job-name=gffread
+!/bin/bash
+#SBATCH --job-name=agat
 #SBATCH --account ACF-UTK0011
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
@@ -289,10 +289,117 @@ N:4492
 eval "$(conda shell.bash hook)"
 conda activate annotation
 
-gffcompare \
-    -r dd_as111_assembly.hic.p_ctg.gff3 \
-    -o gff_summary \
-    dd_as111_assembly.hic.p_ctg.gff3
+agat_sp_statistics.pl \
+        --gff dd_as111_assembly.hic.p_ctg.gff3 \
+        -o dd_as111_assembly.hic.p_ctg.stats.txt
+```
+
+* Results:
+```
+--------------------------------------------------------------------------------
+
+------------------------------------- mrna -------------------------------------
+Number of gene                                              14033
+Number of mrna                                              14033
+Number of mrnas with utr both sides                         14033
+Number of mrnas with at least one utr                       14033
+Number of cds                                               14033
+Number of exon                                              41624
+Number of five_prime_utr                                    14033
+Number of three_prime_utr                                   14033
+Number of exon in cds                                       39236
+Number of exon in five_prime_utr                            15609
+Number of exon in three_prime_utr                           14766
+Number of intron in cds                                     25203
+Number of intron in exon                                    27591
+Number of intron in five_prime_utr                          1576
+Number of intron in three_prime_utr                         733
+Number gene overlapping                                     1229
+Number of single exon gene                                  2991
+Number of single exon mrna                                  2991
+mean mrnas per gene                                         1.0
+mean cdss per mrna                                          1.0
+mean exons per mrna                                         3.0
+mean five_prime_utrs per mrna                               1.0
+mean three_prime_utrs per mrna                              1.0
+mean exons per cds                                          2.8
+mean exons per five_prime_utr                               1.1
+mean exons per three_prime_utr                              1.1
+mean introns in cdss per mrna                               1.8
+mean introns in exons per mrna                              2.0
+mean introns in five_prime_utrs per mrna                    0.1
+mean introns in three_prime_utrs per mrna                   0.1
+Total gene length (bp)                                      27033460
+Total mrna length (bp)                                      27033460
+Total cds length (bp)                                       18941127
+Total exon length (bp)                                      24437832
+Total five_prime_utr length (bp)                            2549360
+Total three_prime_utr length (bp)                           2947345
+Total intron length per cds (bp)                            2317206
+Total intron length per exon (bp)                           2595628
+Total intron length per five_prime_utr (bp)                 181948
+Total intron length per three_prime_utr (bp)                85510
+mean gene length (bp)                                       1926
+mean mrna length (bp)                                       1926
+mean cds length (bp)                                        1350
+mean exon length (bp)                                       587
+mean five_prime_utr length (bp)                             182
+mean three_prime_utr length (bp)                            210
+mean cds piece length (bp)                                  483
+mean five_prime_utr piece length (bp)                       163
+mean three_prime_utr piece length (bp)                      200
+mean intron in cds length (bp)                              92
+mean intron in exon length (bp)                             94
+mean intron in five_prime_utr length (bp)                   115
+mean intron in three_prime_utr length (bp)                  117
+median gene length (bp)                                     1736
+median mrna length (bp)                                     1736
+median cds length (bp)                                      261
+median exon length (bp)                                     368
+median five_prime_utr length (bp)                           163
+median three_prime_utr length (bp)                          209
+median cds piece length (bp)                                261
+median five_prime_utr piece length (bp)                     163
+median three_prime_utr piece length (bp)                    209
+median intron in cds length (bp)                            71
+median intron in exon length (bp)                           72
+median intron in five_prime_utr length (bp)                 76
+median intron in three_prime_utr length (bp)                75
+90 percentile gene length (bp)                              3345
+90 percentile mrna length (bp)                              3345
+90 percentile cds length (bp)                               1185
+90 percentile exon length (bp)                              1407
+90 percentile five_prime_utr length (bp)                    318
+90 percentile three_prime_utr length (bp)                   362
+90 percentile cds piece length (bp)                         1185
+90 percentile five_prime_utr piece length (bp)              318
+90 percentile three_prime_utr piece length (bp)             362
+90 percentile intron in cds length (bp)                     141
+90 percentile intron in exon length (bp)                    147
+90 percentile intron in five_prime_utr length (bp)          223
+90 percentile intron in three_prime_utr length (bp)         230
+Longest gene (bp)                                           17313
+Longest mrna (bp)                                           17313
+Longest cds (bp)                                            16839
+Longest exon (bp)                                           15528
+Longest five_prime_utr (bp)                                 1539
+Longest three_prime_utr (bp)                                1280
+Longest cds piece (bp)                                      15324
+Longest five_prime_utr piece (bp)                           1539
+Longest three_prime_utr piece (bp)                          1280
+Longest intron into cds part (bp)                           1998
+Longest intron into exon part (bp)                          1998
+Longest intron into five_prime_utr part (bp)                840
+Longest intron into three_prime_utr part (bp)               897
+Shortest gene (bp)                                          107
+Shortest mrna (bp)                                          107
+Shortest cds piece (bp)                                     1
+Shortest five_prime_utr piece (bp)                          1
+Shortest three_prime_utr piece (bp)                         1
+Shortest intron into cds part (bp)                          30
+Shortest intron into exon part (bp)                         30
+Shortest intron into five_prime_utr part (bp)               50
+Shortest intron into three_prime_utr part (bp)              47
 ```
 
 </p>
