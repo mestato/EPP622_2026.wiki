@@ -23,9 +23,13 @@ mkdir -p module3_genome_annotations/analysis/01_helixer
     └── 02_qc
 ```
 
-* Conda environment
+* Conda environment(s)
 ```
-conda create -n annotation apptainer gffread compleasm agat
+# Here's the main environment
+conda create -n annotation apptainer gffread compleasm
+
+# I recommend installing agat separately... it's a beast and takes forever to install
+conda create -n agat agat
 ```
 
 ***
