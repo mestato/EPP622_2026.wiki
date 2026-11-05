@@ -271,7 +271,7 @@ M:0.65%, 29
 N:4492
 ```
 
-4. Now, while compleasm is running, let's generate some basic statistics on our GFF file with gffcompare.
+4. Now, while compleasm is running, let's generate some basic statistics on our GFF file with agat.
 ```
 !/bin/bash
 #SBATCH --job-name=agat
