@@ -13,15 +13,11 @@ You are graded on your process, your evaluation of the results, and the quality 
 | Correct generation and presentation of results (stats, output file paths) | 25% |
 | Reflection: depth and reasoning | 35% |
 
----
+**Goal:** Learn a complete differential expression workflow by working through the EPP 575 RNA-Seq course materials on your own or in class.** ryan and/or I will be in the classroom 11/17, 11/19, 11/24 and 12/1 to work through the materials and help guide you.
 
-## Option 1. RNA-Seq from Scratch
+**Materials:** <https://github.com/ryandkuster/EPP_575_RNA_26/wiki>
 
-**Learn a complete differential expression workflow by working through the EPP 575 RNA-Seq course materials on your own or in class.** ryan and/or I will be in the classroom 11/17, 11/19, 11/24 and 12/1 to work through the materials and help guide you.
-
-Materials: <https://github.com/ryandkuster/EPP_575_RNA_26/wiki>
-
-This is the most structured option in the test. The work is in doing it carefully and understanding what each step produces. If you have never done an expression analysis, this is a great option. If you already took EPP 575 with Ryan, you cannot do this option.
+**This is the most structured option in the test.** The work is in doing it carefully and understanding what each step produces. If you have never done an expression analysis, this is a great option. If you already took EPP 575 with Ryan, you cannot do this option.
 
 ### What to do
 
