@@ -118,6 +118,6 @@ passcode: fraxinus
 
 ## Module 4: Choose your own adventure 11/5-12/1
 
-Pangenomes or RNASeq or other???
+[[Module 4]]
 
 
