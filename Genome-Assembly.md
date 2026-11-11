@@ -394,6 +394,31 @@ hifiasm \
 [M::ha_hist_line]  rest: ******************* 191062
 ```
 
+4. Finally, you'll want to convert your GFA to a FASTA, which we can do with gfatools like so:
+```
+#!/bin/bash
+#SBATCH --job-name=gfa2fasta
+#SBATCH --nodes=1
+#SBATCH --ntasks=2
+#SBATCH --mem=30G
+#SBATCH -A ACF-UTK0011
+#SBATCH --partition=short
+#SBATCH --qos=short
+#SBATCH --time=00:30:00
+#SBATCH -o outfiles/%x_%A.out
+#SBATCH -e outfiles/%x_%A.err
+
+eval "$(conda shell.bash hook)"
+conda activate assembly
+
+# Convert gfa to fasta format
+for GFA in *ctg.gfa; do
+        FASTA=$(basename $GFA | sed 's/.gfa/.fasta/')
+        gfatools gfa2fa $GFA > $FASTA
+done
+
+```
+
 </p>
 </details>
 
