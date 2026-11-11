@@ -1,4 +1,4 @@
-## For all tracks
+## Option 1 RNASeq
 
 - Document your work on a wiki as you go, using the best practices we've learned: every command you ran, where the inputs came from, and where your outputs live. Someone else should be able to reproduce your work from the wiki alone.
 - Give the full path to every output file you are asked to produce.
@@ -12,8 +12,6 @@ You are graded on your process, your evaluation of the results, and the quality 
 | Reproducible commands / scripts | 20% |
 | Correct generation and presentation of results (stats, output file paths) | 25% |
 | Reflection: depth and reasoning | 35% |
-
-**Project plan (Option 3 only):** graded pass/revise, not scored, but **not submitting one by November 19th costs you 10 points off the final grade.** The plan exists to keep you from discovering on December 1st that your plan is impossible. Template is at the end of this document.
 
 ---
 
