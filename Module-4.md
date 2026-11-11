@@ -8,4 +8,4 @@ This exam/module has three options. Pick the one that interests you most — do 
 
 * [[Option 1]] - RNASeq - Meg and Ryan will hold class sessions or you can explore the material on your own.
 * [[Option 2]] - Pangenomes - Zane will hold help sessions or you can do the project on your own.
-* [[Option 3]] - Make up your own project - obviously on your own.
+* [[Option 3]] - Make up your own project - obviously on your own. (You must submit a project plan by 11/19 for this option)
