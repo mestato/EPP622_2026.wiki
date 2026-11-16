@@ -87,9 +87,9 @@ Complete! Great job all. See module 3 course information here: [[Module 3]]
 
 ### November 26:
 1. RNAseq (ANR124)
-    * Materials available here: [Option 1](https://github.com/mestato/EPP622_2026/wiki/Option-1)
     * [Count normalization and analysis slides](https://docs.google.com/presentation/d/1aYvJbZr-z0263aOiSDY2E5xdMcaU1T7OIzPKzahH64k/edit?slide=id.p#slide=id.p) (20 min)
     * [DESeq2 lab](https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Lab-06%3A-DESeq2) (40 min)
+    * All materials from Ryan available here: [Option 1](https://github.com/mestato/EPP622_2026/wiki/Option-1)
 
 2. Pangenomes (ANR328)
     * Slides: 
@@ -97,9 +97,9 @@ Complete! Great job all. See module 3 course information here: [[Module 3]]
 
 ### December 1:
 1. RNAseq (ANR124)
-    * Materials available here: [Option 1](https://github.com/mestato/EPP622_2026/wiki/Option-1)
     * [Gene Ontology Slides](https://docs.google.com/presentation/d/124h82WkzUSPc2aVWddZR_8SbTT3CQo1M/edit?slide=id.p1#slide=id.p1) (20 min)
     * [Gene Ontology Lab](https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Lab-07%3A-GO-Lab) (20 min)
+    * All materials from Ryan available here: [Option 1](https://github.com/mestato/EPP622_2026/wiki/Option-1)
 2. Pangenomes (ANR328)
     * Slides: 
     * Lab: 
