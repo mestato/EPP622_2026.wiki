@@ -60,7 +60,10 @@ Complete! Great job all. See module 3 course information here: [[Module 3]]
 
 ### November 19:
 1. RNAseq (ANR124)
-    * Materials available here: [Option 1](https://github.com/mestato/EPP622_2026/wiki/Option-1)
+    * Read mapping with STAR: [Slides](https://docs.google.com/presentation/d/19aqdEBygntbZFOU3Ft306cSSAp4e-LklC0EN4GhKFuE/edit?slide=id.p#slide=id.p), [Video]()
+    * Counting Reads: [Slides](https://docs.google.com/presentation/d/10fo_MchPHSZyE_ApC4UcF1KwRNaJhP94exMxabdQvA0/edit?slide=id.p#slide=id.p) , [Video]()
+    * Lab:[STAR from Ryan](https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Lab-03%3A-Mapping-with-STAR), [[STAR and Counting Reads]] - Meg's version
+    * All materials from Ryan available here: [Option 1](https://github.com/mestato/EPP622_2026/wiki/Option-1)
 
 2. Pangenomes (ANR328)
     * Paper for Thursday: [A Gentle Introduction to Pangenomics - Matthews et al., 2024](https://academic.oup.com/bib/article/25/6/bbae588/7902219?login=false)
