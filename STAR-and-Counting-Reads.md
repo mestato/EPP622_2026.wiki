@@ -51,22 +51,8 @@ Param explanations
 * --sjdbGTFtagExonParentTranscript: For GFF3 formatted annotations you need to use "Parent".
 * --sjdbOverhang specifies the length of the genomic sequence around the annotated junction to be used in constructing the splice junctions database. Ideally, this length should be equal to the ReadLength-1, where ReadLength is the length of the reads. For instance, for Illumina 2x100b paired-end reads, the ideal value is 100-1=99. In case of reads of varying length, the ideal value is max(ReadLength)-1. In most cases, the default value of 100 will work as well as the ideal value.
 
-Once that completes, lets run the mapping. Neat fact about STAR - we can not only map but get read counts at the same time. We can also give it all our read pairs at once.
 
-Start by creating a manifest.tsv file separated by tabs. The idea is:
-```
-/path/to/read1 tab /path/to/read2 tab readGroup
-```
-For our dataset
-```
-/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_0h_rep1_1.fastq.gz	/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_0h_rep1_2.fastq.gz	Col_0h_rep1
-/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_0h_rep2_1.fastq.gz	/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_0h_rep2_2.fastq.gz	Col_0h_rep2
-/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_0h_rep3_1.fastq.gz	/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_0h_rep3_2.fastq.gz	Col_0h_rep3
-/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_3h_rep1_1.fastq.gz	/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_3h_rep1_2.fastq.gz	Col_3h_rep1
-/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_3h_rep2_1.fastq.gz	/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_3h_rep2_2.fastq.gz	Col_3h_rep2
-/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_3h_rep3_1.fastq.gz	/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_3h_rep3_2.fastq.gz	Col_3h_rep3
-```
-Next our slurm script. We need more memory for mapping, asking for 64Gb.
+Once that completes, lets run the mapping. Neat fact about STAR - we can not only map but get read counts at the same time. Our slurm script needs more memory for mapping, asking for 64Gb.
 ```
 #!/bin/bash
 #SBATCH --job-name star
