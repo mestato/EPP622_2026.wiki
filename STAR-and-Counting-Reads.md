@@ -104,3 +104,5 @@ done
 * --runThreadN: number of threads / cores
 * --outTmpDir  path to a directory that will be used as temporary by STAR - good to use when mapping multple samples so there isn't a collision in the tmp dir
 
+Stats per sample can be found in *.Log.final.out. These can also be aggregated with multiqc for a final report.
+
