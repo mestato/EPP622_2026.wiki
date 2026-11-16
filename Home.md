@@ -42,8 +42,47 @@ Complete. Great job, everyone! See module 2 course information here:  [[Module 2
 ## Module 3: Long Read Assembly and Structural Variation 10/15-11/5
 Complete! Great job all. See module 3 course information here: [[Module 3]]
 
-## Module 4: Choose your own adventure 11/5-12/1
 
-[[Module 4]]
+## Module 4: Choose your own adventure 11/5-12/1, Part I
+
+### November 17:
+1. RNAseq (ANR124)
+
+2. Pangenomes (ANR328)
+   * Paper for Thursday: [A Gentle Introduction to Pangenomics - Matthews et al., 2024](https://academic.oup.com/bib/article/25/6/bbae588/7902219?login=false)
+
+### November 19:
+1. RNAseq (ANR124)
+
+2. Pangenomes (ANR328)
+
+
+### November 24:
+* 🦃 Thanksgiving, No class.
+
+
+### November 26:
+1. RNAseq (ANR124)
+
+2. Pangenomes (ANR328)
+
+
+### December 1:
+1. RNAseq (ANR124)
+
+2. Pangenomes (ANR328)
+
+
+## Module/Test 4 — Choose Your Own Adventure, Part II
+
+* Assigned: November 11th
+* Project plan due (Option 3 only): November 19th
+* Final due date: December 8th
+
+This exam/module has three options. Pick the one that interests you most — do not do more than one (unless you just want to, which is ok with me). Budget plenty of time. And don't forget to *plan around* compute time. Real data takes time to run. Start now.
+
+* [[Option 1]] - RNASeq - Meg and Ryan will hold class sessions or you can explore the material on your own.
+* [[Option 2]] - Pangenomes - Zane will hold help sessions or you can do the project on your own.
+* [[Option 3]] - Make up your own project - obviously on your own. (You must submit a project plan by 11/19 for this option)
 
 
