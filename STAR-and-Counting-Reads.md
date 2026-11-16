@@ -20,7 +20,7 @@ Lets start by making an index for the reference genome. This only takes about a 
 #SBATCH --qos=short
 #SBATCH --time=02:00:00
 #SBATCH --mail-type=END,FAIL
-#SBATCH --mail-user=mstaton1@utk.edu
+#SBATCH --mail-user=YOURUSERID@utk.edu
 
 # Activate the conda environment
 eval "$(conda shell.bash hook)"
@@ -53,19 +53,68 @@ Param explanations
 
 Once that completes, lets run the mapping. Neat fact about STAR - we can not only map but get read counts at the same time. We can also give it all our read pairs at once.
 
-Start by creating a manifest.tsv file with all our reads paired up and separated by a tab. Its not wrapping well here but the idea is:
+Start by creating a manifest.tsv file separated by tabs. The idea is:
 ```
-/path/to/read1 tab /path/to/read2
+/path/to/read1 tab /path/to/read2 tab readGroup
 ```
 For our dataset
 ```
-/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_0h_rep1_1.fastq.gz	/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_0h_rep1_2.fastq.gz
-/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_0h_rep2_1.fastq.gz	/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_0h_rep2_2.fastq.gz
-/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_0h_rep3_1.fastq.gz	/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_0h_rep3_2.fastq.gz
-/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_3h_rep1_1.fastq.gz	/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_3h_rep1_2.fastq.gz
-/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_3h_rep2_1.fastq.gz	/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_3h_rep2_2.fastq.gz
-/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_3h_rep3_1.fastq.gz	/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_3h_rep3_2.fastq.gz
+/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_0h_rep1_1.fastq.gz	/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_0h_rep1_2.fastq.gz	Col_0h_rep1
+/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_0h_rep2_1.fastq.gz	/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_0h_rep2_2.fastq.gz	Col_0h_rep2
+/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_0h_rep3_1.fastq.gz	/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_0h_rep3_2.fastq.gz	Col_0h_rep3
+/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_3h_rep1_1.fastq.gz	/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_3h_rep1_2.fastq.gz	Col_3h_rep1
+/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_3h_rep2_1.fastq.gz	/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_3h_rep2_2.fastq.gz	Col_3h_rep2
+/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_3h_rep3_1.fastq.gz	/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_3h_rep3_2.fastq.gz	Col_3h_rep3
 ```
-Next our slurm script
+Next our slurm script. We need more memory for mapping, asking for 64Gb.
 ```
+#!/bin/bash
+#SBATCH --job-name star
+#SBATCH --nodes=1
+#SBATCH --cpus-per-task=8
+#SBATCH -A ISAAC-UTK0505
+#SBATCH --partition=short
+#SBATCH --qos=short
+#SBATCH --time=02:00:00
+#SBATCH --mail-type=BEGIN,END,FAIL
+#SBATCH --mail-user=YOURUSERID@utk.edu
+#SBATCH --mem=64G
+
+# Activate the conda environment
+eval "$(conda shell.bash hook)"
+conda activate rnaseq
+
+# Run star on each of the sequence sets
+for R1 in /lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/*1.fastq.gz
+do
+    # Get R2 name by switching the _1 with _2, retaining the full path
+    R2="${R1/_1.fastq/_2.fastq}"
+
+    # Build a short sample name.
+    # Step 1: ${VAR##*/} removes everything up to and including the last "/", i.e. remove path
+    # Step 2: ${VAR%pattern} removes "pattern" from the END, leaving just the sample name
+    SAMPLE="${R1##*/}"
+    SAMPLE="${SAMPLE%_1.fastq.gz}"
+
+    echo "$R1 $R2 $SAMPLE"
+
+    STAR \
+     --quantMode GeneCounts \
+     --genomeDir ./Star_index \
+     --readFilesIn $R1 $R2 \
+     --readFilesCommand zcat \
+     --outFileNamePrefix ${SAMPLE}. \
+     --outSAMtype BAM SortedByCoordinate \
+     --runThreadN 8 \
+     --outTmpDir ./tmp_${SAMPLE}
+
+done
 ```
+* With --quantMode GeneCounts option STAR will count number reads per gene while mapping. A read is counted if it overlaps (1nt or more) one and only one gene. Both ends of the paired-end read are checked for overlaps.
+* --genomeDir: /path/to/genome_indices_directory
+* --readFilesIn: /path/to/FASTQ_file (RNA-seq data). If the read files are compressed, use the --readFilesCommand UncompressionCommand option, where UncompressionCommand - for gzipped files (*.gz) use --readFilesCommand zcat 
+* --outFileNamePrefix: prefix for all output files. You will need to add a period at the end to separate your sample name from STAR's output file extensions.
+* --outSAMtype: output filetype (SAM default), we want sorted bam
+* --runThreadN: number of threads / cores
+* --outTmpDir  path to a directory that will be used as temporary by STAR - good to use when mapping multple samples so there isn't a collision in the tmp dir
+
