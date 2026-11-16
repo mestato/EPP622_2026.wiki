@@ -104,5 +104,13 @@ done
 * --runThreadN: number of threads / cores
 * --outTmpDir  path to a directory that will be used as temporary by STAR - good to use when mapping multple samples so there isn't a collision in the tmp dir
 
-Mapping stats per sample can be found in *.Log.final.out and counting stats in *.ReadsPerGene.out.tab. These can also be aggregated with multiqc for a final report.
+Mapping stats per sample can be found in *.Log.final.out and counting stats in *.ReadsPerGene.out.tab. These can also be aggregated with multiqc for a final report. 
+```
+multiqc .
+```
+Read counts are in *.ReadsPerGene.out.tab. The format is:
+* column 1: gene ID
+* column 2: counts for unstranded RNA-seq
+* column 3: counts for the 1st read strand aligned with RNA (htseq-count option -s yes)
+* column 4: counts for the 2nd read strand aligned with RNA (htseq-count option -s reverse)
 
