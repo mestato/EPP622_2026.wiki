@@ -38,7 +38,8 @@ STAR \
 --sjdbGTFtagExonParentTranscript Parent \
 --sjdbOverhang 149
 
-``
+```
+
 Param explanations
 * --runMode: genomeGenerate mode directs STAR to run genome indices generation job.
 * --genomeDir: /path/to/store/genome_indices
@@ -52,9 +53,13 @@ Param explanations
 
 Once that completes, lets run the mapping. Neat fact about STAR - we can not only map but get read counts at the same time. We can also give it all our read pairs at once.
 
-Start by creating a manifest.tsv file with all our reads paired up and separated by a tab:
+Start by creating a manifest.tsv file with all our reads paired up and separated by a tab. Its not wrapping well here but the idea is:
 ```
-/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_0h_rep1_1.fastq.gz /lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_0h_rep1_2.fastq.gz
+/path/to/read1 tab /path/to/read2
+```
+For our dataset
+```
+/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_0h_rep1_1.fastq.gz	/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_0h_rep1_2.fastq.gz
 /lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_0h_rep2_1.fastq.gz	/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_0h_rep2_2.fastq.gz
 /lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_0h_rep3_1.fastq.gz	/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_0h_rep3_2.fastq.gz
 /lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_3h_rep1_1.fastq.gz	/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/Col_3h_rep1_2.fastq.gz
