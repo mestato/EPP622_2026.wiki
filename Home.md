@@ -51,7 +51,7 @@ Complete! Great job all. See module 3 course information here: [[Module 3]]
     * Intro to RNASeq: [Slides](https://docs.google.com/presentation/d/1tY4RNnrFC92qf-BVxtRKnKnKguSp3QC7Rd6gq5HiWYc/edit?slide=id.p#slide=id.p), [Video from 1:40:50-2:22:00](https://drive.google.com/file/d/1HWB4QwCplBMojuMuhsLMirsgJJJDLD6K/view) (41 minutes)
     * Introduce Dataset: [Slides](https://docs.google.com/presentation/d/14jCNBCDJJ3d6jyXV3c0X8YDpHIQnovUX8Kx3S5NQzrU/edit?slide=id.g2e2b56fcdc2_0_0#slide=id.g2e2b56fcdc2_0_0), [Video from 17:20-34:30](https://drive.google.com/file/d/1yAEPejEOJxl43M3ythprP-FTwdezBun4/view) (17 min)
     * Check out Data: `/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/`
-    * **QC lab: [[RNA QC]] (Megs Version)**, [Ryan's Version](https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Lab-02%3A-QC) (20 min)
+    * **QC lab: Meg's Version [[RNA QC]]**, [Ryan's Version](https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Lab-02%3A-QC) (20 min)
     * All materials from Ryan available here: [Option 1](https://github.com/mestato/EPP622_2026/wiki/Option-1)
 
 2. Pangenomes (ANR328)
@@ -62,7 +62,7 @@ Complete! Great job all. See module 3 course information here: [[Module 3]]
 1. RNAseq (ANR124)
     * Read mapping with STAR: [Slides](https://docs.google.com/presentation/d/19aqdEBygntbZFOU3Ft306cSSAp4e-LklC0EN4GhKFuE/edit?slide=id.p#slide=id.p), [Video from 1:42:12 to 1:45:40](https://drive.google.com/file/d/1yAEPejEOJxl43M3ythprP-FTwdezBun4/view) (4 min)
     * Counting Reads: [Slides](https://docs.google.com/presentation/d/10fo_MchPHSZyE_ApC4UcF1KwRNaJhP94exMxabdQvA0/edit?slide=id.p#slide=id.p) , [Video from 9:50 to 27:10](https://drive.google.com/file/d/1r12pJNJDdLpVBZBnZCgDRk6wRyIdCGqA/view) (18 min)
-    * **Lab: [[STAR and Counting Reads]] - Meg's version**, [STAR from Ryan](https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Lab-03%3A-Mapping-with-STAR) and [Counting Reads from Ryan](https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Lab-05%3A-Read-Counting), 
+    * **Lab: Meg's version [[STAR and Counting Reads]]**, [STAR from Ryan](https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Lab-03%3A-Mapping-with-STAR) and [Counting Reads from Ryan](https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Lab-05%3A-Read-Counting), 
     * All materials from Ryan available here: [Option 1](https://github.com/mestato/EPP622_2026/wiki/Option-1)
 
 2. Pangenomes (ANR328)
