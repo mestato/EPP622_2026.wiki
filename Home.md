@@ -62,7 +62,7 @@ Complete! Great job all. See module 3 course information here: [[Module 3]]
 1. RNAseq (ANR124)
     * Read mapping with STAR: [Slides](https://docs.google.com/presentation/d/19aqdEBygntbZFOU3Ft306cSSAp4e-LklC0EN4GhKFuE/edit?slide=id.p#slide=id.p), [Video from 1:42:12 to 1:45:40](https://drive.google.com/file/d/1yAEPejEOJxl43M3ythprP-FTwdezBun4/view) (4 min)
     * Counting Reads: [Slides](https://docs.google.com/presentation/d/10fo_MchPHSZyE_ApC4UcF1KwRNaJhP94exMxabdQvA0/edit?slide=id.p#slide=id.p) , [Video from 9:50 to 27:10](https://drive.google.com/file/d/1r12pJNJDdLpVBZBnZCgDRk6wRyIdCGqA/view) (18 min)
-    * **Lab:[[STAR and Counting Reads]] - Meg's version**, [STAR from Ryan](https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Lab-03%3A-Mapping-with-STAR) and [Counting Reads from Ryan](https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Lab-05%3A-Read-Counting), 
+    * **Lab: [[STAR and Counting Reads]] - Meg's version**, [STAR from Ryan](https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Lab-03%3A-Mapping-with-STAR) and [Counting Reads from Ryan](https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Lab-05%3A-Read-Counting), 
     * All materials from Ryan available here: [Option 1](https://github.com/mestato/EPP622_2026/wiki/Option-1)
 
 2. Pangenomes (ANR328)
@@ -88,6 +88,8 @@ Complete! Great job all. See module 3 course information here: [[Module 3]]
 ### November 26:
 1. RNAseq (ANR124)
     * Materials available here: [Option 1](https://github.com/mestato/EPP622_2026/wiki/Option-1)
+    * [Count normalization and analysis slides](https://docs.google.com/presentation/d/1aYvJbZr-z0263aOiSDY2E5xdMcaU1T7OIzPKzahH64k/edit?slide=id.p#slide=id.p) (20 min)
+    * [DESeq2 lab](https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Lab-06%3A-DESeq2) (40 min)
 
 2. Pangenomes (ANR328)
     * Slides: 
@@ -96,7 +98,8 @@ Complete! Great job all. See module 3 course information here: [[Module 3]]
 ### December 1:
 1. RNAseq (ANR124)
     * Materials available here: [Option 1](https://github.com/mestato/EPP622_2026/wiki/Option-1)
-
+    * [Gene Ontology Slides](https://docs.google.com/presentation/d/124h82WkzUSPc2aVWddZR_8SbTT3CQo1M/edit?slide=id.p1#slide=id.p1) (20 min)
+    * [Gene Ontology Lab](https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Lab-07%3A-GO-Lab) (20 min)
 2. Pangenomes (ANR328)
     * Slides: 
     * Lab: 
