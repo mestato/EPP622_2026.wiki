@@ -49,13 +49,16 @@ Complete! Great job all. See module 3 course information here: [[Module 3]]
 1. RNAseq (ANR124)
 
 2. Pangenomes (ANR328)
-   * Paper for Thursday: [A Gentle Introduction to Pangenomics - Matthews et al., 2024](https://academic.oup.com/bib/article/25/6/bbae588/7902219?login=false)
+  * Slides: 
+  * Lab: 
 
 ### November 19:
 1. RNAseq (ANR124)
 
 2. Pangenomes (ANR328)
-
+  * Paper for Thursday: [A Gentle Introduction to Pangenomics - Matthews et al., 2024](https://academic.oup.com/bib/article/25/6/bbae588/7902219?login=false)
+  * Slides: 
+  * Lab: 
 
 ### November 24:
 * 🦃 Thanksgiving, No class.
@@ -65,13 +68,15 @@ Complete! Great job all. See module 3 course information here: [[Module 3]]
 1. RNAseq (ANR124)
 
 2. Pangenomes (ANR328)
-
+  * Slides: 
+  * Lab: 
 
 ### December 1:
 1. RNAseq (ANR124)
 
 2. Pangenomes (ANR328)
-
+  * Slides: 
+  * Lab: 
 
 ## Module/Test 4 — Choose Your Own Adventure, Part II
 
