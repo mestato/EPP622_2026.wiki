@@ -47,36 +47,39 @@ Complete! Great job all. See module 3 course information here: [[Module 3]]
 
 ### November 17:
 1. RNAseq (ANR124)
+    * Materials available here: [Option 1](https://github.com/mestato/EPP622_2026/wiki/Option-1)
 
 2. Pangenomes (ANR328)
-  * Slides: 
-  * Lab: 
+    * Slides: 
+    * Lab: 
 
 ### November 19:
 1. RNAseq (ANR124)
+    * Materials available here: [Option 1](https://github.com/mestato/EPP622_2026/wiki/Option-1)
 
 2. Pangenomes (ANR328)
-  * Paper for Thursday: [A Gentle Introduction to Pangenomics - Matthews et al., 2024](https://academic.oup.com/bib/article/25/6/bbae588/7902219?login=false)
-  * Slides: 
-  * Lab: 
+    * Paper for Thursday: [A Gentle Introduction to Pangenomics - Matthews et al., 2024](https://academic.oup.com/bib/article/25/6/bbae588/7902219?login=false)
+    * Slides: 
+    * Lab: 
 
 ### November 24:
-* 🦃 Thanksgiving, No class.
-
+    * 🦃 Thanksgiving, No class.
 
 ### November 26:
 1. RNAseq (ANR124)
+    * Materials available here: [Option 1](https://github.com/mestato/EPP622_2026/wiki/Option-1)
 
 2. Pangenomes (ANR328)
-  * Slides: 
-  * Lab: 
+    * Slides: 
+    * Lab: 
 
 ### December 1:
 1. RNAseq (ANR124)
+    * Materials available here: [Option 1](https://github.com/mestato/EPP622_2026/wiki/Option-1)
 
 2. Pangenomes (ANR328)
-  * Slides: 
-  * Lab: 
+    * Slides: 
+    * Lab: 
 
 ## Module/Test 4 — Choose Your Own Adventure, Part II
 
