@@ -23,7 +23,7 @@ Lets use the isaac slurm system to run our fastqc and multiqc code.
 #SBATCH --qos=short
 #SBATCH --time=02:00:00
 #SBATCH --mail-type=BEGIN,END,FAIL
-#SBATCH --mail-user=mstaton1@utk.edu
+#SBATCH --mail-user=YOURUSERID@utk.edu
 
 # Activate the conda environment
 eval "$(conda shell.bash hook)"
@@ -32,7 +32,7 @@ conda activate rnaseq
 # make output dir if it doesn't already exist
 mkdir -p fastqc_output
 
-# Run fastplong on each of two sequence sets
+# Run fastq on each of the sequence sets
 for R1 in /lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/raw/*1.fastq.gz
 do
     # Get R2 name by switching the _1 with _2, retaining the full path
@@ -44,3 +44,5 @@ done
 ```
 
 Remember to submit, use `sbatch` and to check on progress, use `squeue --me`
+
+My job took about X minutes. Once its done, secure copy the files to your laptop and view them. Remember, fastqc is tuned to whole genome shotgun short reads, so its "pass/fail" metrics aren't going to be relevant in some cases. 
