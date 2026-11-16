@@ -62,8 +62,20 @@ Complete! Great job all. See module 3 course information here: [[Module 3]]
     * Slides: 
     * Lab: 
 
-### November 24:
-    * 🦃 Thanksgiving, No class.
+### November 24: 🦃 Thanksgiving, No class.
+```
+           .-"""""""-.
+            {      _____}---. .-.
+           {      /          (  o\        Gobble, gobble, y'all.
+          {      /            \ \V
+          {     |             _\ \.
+           {    |            / '-' \    
+            {___\   /\______/    __/     
+                 ~~/   /    /____//
+                   '--'\___/ \___/
+                           '\_ \_
+                             /\ /\
+```
 
 ### November 26:
 1. RNAseq (ANR124)
