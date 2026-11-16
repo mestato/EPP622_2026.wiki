@@ -47,8 +47,11 @@ Complete! Great job all. See module 3 course information here: [[Module 3]]
 
 ### November 17:
 1. RNAseq (ANR124)
-    * Materials available here: [Option 1](https://github.com/mestato/EPP622_2026/wiki/Option-1)
-
+    * Conda install: `conda create -n rnaseq multiqc fastqc star`
+    * [Intro Slides](https://docs.google.com/presentation/d/1tY4RNnrFC92qf-BVxtRKnKnKguSp3QC7Rd6gq5HiWYc/edit?slide=id.p#slide=id.p) (30 min)
+    * [Introduce Dataset](https://docs.google.com/presentation/d/14jCNBCDJJ3d6jyXV3c0X8YDpHIQnovUX8Kx3S5NQzrU/edit?slide=id.g2e2b56fcdc2_0_0#slide=id.g2e2b56fcdc2_0_0) slides (20 min)
+    * [QC lab](https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Lab-02%3A-QC) (20 min)
+    * All materials available here: [Option 1](https://github.com/mestato/EPP622_2026/wiki/Option-1)
 2. Pangenomes (ANR328)
     * Slides: 
     * Lab: 
@@ -56,10 +59,6 @@ Complete! Great job all. See module 3 course information here: [[Module 3]]
 ### November 19:
 1. RNAseq (ANR124)
     * Materials available here: [Option 1](https://github.com/mestato/EPP622_2026/wiki/Option-1)
-    * Conda install: `conda create -n rnaseq multiqc fastqc star`
-    * [Intro Slides](https://docs.google.com/presentation/d/1tY4RNnrFC92qf-BVxtRKnKnKguSp3QC7Rd6gq5HiWYc/edit?slide=id.p#slide=id.p) (30 min)
-    * [Introduce Dataset](https://docs.google.com/presentation/d/14jCNBCDJJ3d6jyXV3c0X8YDpHIQnovUX8Kx3S5NQzrU/edit?slide=id.g2e2b56fcdc2_0_0#slide=id.g2e2b56fcdc2_0_0) slides (20 min)
-    * [QC lab](https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Lab-02%3A-QC) (20 min)
 
 2. Pangenomes (ANR328)
     * Paper for Thursday: [A Gentle Introduction to Pangenomics - Matthews et al., 2024](https://academic.oup.com/bib/article/25/6/bbae588/7902219?login=false)
