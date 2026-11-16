@@ -48,8 +48,11 @@ Complete! Great job all. See module 3 course information here: [[Module 3]]
 ### November 17:
 1. RNAseq (ANR124)
     * Conda install: `conda create -n rnaseq multiqc fastqc star`
-    * [Intro Slides](https://docs.google.com/presentation/d/1tY4RNnrFC92qf-BVxtRKnKnKguSp3QC7Rd6gq5HiWYc/edit?slide=id.p#slide=id.p) (30 min)
+    * [Intro Slides](https://docs.google.com/presentation/d/1tY4RNnrFC92qf-BVxtRKnKnKguSp3QC7Rd6gq5HiWYc/edit?slide=id.p#slide=id.p) (41 min)
+, [Video 1:40:50-2:22:00]()
     * [Introduce Dataset](https://docs.google.com/presentation/d/14jCNBCDJJ3d6jyXV3c0X8YDpHIQnovUX8Kx3S5NQzrU/edit?slide=id.g2e2b56fcdc2_0_0#slide=id.g2e2b56fcdc2_0_0) slides (20 min)
+[Video 17:20-34:30](https://drive.google.com/file/d/1yAEPejEOJxl43M3ythprP-FTwdezBun4/view)
+    * Check out Data: `/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/`
     * [QC lab](https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Lab-02%3A-QC) (20 min)
     * All materials available here: [Option 1](https://github.com/mestato/EPP622_2026/wiki/Option-1)
 2. Pangenomes (ANR328)
