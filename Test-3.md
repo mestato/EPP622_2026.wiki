@@ -27,7 +27,7 @@ What to do:
 * Map the trimmed reads to the whole genome with minimap2 (in the lab you mapped only to chromosome 9). 
 * Generate mapping statistics from the resulting BAM. Put the full path to the stats file in your wiki.
 * Call structural variants on that BAM with cuteSV.
-* Generate statistics on the VCF. Put the full path to the stats file in your wiki.
+* Generate statistics on the VCF with bcftools and SURVIVOR. Put the full path to the stats file in your wiki.
 
 Deliverables
 
