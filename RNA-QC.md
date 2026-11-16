@@ -41,4 +41,4 @@ multiqc ./fastqc_output
 
 Remember to submit, use `sbatch` and to check on progress, use `squeue --me`
 
-My job took about X minutes. Once its done, secure copy the files to your laptop and view them. Remember, fastqc is tuned to whole genome shotgun short reads, so its "pass/fail" metrics aren't going to be relevant in some cases. 
+My job took about 20 minutes. Once its done, secure copy the files to your laptop and view them. Remember, fastqc is tuned to whole genome shotgun short reads, so its "pass/fail" metrics aren't going to be relevant in some cases. 
