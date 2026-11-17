@@ -55,7 +55,7 @@ Complete! Great job all. See module 3 course information here: [[Module 3]]
     * All materials from Ryan available here: [Option 1](https://github.com/mestato/EPP622_2026/wiki/Option-1)
 
 2. Pangenomes (ANR328)
-    * Slides: https://docs.google.com/presentation/d/1LUE07GtlfUQvZLAfHTiM9Gs9G-YJvmB69KCUAA16Mes/edit?slide=id.h50f18b47b8c28ca8_0_997#slide=id.h50f18b47b8c28ca8_0_997
+    * Background and Data Introduction: [Slides](https://docs.google.com/presentation/d/1LUE07GtlfUQvZLAfHTiM9Gs9G-YJvmB69KCUAA16Mes/edit?slide=id.h50f18b47b8c28ca8_0_997#slide=id.h50f18b47b8c28ca8_0_997)
     * Lab: 
 
 ### November 19:
