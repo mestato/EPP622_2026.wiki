@@ -56,7 +56,7 @@ Complete! Great job all. See module 3 course information here: [[Module 3]]
 
 2. Pangenomes (ANR328)
     * Background and Data Introduction: [Slides](https://docs.google.com/presentation/d/1LUE07GtlfUQvZLAfHTiM9Gs9G-YJvmB69KCUAA16Mes/edit?slide=id.h50f18b47b8c28ca8_0_997#slide=id.h50f18b47b8c28ca8_0_997)
-    * Lab: 
+    * Lab: [Persephone](https://web.persephonesoft.com/)
 
 ### November 19:
 1. RNAseq (ANR124)
