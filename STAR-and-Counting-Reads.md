@@ -36,6 +36,8 @@ STAR \
 --genomeSAindexNbases 12 \
 --sjdbGTFfile /lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/reference/genomic_modified.gff \
 --sjdbGTFtagExonParentTranscript Parent \
+--sjdbGTFtagExonParentGene gene \
+--sjdbGTFtagExonParentGeneName locus_tag \
 --sjdbOverhang 149
 
 ```
@@ -49,6 +51,7 @@ Param explanations
 * --sjdbGTFfile: /path/to/GTF_file (path to annotation file) STAR can be run without annotations but is not recommended.
 * In general, for --sjdbGTFfile files STAR only processes lines which have --sjdbGTFfeatureExon (=exon by default) in the 3rd field (column). The exons are assigned to the transcripts using parent-child relationship defined by the --sjdbGTFtagExonParentTranscript (=transcript id by default) GTF/GFF attribute.
 * --sjdbGTFtagExonParentTranscript: For GFF3 formatted annotations you need to use "Parent".
+* --sjdbGTFtagExonParentGene GTF attribute name for parent gene ID (default ”gene id” works for GTF files)
 * --sjdbOverhang specifies the length of the genomic sequence around the annotated junction to be used in constructing the splice junctions database. Ideally, this length should be equal to the ReadLength-1, where ReadLength is the length of the reads. For instance, for Illumina 2x100b paired-end reads, the ideal value is 100-1=99. In case of reads of varying length, the ideal value is max(ReadLength)-1. In most cases, the default value of 100 will work as well as the ideal value.
 
 
