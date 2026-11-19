@@ -88,7 +88,6 @@ do
     echo "$R1 $R2 $SAMPLE"
 
     STAR \
-     --quantMode GeneCounts \
      --genomeDir ./Star_index \
      --readFilesIn $R1 $R2 \
      --readFilesCommand zcat \
@@ -99,7 +98,7 @@ do
 
 done
 ```
-* With --quantMode GeneCounts option STAR will count number reads per gene while mapping. A read is counted if it overlaps (1nt or more) one and only one gene. Both ends of the paired-end read are checked for overlaps.
+* With --quantMode GeneCounts option STAR will count number reads per gene while mapping. A read is counted if it overlaps (1nt or more) one and only one gene. Both ends of the paired-end read are checked for overlaps. This didn't work in my test so we'll do feature counts next. To get it to work in the future, the problem is in indexing and getting the index to find the gene names in the gff3.
 * --genomeDir: /path/to/genome_indices_directory
 * --readFilesIn: /path/to/FASTQ_file (RNA-seq data). If the read files are compressed, use the --readFilesCommand UncompressionCommand option, where UncompressionCommand - for gzipped files (*.gz) use --readFilesCommand zcat 
 * --outFileNamePrefix: prefix for all output files. You will need to add a period at the end to separate your sample name from STAR's output file extensions.
@@ -111,9 +110,60 @@ Mapping stats per sample can be found in *.Log.final.out and counting stats in *
 ```
 multiqc .
 ```
-Read counts are in *.ReadsPerGene.out.tab. The format is:
-* column 1: gene ID
-* column 2: counts for unstranded RNA-seq
-* column 3: counts for the 1st read strand aligned with RNA (htseq-count option -s yes)
-* column 4: counts for the 2nd read strand aligned with RNA (htseq-count option -s reverse)
+
+### Feature Counts
+
+Install
+```
+conda activate rnaseq
+conda install featureCounts
+```
+Make a new folder
+```
+mkdir 03_featureCounts
+cd 03_featureCounts
+```
+
+Write our slurm script
+```
+#!/bin/bash
+#SBATCH --job-name ftrCnts
+#SBATCH --nodes=1
+#SBATCH --cpus-per-task=8
+#SBATCH -A ISAAC-UTK0505
+#SBATCH --partition=short
+#SBATCH --qos=short
+#SBATCH --time=02:00:00
+#SBATCH --mail-type=BEGIN,END,FAIL
+#SBATCH --mail-user=YOURUSERID@utk.edu
+
+# Activate the conda environment
+eval "$(conda shell.bash hook)"
+conda activate rnaseq
+
+# Run star on each of the sequence sets
+for BAM in /lustre/isaac24/proj/UTK0505/YOURUSERID/rnaseq/2_star/*bam
+do
+
+    # Build a short sample name. ../02_star/Col_0h_rep1Aligned.sortedByCoord.out.bam
+    # Step 1: ${VAR##*/} removes everything up to and including the last "/", i.e. remove path
+    # Step 2: ${VAR%pattern} removes "pattern" from the END, leaving just the sample name
+    SAMPLE="${R1##*/}"
+    SAMPLE="${SAMPLE%Aligned.sortedByCoord.out.bam}"
+
+    echo "$BAM $SAMPLE"
+
+    featureCounts \
+    -p \
+    -s 2 \
+    -T 8 \
+    -t gene \
+    -g ID \
+    -F GTF \
+    -a /lustre/isaac24/proj/UTK0505/module4_rnaseq_data/data/reference/genomic_modified.gff \
+    -o ${SAMPLE}.counts.txt \
+    $BAM
+done
+```
+
 
