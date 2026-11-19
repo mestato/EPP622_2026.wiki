@@ -148,7 +148,7 @@ do
     # Build a short sample name. ../02_star/Col_0h_rep1Aligned.sortedByCoord.out.bam
     # Step 1: ${VAR##*/} removes everything up to and including the last "/", i.e. remove path
     # Step 2: ${VAR%pattern} removes "pattern" from the END, leaving just the sample name
-    SAMPLE="${R1##*/}"
+    SAMPLE="${BAM##*/}"
     SAMPLE="${SAMPLE%Aligned.sortedByCoord.out.bam}"
 
     echo "$BAM $SAMPLE"
