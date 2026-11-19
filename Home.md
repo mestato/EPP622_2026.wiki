@@ -68,8 +68,7 @@ Complete! Great job all. See module 3 course information here: [[Module 3]]
 
 2. Pangenomes (ANR328)
     * Paper for Thursday: [A Gentle Introduction to Pangenomics - Matthews et al., 2024](https://academic.oup.com/bib/article/25/6/bbae588/7902219?login=false)
-    * Slides: 
-    * Lab: 
+    * Lab: [Test 4, Option 2](https://github.com/mestato/EPP622_2026/wiki/Option-2)
 
 ### November 24: 🦃 Thanksgiving, No class.
 ```
