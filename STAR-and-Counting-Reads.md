@@ -116,7 +116,7 @@ multiqc .
 Install
 ```
 conda activate rnaseq
-conda install featureCounts
+conda install subread
 ```
 Make a new folder
 ```
@@ -124,7 +124,7 @@ mkdir 03_featureCounts
 cd 03_featureCounts
 ```
 
-Write our slurm script
+Write our slurm script, featureCounts.qsh
 ```
 #!/bin/bash
 #SBATCH --job-name ftrCnts
@@ -165,5 +165,8 @@ do
     $BAM
 done
 ```
+
+Submit it. You can multiqc these results as well.
+
 
 
