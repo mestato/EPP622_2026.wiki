@@ -44,6 +44,14 @@ I encourage you to explore what other parameters do, and you are free to experim
 /lustre/isaac24/proj/UTK0505/test4_pangenome_data
 ```
 
+You'll need to concatenate and index the files.
+```
+module load samtools
+
+cat *fasta > pggb_input.fasta
+samtools faidx pggb_input.fasta
+```
+
 4. Below, I have provided a loop that will allow you to easily perform a parameter sweep in a loop. However, you must read the docs or command-line parameters (hint: `pggb --help`) that are available to you. You may use the default parameters as one of your contrasts, which is where I recommend that you start. You can use the default values as a baseline for choosing biologically reasonable values.
 
 *You must generate at least 6 assemblies (but more are fine) to contrast parameters (the region is small, so this should not take very long). This will allow you to evaluate trends in how your parameters influence the graph topology/structure.*
