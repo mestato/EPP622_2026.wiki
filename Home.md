@@ -70,7 +70,20 @@ Complete! Great job all. See module 3 course information here: [[Module 3]]
     * Paper for Thursday: [A Gentle Introduction to Pangenomics - Matthews et al., 2024](https://academic.oup.com/bib/article/25/6/bbae588/7902219?login=false)
     * Lab: [Test 4, Option 2](https://github.com/mestato/EPP622_2026/wiki/Option-2)
 
-### November 24: 🦃 Thanksgiving, No class.
+### November 24:
+1. RNAseq (ANR124)
+    * DESeq2: [Slides](https://docs.google.com/presentation/d/1aYvJbZr-z0263aOiSDY2E5xdMcaU1T7OIzPKzahH64k/edit?slide=id.p#slide=id.p), [Video](https://drive.google.com/file/d/1r12pJNJDdLpVBZBnZCgDRk6wRyIdCGqA/view) from 43:30-1:13:00 (30 minutes)
+    * **[[DESeq2 Lab]] Meg's Version** and [Ryan's version](https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Lab-06%3A-DESeq2)
+    * All materials from Ryan available here: [Option 1](https://github.com/mestato/EPP622_2026/wiki/Option-1)
+
+2. Pangenomes (ANR328)
+    * Slides: 
+    * Lab: 
+
+
+### November 26:
+
+ 🦃 Thanksgiving, No class.
 ```
            .-"""""""-.
             {      _____}---. .-.
@@ -84,17 +97,6 @@ Complete! Great job all. See module 3 course information here: [[Module 3]]
                            '\_ \_
                              /\ /\
 ```
-
-### November 26:
-1. RNAseq (ANR124)
-    * DESeq2: [Slides](https://docs.google.com/presentation/d/1aYvJbZr-z0263aOiSDY2E5xdMcaU1T7OIzPKzahH64k/edit?slide=id.p#slide=id.p), [Video](https://drive.google.com/file/d/1r12pJNJDdLpVBZBnZCgDRk6wRyIdCGqA/view) from 43:30-1:13:00 (30 minutes)
-    * **[[DESeq2 Lab]] Meg's Version** and [Ryan's version](https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Lab-06%3A-DESeq2)
-    * All materials from Ryan available here: [Option 1](https://github.com/mestato/EPP622_2026/wiki/Option-1)
-
-2. Pangenomes (ANR328)
-    * Slides: 
-    * Lab: 
-
 ### December 1:
 1. RNAseq (ANR124)
     * [Gene Ontology Slides](https://docs.google.com/presentation/d/124h82WkzUSPc2aVWddZR_8SbTT3CQo1M/edit?slide=id.p1#slide=id.p1) (20 min)
