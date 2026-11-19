@@ -88,8 +88,8 @@ Complete! Great job all. See module 3 course information here: [[Module 3]]
 
 ### November 26:
 1. RNAseq (ANR124)
-    * [Count normalization and analysis slides](https://docs.google.com/presentation/d/1aYvJbZr-z0263aOiSDY2E5xdMcaU1T7OIzPKzahH64k/edit?slide=id.p#slide=id.p) (20 min)
-    * [DESeq2 lab](https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Lab-06%3A-DESeq2) (40 min)
+    * DESeq2: [Slides](https://docs.google.com/presentation/d/1aYvJbZr-z0263aOiSDY2E5xdMcaU1T7OIzPKzahH64k/edit?slide=id.p#slide=id.p), [Video](https://drive.google.com/file/d/1r12pJNJDdLpVBZBnZCgDRk6wRyIdCGqA/view) from 43:30-1:13:00 (30 minutes)
+    * DESeq2: [Ryan's lab](https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Lab-06%3A-DESeq2)
     * All materials from Ryan available here: [Option 1](https://github.com/mestato/EPP622_2026/wiki/Option-1)
 
 2. Pangenomes (ANR328)
