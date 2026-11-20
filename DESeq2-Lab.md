@@ -11,7 +11,7 @@ Go to [ISAAC Open On Demand](https://login2.isaac.utk.edu/pun/sys/dashboard) the
 
 
 
-R code below.
+R code below. [This vignette](https://bioconductor.org/packages/devel/bioc/vignettes/DESeq2/inst/doc/DESeq2.html) is your new best friend. 
 
 Lets tell R where to find all the packages then load them all up
 ```
