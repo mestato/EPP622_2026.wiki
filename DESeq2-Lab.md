@@ -26,17 +26,18 @@ library(DESeq2)
 library(apeglm)
 library(EnhancedVolcano)
 library(ggpubr)
+library(pheatmap)
 
 # check wd and set if needed
 getwd()
-setwd("/lustre/isaac24/proj/UTK0505/mstaton1/hide/rnaseq/04_deseq2")
+setwd("/lustre/isaac24/proj/UTK0505/mstaton1/rnaseq/4_deseq2")
 
 ################################################################################
 # load counts, metadata, and create deseq objects
 ################################################################################
-# Find our counts files 
+# Find our counts files
 count_files <- list.files("../3_featureCounts", pattern = "\\.counts\\.txt$",
-                           full.names = TRUE)
+                          full.names = TRUE)
 
 # derive clean sample names from file names (strip path + suffix)
 sample_names <- gsub("\\.counts\\.txt$", "", basename(count_files))
@@ -49,7 +50,7 @@ sample_names
 # after the bam file path used in the featureCounts command).
 count_list <- lapply(count_files, function(f) {
   tab <- read.table(f, header = TRUE, sep = "\t", row.names = 1,
-                     comment.char = "#", check.names = FALSE)
+                    comment.char = "#", check.names = FALSE)
   tab[[ncol(tab)]]          # last column = counts for this sample's bam
 })
 
@@ -58,8 +59,8 @@ colnames(count_matrix) <- sample_names
 
 # gene ids (same order/genes across all featureCounts files)
 gene_ids <- rownames(read.table(count_files[1], header = TRUE, sep = "\t",
-                                 row.names = 1, comment.char = "#",
-                                 check.names = FALSE))
+                                row.names = 1, comment.char = "#",
+                                check.names = FALSE))
 rownames(count_matrix) <- gene_ids
 
 # make sure counts are integers for DESeq2
@@ -80,6 +81,7 @@ samples$replicate <- factor(samples$replicate)
 
 # sanity check: sample order in metadata must match count matrix columns
 stopifnot(all(samples$sample_id == colnames(count_matrix)))
+samples
 
 ################################################################################
 # build the DESeq2 object
@@ -131,12 +133,6 @@ res_time <- results(dds, alpha = 0.05, contrast = c("time", "0h", "3h"))
 # does the MA plot look identical?
 plotMA(res_time, ylim=c(-12,12))
 
-# run this, then click on a point on the plot, be sure to hit "Finish" in the upper right of the plot
-idx <- identify(res$baseMean, res$log2FoldChange)
-
-# now see the gene name of that point
-rownames(res)[idx]
-
 # manually filter the file down to desired padj level...
 res_sig <- as.data.frame(res[ which(res$padj < 0.05),])
 
@@ -153,14 +149,32 @@ EnhancedVolcano(res, x = 'log2FoldChange',
                 FCcutoff = 2,
                 y = 'padj',)
 
+# Lots of possible adjustments, see https://bioconductor.org/packages/3.23/bioc/vignettes/EnhancedVolcano/inst/doc/EnhancedVolcano.html#modify-cut-offs-for-log2fc-and-p-value-specify-title-adjust-point-and-label-size
+
 # create a plot for a single gene using the normalized counts
 plotCounts(dds, gene="gene-AT4G25480", intgroup="time")
 
+# these can get far more complex, e.g. https://www.ncbi.nlm.nih.gov/core/lw/2.0/html/tileshop_pmc/tileshop_pmc_inline.html?title=Click%20on%20image%20to%20zoom&p=PMC3&id=7059448_fpls-11-00180-g001.jpg
+
 # create a heatmap using the vst object from above (top 20 genes based on log2foldChange)
-mat <- assay(vsd)[ head(order(-abs(res$log2FoldChange)), 20), ]
+top_genes <- rownames(res_sig)[head(order(res_sig$padj, -abs(res_sig$log2FoldChange)), 20)]
+mat <- assay(vsd)[top_genes, ]
 mat <- mat - rowMeans(mat)
 mat <- data.frame(mat)
 
 pheatmap(mat, cluster_rows=TRUE, show_rownames=TRUE,
          cluster_cols=TRUE)
+
+##-------------------
+## interactive plot
+## This crashed my R session on isaac, so leaving for the end in case it crashes again
+## Save any code or results before running!
+##-------------------
+plotMA(res_time, ylim=c(-12,12))
+
+# run this, then click on a point on the plot, be sure to hit "Finish" in the upper right of the plot
+idx <- identify(res$baseMean, res$log2FoldChange)
+
+# now see the gene name of that point
+rownames(res)[idx]
 ```
