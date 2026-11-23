@@ -13,8 +13,9 @@ Go to [ISAAC Open On Demand](https://login2.isaac.utk.edu/pun/sys/dashboard) the
 
 R code below. [This vignette](https://bioconductor.org/packages/devel/bioc/vignettes/DESeq2/inst/doc/DESeq2.html) is your new best friend. 
 
-Lets tell R where to find all the packages then load them all up
+
 ```
+#Lets tell R where to find all the packages then load them all up
 .libPaths(c("/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/R"))
 library(tidyverse)
 library(tximport)
@@ -25,33 +26,17 @@ library(DESeq2)
 library(apeglm)
 library(EnhancedVolcano)
 library(ggpubr)
-```
 
-even though i specified a working directory during set up, it didn't work.  so check and reset if needed
-```
+# check wd and set if needed
 getwd()
 setwd("/lustre/isaac24/proj/UTK0505/mstaton1/hide/rnaseq/04_deseq2")
-```
 
-
-
-Find our counts files (*ReadsPerGene.out.tab)
-```
-count_files <- list.files("../02_star", pattern = "ReadsPerGene\\.out\\.tab$",
-                           full.names = TRUE)
-count_files
-```
-
-```
 ################################################################################
 # load counts, metadata, and create deseq objects
 ################################################################################
-
-# list the featureCounts output files
-count_files <- list.files("../03_featureCounts", pattern = "\\.counts\\.txt$",
+# Find our counts files 
+count_files <- list.files("../3_featureCounts", pattern = "\\.counts\\.txt$",
                            full.names = TRUE)
-
-count_files
 
 # derive clean sample names from file names (strip path + suffix)
 sample_names <- gsub("\\.counts\\.txt$", "", basename(count_files))
@@ -128,13 +113,11 @@ write.csv(res_ord, file="star_featurecounts_results.csv")
 # get a list of the groupings (to use in contrasts if > 2 groups are in your design)
 resultsNames(dds)
 
-
 # perform variance stabilization transformation (move data to a scale less influenced by highly expressed genes)
 vsd <- vst(dds)
 
 # plot a PCA using the vst object, color groups by time (0 vs. 3 hours)
 plotPCA(vsd, intgroup = c("time"))
-
 
 # create a contrast with alpha cutoff (first list item is condition from samples object)
 res_time <- results(dds, alpha = 0.05, contrast = c("time", "3h", "0h"))
