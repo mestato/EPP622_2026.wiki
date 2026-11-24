@@ -87,7 +87,7 @@ K=(<Param1> <Param2>)
 S=(<Param1> <Param2> <Param3>)
 
 # Block Length
-L=(<Param1> <Param2> <Param3>)
+B=(<Param1> <Param2> <Param3>)
 
 for p in ${P[@]}; do
         for k in ${K[@]}; do
@@ -103,7 +103,7 @@ for p in ${P[@]}; do
                                         -p $p \
                                         -s $s \
                                         -k $k \
-                                        -l $l \
+                                        -l $b \
                                         -S \
                                         -m
 
