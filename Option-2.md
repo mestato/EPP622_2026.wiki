@@ -80,6 +80,9 @@ unset -f which
 # Example: P=(25 27)
 P=(<Param1> <Param2>)
 
+# K-mer size
+K=(<Param1> <Param2>)
+
 # Segment Length
 S=(<Param1> <Param2> <Param3>)
 
@@ -87,21 +90,24 @@ S=(<Param1> <Param2> <Param3>)
 L=(<Param1> <Param2> <Param3>)
 
 for p in ${P[@]}; do
-        for s in ${S[@]}; do
-                for b in ${B[@]}; do
-                        echo "Running with paramters: -p $p, -s $s, -l $l"
-                        singularity exec -e -B $PWD /lustre/isaac24/scratch/zsmith10/software/containers/pggb_0.7.4--h9ee0642_0.sif \
-                        pggb \
-                                -i pggb_input.fasta \
-                                -o PGGB_OUT_p${p}_s${s}_k${k}_b${b} \
-                                -n 4 \
-                                -t 20 \
-                                -p $p \
-                                -s $s \
-                                -l $l \
-                                -S \
-                                -m
+        for k in ${K[@]}; do
+                for s in ${S[@]}; do
+                        for b in ${B[@]}; do
+                                echo "Running with paramters: -p $p, -s $s, -k $k, -l $b"
+                                singularity exec -e -B $PWD /lustre/isaac24/scratch/zsmith10/software/containers/pggb_0.7.4--h9ee0642_0.sif \
+                                pggb \
+                                        -i pggb_input.fasta \
+                                        -o PGGB_OUT_p${p}_s${s}_k${k}_b${b} \
+                                        -n 4 \
+                                        -t 10 \
+                                        -p $p \
+                                        -s $s \
+                                        -k $k \
+                                        -l $l \
+                                        -S \
+                                        -m
 
+                        done
                 done
         done
 done
