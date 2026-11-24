@@ -103,8 +103,11 @@ Complete! Great job all. See module 3 course information here: [[Module 3]]
     * [Gene Ontology Lab](https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Lab-07%3A-GO-Lab) (20 min)
     * All materials from Ryan available here: [Option 1](https://github.com/mestato/EPP622_2026/wiki/Option-1)
 2. Pangenomes (ANR328)
-    * Slides: 
-    * Lab: 
+    * Discussion Paper [Tentative]: [Pangenome graphs and their applications in biodiversity genomics
+](https://www.nature.com/articles/s41588-024-02029-6)
+    * Lab: [Test 4, Option 2](https://github.com/mestato/EPP622_2026/wiki/Option-2)
+        * Reflecting as a group: Now that we have a graph, what can we actually do with it?
+    
 
 ## Module/Test 4 — Choose Your Own Adventure, Part II
 
