@@ -77,8 +77,8 @@ Complete! Great job all. See module 3 course information here: [[Module 3]]
     * All materials from Ryan available here: [Option 1](https://github.com/mestato/EPP622_2026/wiki/Option-1)
 
 2. Pangenomes (ANR328)
-    * Slides: 
-    * Lab: 
+    * Content: [Odgi](https://odgi.readthedocs.io/en/latest/rst/tutorials/exploratory_analysis.html) 
+    * Lab (more hands-on time with PGGB): [Test 4, Option 2](https://github.com/mestato/EPP622_2026/wiki/Option-2)
 
 
 ### November 26:
