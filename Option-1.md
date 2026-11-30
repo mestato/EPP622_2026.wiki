@@ -17,6 +17,9 @@ You are graded on your process, your evaluation of the results, and the quality 
 
 **Materials:** <https://github.com/ryandkuster/EPP_575_RNA_26/wiki>
 
+**Paper:** Yanglin Ding et al 2022. [CPK28-NLP7 module integrates cold-induced Ca2+ signal and transcriptional reprogramming in Arabidopsis](https://www.science.org/doi/full/10.1126/sciadv.abn7901)
+
+
 **This is the most structured option in the test.** The work is in doing it carefully and understanding what each step produces. If you have never done an expression analysis, this is a great option. If you already took EPP 575 with Ryan, you cannot do this option.
 
 ### What to do
