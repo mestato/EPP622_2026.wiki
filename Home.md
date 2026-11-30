@@ -100,7 +100,7 @@ Complete! Great job all. See module 3 course information here: [[Module 3]]
 ### December 1:
 1. RNAseq (ANR124)
     * [Gene Ontology Slides](https://docs.google.com/presentation/d/124h82WkzUSPc2aVWddZR_8SbTT3CQo1M/edit?slide=id.p1#slide=id.p1) (20 min)
-    * [Gene Ontology Lab](https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Lab-07%3A-GO-Lab) (20 min)
+    * [[Gene Ontology Lab from Meg]], and [Gene Ontology Lab from Ryan](https://github.com/ryandkuster/EPP_575_RNA_26/wiki/Lab-07%3A-GO-Lab) (20 min)
     * All materials from Ryan available here: [Option 1](https://github.com/mestato/EPP622_2026/wiki/Option-1)
 2. Pangenomes (ANR328)
     * Discussion Paper [Tentative]: [Pangenome graphs and their applications in biodiversity genomics
