@@ -122,7 +122,7 @@ done
 * 2D Odgi Viz
 * Multiqc of Graph Statistics
 
-2. You will also need to download Bandage and visualize each of your GFAs, which will give you a structure similar to the 2D Odgi Viz, but allow you to interact with the graph. Take a screenshot of each GFA in Bandage and post them on your wiki with the accompanying parameters used to generate them.
+2. You will also need to download Bandage and visualize each of your GFAs, which will give you a structure similar to the 2D Odgi Viz, but allow you to interact with the graph. Take a screenshot of each GFA in Bandage or your 2D Odgi Viz and post them on your wiki with the accompanying parameters used to generate them.
 
 3. Now, look at how your Odgi visualizations, Bandage graph topologies, and graph statistics and think about what is changing through your parameter sweeps. Take bullet point notes of your observations to use in your final reflection and report them on the wiki. There is no length requirement for your notes.
 
