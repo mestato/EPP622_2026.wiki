@@ -114,7 +114,7 @@ Complete! Great job all. See module 3 course information here: [[Module 3]]
 
 * Assigned: November 11th
 * Project plan due (Option 3 only): November 19th
-* Final due date: December 7th
+* Final due date: December 8th
 
 This exam/module has three options. Pick the one that interests you most — do not do more than one (unless you just want to, which is ok with me). Budget plenty of time. And don't forget to *plan around* compute time. Real data takes time to run. Start now.
 
